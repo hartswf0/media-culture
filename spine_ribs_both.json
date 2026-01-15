@@ -1,0 +1,4631 @@
+{
+  "sessions": [
+    "2026-01-13T18:00:00.000Z",
+    "2026-01-15T18:00:00.000Z",
+    "2026-01-20T18:00:00.000Z",
+    "2026-01-22T18:00:00.000Z",
+    "2026-01-27T18:00:00.000Z",
+    "2026-01-29T18:00:00.000Z",
+    "2026-02-03T18:00:00.000Z",
+    "2026-02-05T18:00:00.000Z",
+    "2026-02-10T18:00:00.000Z",
+    "2026-02-12T18:00:00.000Z",
+    "2026-02-17T18:00:00.000Z",
+    "2026-02-19T18:00:00.000Z",
+    "2026-02-24T18:00:00.000Z",
+    "2026-02-26T18:00:00.000Z",
+    "2026-03-03T18:00:00.000Z",
+    "2026-03-05T18:00:00.000Z",
+    "2026-03-10T18:00:00.000Z",
+    "2026-03-12T18:00:00.000Z",
+    "2026-03-17T18:00:00.000Z",
+    "2026-03-19T18:00:00.000Z",
+    "2026-03-31T18:00:00.000Z",
+    "2026-04-02T18:00:00.000Z",
+    "2026-04-07T18:00:00.000Z",
+    "2026-04-09T18:00:00.000Z",
+    "2026-04-14T18:00:00.000Z",
+    "2026-04-16T18:00:00.000Z",
+    "2026-04-21T18:00:00.000Z",
+    "2026-04-28T18:00:00.000Z"
+  ],
+  "events": [
+    {
+      "id": "info-course-overview",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Course Operating System",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Welcome, conscious agent, to the LMC 2400 – Evolutionary Pedagogy Engine. This curriculum is engineered as a living computational ecology, where intellectual primitives undergo ritualized evolutionary processes. Concepts are treated as adaptive species, assignments as selective pressures, and learning as a continuous process of mutation, symbiosis, and divergence.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-enculturated-student",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Enculturated Student",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "An Enculturated Student sees media as systems, questions interfaces and algorithms, traces power via aesthetics and form, and designs speculative alternatives using theory. This practice is a system of media rituals and shared authorship inspiring collective responsibility and design justice, modeling media as communal infrastructure and positioning the commons as a realistic mode to engage 21st-century cultural power.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-recursive-reading-prompts",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Recursive Reading Prompts",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "What visible and invisible symbols anchor meaning? How do these symbols relate to the course’s symbolic set? What emotional tones or intellectual drives does the reading encourage? How does this match or challenge the mood of the course? What world order does the reading assume or construct? How does that worldview fit with others encountered so far? What gives the text its truth-effect (evidence, tone, institution, history)? What does the text make feel inevitable or natural? What alternative framings could disrupt that realism?",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-lexicon-core",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Lexicon Core",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Key terms for the course: Trace (an absence that leaves a mark), Deferral (meaning postponed along references), Spacing (inscription/layout conditions that make difference legible), Supplement (the “extra” that completes while exposing lack), Medium Specificity (what a medium can uniquely do).",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-system-trajectory",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "System Trajectory (Phases)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "The system evolves through distinct computational phases: Operators (Media as fundamental computations), Presence (Mediated reality as engineered hallucination), Judgment (Machines as cultural mirrors reflecting bias), Worlds (Procedural rules as generators of immersive culture), Affect (Immersion as contested affective computation), Virality (Networks as autocatalytic replication ecologies), Constraint (Identity and power as hard-coded system rules), Futures (Speculation as recursive self-modeling).",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-blaze-tree-map",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Blaze-Tree Map: Computational Evolutionary Ecology",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "A cumulative diagram representing the entire intellectual ecology of LMC 2400, illustrating how all 8 triadic phases merge into a single, cohesive computational-evolutionary system. Triad 1: Operators (McLuhan · Ong · Higgins); Triad 2: Presence/Myth (Gitelman · Auslander · Bazin); Triad 3: Machine Judgment (Turing · Buolamwini · Kantayya); Triad 4: Rules/Worlds (Montfort · Bogost · Boellstorff); Triad 5: Immersion/Affect (Milk · Rouse · Bolter); Triad 6: Virality (Brock · Maguire · TikTok); Triad 7: Constraint (Lovelock · Benjamin); Triad 8: Futures & Self-Modeling (Metaverse · Speculation · Students).",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-evolution-tests",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Evolution Tests (Phase Checks)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Test A→B (Noise Stress): Does adding noise/change in mediation break your operator spec or force redundancy adjustments? Test B→C (Ritual Reframe): Can the “live/present” effect be explained as ordinary practice using thick description? Test C→D (Bias Exposure): When apparatus/AI judges the same cultural artifact, where do misrecognitions appear? Test D (Robustness): Does augmentation reduce bias or merely relocate it? Test Closure (Full-Cycle): Can a student-built mini-system reproduce one course insight end-to-end?",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-syntegration-roles",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Syntegration Roles (for In-Class Runs)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Member (produces), Critic (perturbs), Observer (traces), Facilitator (governs), Recorder (records), Theme Weaver (coheres). Rotation: Every 3 sessions, rotate roles clockwise within teams of 5–6. Concurrency: Each topic table must seat ≥1 Critic & ≥1 Observer every round. Artifacts: One-page olog snapshot + evolution test result per round. Minimal Rule Set: Rule 1: Distinguish → Indicate → Constrain → Validate → Realize. Rule 2: Evidence over vibes. Rule 3: End each round with a named merge (🡒) or a named contradiction (⊥).",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-policy-anchors",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Policy Anchors",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "1) One human, one account. 2) Local midnight = hard wall. 3) One proof per activity/day. 4) Quizzes = one-take. 5) Visibility public by default (private auditable). 6) Zero tolerance falsification. 7) Exceptions are explicit & rare. Aura of Factuality: Logs & timestamps are authoritative.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-studio-principles",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Studio Ethos & Principles",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Principles: Collaborative inquiry • Media co-creation • Shared cultural stewardship. Ethos: Treat media as environments to inhabit and remake • Not a lecture course but a participatory ritual • Enter with curiosity, co-responsibility, and a drive to unmake/remake.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-learning-goals",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Learning Goals (as a Cultural System)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Understand media as symbolic infrastructure; practice shared authorship; build frameworks for collective critique and speculative design; develop mood-awareness; engage in feedback rituals as communal epistemic scaffolding.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-core-practices",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Core Practices",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Weekly Co-Readings (Perusall Commons) – Collaborative annotation and inquiry. Studio Time (In-Person Encounters) – Tues co-theorize; Thurs co-make. Zine Assembly Line – Co-publish a zine every three weeks. Media Ritual Design – Invent speculative media systems/rituals. Commons Curation – Contribute artifacts to a shared media wall.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-grading-philosophy",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Grading Philosophy",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Assess engagement with the commons. Show curiosity, give/receive feedback, take symbolic responsibility. Grades are provisional rituals open to revision via deeper engagement. Full / Zero credit is the baseline. Exceptional Engagement (EE) adds +10 pts for standout craft or insight. Students may self-nominate or upvote peers.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-tools-of-the-commons",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Tools of the Commons",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Perusall • Zine machine • Teams • Shared Miro Board.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-community-agreements",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Community Agreements",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Everyone is a teacher; everyone is a student • No performance of knowing; honor unknowing • Name power without reproducing it • Mistakes are offerings • Respect timelines, boundaries, and weirdness.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-institutional-notes",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Institutional Notes",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Accessibility needs will be honored in alignment with ADAPTS. Title IX disclosures follow university policy. This syllabus is a mutable document shaped by collective needs and seasonal conditions.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "info-final-message",
+      "channel": "A",
+      "t": 0,
+      "type": "info",
+      "title": "Final Message",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "You are not here to consume content. You are here to contribute to culture.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-mcluhan-understanding-media",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "Understanding Media: The Extensions of Man (Marshall McLuhan)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Full book for primer/extensions. Excerpts are assigned separately.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-geertz-impact-culture",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "The Impact of the Concept of Culture on the Concept of Man (Clifford Geertz)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "General reading on culture concepts. Specific 'Aura of Factuality' is assigned separately.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-plato-phaedrus",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "Phaedrus (Plato)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Focus on memory & writing.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-borges-library-babel",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "The Library of Babel (Jorge Luis Borges)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Fiction on libraries and information organization.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-calvino-cybernetics-ghosts",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "Cybernetics and Ghosts (Italo Calvino)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Fiction on systems and meaning.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-nelson-xanadu",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "Xanadu fragments (Ted Nelson)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Key texts on hypertext concepts.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-innis-bias-communication",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "The Bias of Communication (Harold Innis)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Full book on media biases shaping societies. Excerpts are assigned separately.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-noble-algorithms-oppression",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "Algorithms of Oppression (S. Noble)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Key text on algorithmic bias. Excerpts are assigned separately.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-postman-amusing-ourselves",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "Amusing Ourselves to Death (Neil Postman)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Critique of media's impact on public discourse.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-heidegger-question-tech",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "The Question Concerning Technology (Martin Heidegger)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Philosophical inquiry into technology's essence.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-hui-question-tech-china",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "The Question Concerning Technology in China (Yuk Hui)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Exploring technology from a non-Western perspective.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "sup-r-wang-blockchain-chicken-farm",
+      "channel": "A",
+      "t": 0,
+      "type": "supplementary_reading",
+      "title": "Blockchain Chicken Farm (X. Wang)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Contemporary ethnography on technology and society.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "w1-perusall-reading-0",
+      "channel": "B",
+      "t": 1,
+      "type": "assignment",
+      "title": "Sign up for Discussion Leader",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "As discussion leader, you become the class expert on your assigned reading. Your job is not to lecture but to facilitate meaningful conversation that helps the class engage deeply with the material. Think of yourself as a curator of ideas and a catalyst for collective thinking.",
+      "tags": [
+        "Frequency: One session per student",
+        "Duration: 20-25 minutes of class time",
+        "Format: Interactive presentation + facilitated discussion",
+        "Follow-up: 500-word synthesis write-up due within 48 hours",
+        "Weight: 20% of final grade"
+      ],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "w1-activity-syllabus-walkthrough",
+      "channel": "A",
+      "t": 0,
+      "type": "activity",
+      "title": "Syllabus/OS Walkthrough",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Workshop: Learn course OS, intro to 'medium as extension'.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "w1-activity-analysis-discussion",
+      "channel": "A",
+      "t": 0,
+      "type": "discussion",
+      "title": "What counts as analysis here?",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Discussion on types of analysis in the course and tool usage is valid here",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "w1-activity-figjam-basics",
+      "channel": "A",
+      "t": 1,
+      "type": "activity",
+      "title": "FigJam Basics",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Workshop: Visualizing media arguments.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "m02-r2-29",
+      "channel": "B",
+      "t": 4,
+      "type": "video",
+      "title": "Ptah Creating the World with Words (Bob Brier)",
+      "authors": [],
+      "url": "https://www.youtube.com/watch?v=FZCANtv1h9c",
+      "link_label": "",
+      "note": "Decoding Secrets of the Hieroglyphs (Part 8 of 24)",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 5,
+      "week": 3
+    },
+    {
+      "id": "m02-r4-31",
+      "channel": "A",
+      "t": 11,
+      "type": "reading",
+      "title": "The Bias of Communication",
+      "authors": [
+        "Harold A. Innis"
+      ],
+      "url": "https://archive.org/details/biasofcommunicat0000inni",
+      "link_label": "Archive.org copy of Innis’s The Bias of Communication",
+      "note": "Harold Innis distinguishes between time-biased media (durable, tradition-preserving, suited for religious or hierarchical societies) and space-biased media (light, portable, enabling expansion and administration). He argues that the balance of media forms profoundly shapes the structure and durability of civilizations, anticipating later work by McLuhan and Peters.",
+      "tags": [
+        "Innis",
+        "communication theory",
+        "time-biased media",
+        "space-biased media",
+        "media history"
+      ],
+      "arc": "Operators and Communication",
+      "img": "",
+      "week": 6
+    },
+    {
+      "id": "m02-r5-32",
+      "channel": "B",
+      "t": 11,
+      "type": "audio",
+      "title": "Ten Thousand Years (99% Invisible)",
+      "authors": [],
+      "url": "https://99percentinvisible.org/episode/ten-thousand-years/",
+      "link_label": "",
+      "note": "On designing for deep future (Ray Cats myth)",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 6
+    },
+    {
+      "id": "m02-r6-33",
+      "channel": "B",
+      "t": 11,
+      "type": "video",
+      "title": "How Stories Last (Neil Gaiman)",
+      "authors": [],
+      "url": "https://www.youtube.com/watch?v=Xn2n7N7Q2vw",
+      "link_label": "",
+      "note": "Neil's talk will explore the way stories, myths and tales survive over great lengths of time and why creating for the future means making works that will endure within the oral tradition.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 6
+    },
+    {
+      "id": "w2-activity-history-intro",
+      "channel": "A",
+      "t": 2,
+      "type": "activity",
+      "title": "History & Intro to Media Studies",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Mini Lecture: History and Intro to Media Studies.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "w2-activity-text-to-artifact",
+      "channel": "A",
+      "t": 3,
+      "type": "activity",
+      "title": "Text-to-Artifact: extract key claims",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Workshop: Extract key claims from readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "w2-rr-due",
+      "channel": "B",
+      "t": 3,
+      "type": "assignment",
+      "title": "Reading Response (Week 2)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "m03-r3-37",
+      "channel": "B",
+      "t": 12,
+      "type": "audio",
+      "title": "PROTO (AI Chorus) (Holly Herndon)",
+      "authors": [],
+      "url": "https://unfoldingai.mit.edu/panelist/holly-herndon/",
+      "link_label": "",
+      "note": "AI 'Spawn' trained through ritual live singing",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "m03-r4-38",
+      "channel": "B",
+      "t": 16,
+      "type": "artifact",
+      "title": "Sunspring (AI Screenplay & Film) (Oscar Sharp, Ross Goodwin)",
+      "authors": [],
+      "url": "https://www.youtube.com/watch?v=LY7x2Ihqjmc",
+      "link_label": "",
+      "note": "Short film with AI-written script",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "w3-activity-aura-debate",
+      "channel": "B",
+      "t": 7,
+      "type": "discussion",
+      "title": "Is aura dead?",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Debate: Is aura dead after mechanical reproduction?",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 2,
+      "week": 4
+    },
+    {
+      "id": "w4-rr-due",
+      "channel": "B",
+      "t": 6,
+      "type": "assignment",
+      "title": "Reading Response (Week 4)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 4 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 0,
+      "week": 4
+    },
+    {
+      "id": "guest-jordan-caldwell-72",
+      "channel": "B",
+      "t": 22,
+      "type": "discussion",
+      "title": "Guest: Jordan Caldwell",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Jordan Caldwell is an artist and experience designer working at the intersection of Black futurism, speculative media, and participatory design, best known as a co-creator of the limited-edition art book and worldbuilding project Black Metal. Their chapter, Training Grounds, frames space travel as an inward journey, offering guided exercises that translate symbolic systems into accessible self-design practices. Caldwell’s broader practice bridges art, technology, and community activation, developing protocols and events that link speculative futures to embodied transformation.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 3,
+      "week": 12
+    },
+    {
+      "id": "guest-ben-caldwell-74",
+      "channel": "A",
+      "t": 21,
+      "type": "discussion",
+      "title": "Potential Guest: Ben Caldwell",
+      "authors": [],
+      "url": "https://artandpractice.org/exhibitions/exhibition/kaos-theory-the-afrokosmic-media-arts-of-ben-caldwell/",
+      "link_label": "",
+      "note": "L.A. Rebellion / KAOS Network",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 3,
+      "week": 11
+    },
+    {
+      "id": "guest-karl-baumann-75",
+      "channel": "A",
+      "t": 21,
+      "type": "discussion",
+      "title": "Potential Guest: Karl Baumann",
+      "authors": [],
+      "url": "https://vimeo.com/211625350",
+      "link_label": "",
+      "note": "Sankofa City — community AR futures",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 2,
+      "week": 11
+    },
+    {
+      "id": "w5-rr-due",
+      "channel": "B",
+      "t": 8,
+      "type": "assignment",
+      "title": "Reading Response (Week 5)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 5 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 5
+    },
+    {
+      "id": "w6-sp1-due",
+      "channel": "B",
+      "t": 10,
+      "type": "assignment",
+      "title": "Short Paper 1: Media-History Case Study",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Choose a specific moment in media history and analyze how the introduction, evolution, or disruption of a media technology changed social relationships, consciousness, or power structures. Your analysis should demonstrate understanding of course concepts while making an original argument about your chosen case.",
+      "tags": [
+        "NEWSPAPER",
+        "HYPERTEXT"
+      ],
+      "arc": "",
+      "img": "https://img.freepik.com/premium-vector/newspaper-icon-vector-design-template-white-background_731715-1364.jpg",
+      "order": 1,
+      "week": 6
+    },
+    {
+      "id": "w6-rr-due",
+      "channel": "B",
+      "t": 11,
+      "type": "assignment",
+      "title": "Reading Response (Week 6)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 6 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 6
+    },
+    {
+      "id": "w7-rr-due",
+      "channel": "B",
+      "t": 12,
+      "type": "assignment",
+      "title": "Reading Response (Week 7)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 7 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "m07-r2-47",
+      "channel": "B",
+      "t": 6,
+      "type": "discussion",
+      "title": "Guest: Jay Bolter",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "",
+      "tags": [
+        "Remediation",
+        "Reality Media"
+      ],
+      "arc": "",
+      "img": "",
+      "order": 1,
+      "week": 4
+    },
+    {
+      "id": "guest-ben-brewer-80",
+      "channel": "B",
+      "t": 7,
+      "type": "discussion",
+      "title": "Guest: Ben Brewer",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Benjamin Brewer is a philosopher whose work examines how media technologies transform memory, temporality, and historical understanding. Drawing on German and continental traditions from Heidegger and Benjamin to Derrida and Arendt, he frames memory in technological modernity as a site of non-closure—preserving the remains of the past without sealing them into stable identity or linear progress.\n\nBrewer earned his Ph.D. in philosophy (comparative literature minor) from Emory University in 2022. His dissertation, Memory Remains: Community after Technology in Heidegger and Benjamin, explored how media alter experience and remembrance, linking these changes to the political stakes of historical time. As an Early Career Fellow in the “Future Perfect” research area, he developed Misadventures of Difference, a project on temporality, nationalism, and race in post-Kantian and phenomenological thought.\n\nBenjamin Brewer is a philosopher examining how media technologies transform memory, temporality, and historical understanding, drawing on thinkers from Heidegger and Benjamin to Derrida and Arendt. His work frames memory in technological modernity as a site of non-closure—preserving the past’s remains without fixing them into stable identity or linear progress. Through projects like Memory Remains and Misadventures of Difference, he links media’s reshaping of experience to the political stakes of history, nationalism, and identity.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 3,
+      "week": 4
+    },
+    {
+      "id": "w9-rr-due",
+      "channel": "B",
+      "t": 19,
+      "type": "assignment",
+      "title": "SHORT PAPER 2: Spacing/Presence Analysis",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Analyze how a specific media technology or platform shapes experiences of space, time, presence, or social distance. Your analysis should examine both how the medium structures these experiences and how users adapt, resist, or creatively appropriate spatial/temporal affordances.",
+      "tags": [
+        "RADIO",
+        "GAME",
+        "VIDEO"
+      ],
+      "arc": "",
+      "img": "https://static.vecteezy.com/system/resources/previews/060/182/845/non_2x/space-time-outline-icon-eps-10-file-vector.jpg",
+      "order": 0,
+      "week": 10
+    },
+    {
+      "id": "w12-reading-finn-algorithms-want",
+      "channel": "B",
+      "t": 24,
+      "type": "reading",
+      "title": "What Algorithms Want (selections) (Kevin Finn)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 12 reading.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 13
+    },
+    {
+      "id": "w12-rr-due",
+      "channel": "B",
+      "t": 23,
+      "type": "assignment",
+      "title": "Reading Response (Week 12)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 12 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 12
+    },
+    {
+      "id": "guest-carl-disalvo-77",
+      "channel": "B",
+      "t": 20,
+      "type": "discussion",
+      "title": "Potential Guest: Carl DiSalvo",
+      "authors": [],
+      "url": "https://mitpress.mit.edu/9780262528221/adversarial-design/",
+      "link_label": "",
+      "note": "Author of Adversarial Design",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 3,
+      "week": 11
+    },
+    {
+      "id": "guest-heidi-biggs-78",
+      "channel": "B",
+      "t": 21,
+      "type": "discussion",
+      "title": "Potential Guest: Heidi Biggs",
+      "authors": [],
+      "url": "https://dl.acm.org/doi/10.1145/3706598.3714067",
+      "link_label": "",
+      "note": "Queer ecologies & fabulation",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 5,
+      "week": 11
+    },
+    {
+      "id": "guest-richmond-y-wong-79",
+      "channel": "B",
+      "t": 21,
+      "type": "discussion",
+      "title": "Potential Guest: Richmond Y. Wong",
+      "authors": [],
+      "url": "https://dl.acm.org/doi/10.1145/3064663.3064682",
+      "link_label": "",
+      "note": "Design fiction & sensing technologies",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 4,
+      "week": 11
+    },
+    {
+      "id": "w13-rr-due",
+      "channel": "B",
+      "t": 25,
+      "type": "assignment",
+      "title": "Reading Response (Week 13)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 13 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 0,
+      "week": 13
+    },
+    {
+      "id": "w14-rr-due",
+      "channel": "B",
+      "t": 27,
+      "type": "assignment",
+      "title": "Reading Response (Week 14)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 14 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 14
+    },
+    {
+      "id": "w15-final-present",
+      "channel": "A",
+      "t": 29,
+      "type": "discussion",
+      "title": "Final Exhibit Presentations",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Final Collaborative Exhibit: Live presentation (10–12 min) + shared artifact (zine, installation, or digital demo). Submit exhibit note (2–3 pages).",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 16
+    },
+    {
+      "id": "final-project-draft-due",
+      "channel": "B",
+      "t": 29,
+      "type": "assignment",
+      "title": "Sankofa Futures Final presentations and submission",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 16: Final presentations and submission",
+      "tags": [],
+      "arc": "",
+      "img": "https://www.adinkrasymbols.org/adinkra/sankofa-medium.png",
+      "week": 16
+    },
+    {
+      "id": "final-project-due",
+      "channel": "B",
+      "t": 29,
+      "type": "assignment",
+      "title": "Final Project Due",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "AI-Assisted Remediation / World-Building: 1700–2000 word PDF + Works Cited (MLA). Rubric: Integration of authors, Quality of projection, Contextual nuance, Rigor, Style.",
+      "tags": [],
+      "arc": "",
+      "img": "https://www.adinkrasymbols.org/adinkra/sankofa-medium.png",
+      "week": 16
+    },
+    {
+      "id": "1nmb2mk7",
+      "channel": "YouTube",
+      "t": 0,
+      "type": "video lecture",
+      "title": "Niklas Luhmann: Function, Code, and Ontology of the Media",
+      "authors": [
+        "Hans-Georg Moeller"
+      ],
+      "url": "https://www.youtube.com/watch?v=kY382I7B_7A",
+      "link_label": "Video Lecture",
+      "note": "Professor Hans-Georg Moeller explores Niklas Luhmann's media theory, distinguishing it from manipulation theories like Chomsky's. He argues Luhmann's theory applies to social media and emphasizes media's role in constructing 'what is known to be known' (als bekannt bekannt). The video covers key concepts like media's function to 'irritate' society, self-obsolescence, and the distinction between information and non-information. It also touches on Luhmann's 'second reality' (apparent reality constructed through media) and Kantian transcendental idealism in relation to media. Moeller is a professor at the Philosophy and Religious Studies Department at the University of Macau, author of 'The Radical Luhmann' and 'Luhmann Explained: From Souls to Systems'.",
+      "tags": [
+        "media theory",
+        "philosophy",
+        "Luhmann",
+        "social media",
+        "Chomsky"
+      ],
+      "arc": "media systems",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "qt16rgg1",
+      "channel": "YouTube",
+      "t": 0,
+      "type": "video lecture",
+      "title": "Niklas Luhmann: Function, Code, and Ontology of the Media",
+      "authors": [
+        "Hans-Georg Moeller"
+      ],
+      "url": "https://www.youtube.com/watch?v=kY382I7B_7A",
+      "link_label": "Video Lecture",
+      "note": "Professor Hans-Georg Moeller explores Niklas Luhmann's media theory, distinguishing it from manipulation theories like Chomsky's. He argues Luhmann's theory applies to social media and emphasizes media's role in constructing 'what is known to be known' (als bekannt bekannt). The video covers key concepts like media's function to 'irritate' society, self-obsolescence, and the distinction between information and non-information. It also touches on Luhmann's 'second reality' (apparent reality constructed through media) and Kantian transcendental idealism in relation to media. Moeller is a professor at the Philosophy and Religious Studies Department at the University of Macau, author of 'The Radical Luhmann' and 'Luhmann Explained: From Souls to Systems'.",
+      "tags": [
+        "media theory",
+        "philosophy",
+        "Luhmann",
+        "social media",
+        "Chomsky"
+      ],
+      "arc": "media systems",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "c4or3ghi",
+      "channel": "Carefree Wandering",
+      "t": 0,
+      "type": "lecture",
+      "title": "Walter Benjamin: The First Theory of New Media",
+      "authors": [
+        "Hans-Georg Moeller"
+      ],
+      "url": "https://www.youtube.com/watch?v=A9hRJ88BqmM",
+      "link_label": "Video on Walter Benjamin",
+      "note": "A lecture on Walter Benjamin's media theory, focusing on his seminal essay 'The Work of Art in the Age of Mechanical Reproduction'. The video discusses Benjamin's ideas on mass media, aura, and reproducibility, which are foundational concepts in media studies. Featuring Professor Hans-Georg Moeller.",
+      "tags": [
+        "Walter Benjamin",
+        "media theory",
+        "Frankfurt School",
+        "philosophy of media",
+        "The Work of Art in the Age of Mechanical Reproduction"
+      ],
+      "arc": "Media Theory and Research",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "08p6p5oi",
+      "channel": "A",
+      "t": 0,
+      "type": "lecture",
+      "title": "Walter Benjamin: The First Theory of New Media",
+      "authors": [
+        "Hans-Georg Moeller"
+      ],
+      "url": "https://www.youtube.com/watch?v=A9hRJ88BqmM",
+      "link_label": "Video on Walter Benjamin",
+      "note": "A lecture on Walter Benjamin's media theory, focusing on his seminal essay 'The Work of Art in the Age of Mechanical Reproduction'. The video discusses Benjamin's ideas on mass media, aura, and reproducibility, which are foundational concepts in media studies. Featuring Professor Hans-Georg Moeller.",
+      "tags": [
+        "Walter Benjamin",
+        "media theory",
+        "Frankfurt School",
+        "philosophy of media",
+        "The Work of Art in the Age of Mechanical Reproduction"
+      ],
+      "arc": "Media Theory and Research",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "vmor70vb",
+      "channel": "A",
+      "t": 0,
+      "type": "lecture",
+      "title": "Walter Benjamin: The First Theory of New Media",
+      "authors": [
+        "Hans-Georg Moeller"
+      ],
+      "url": "https://www.youtube.com/watch?v=A9hRJ88BqmM",
+      "link_label": "Video on Walter Benjamin",
+      "note": "A lecture on Walter Benjamin's media theory, focusing on his seminal essay 'The Work of Art in the Age of Mechanical Reproduction'. The video discusses Benjamin's ideas on mass media, aura, and reproducibility, which are foundational concepts in media studies. Featuring Professor Hans-Georg Moeller.",
+      "tags": [
+        "Walter Benjamin",
+        "media theory",
+        "Frankfurt School",
+        "philosophy of media",
+        "The Work of Art in the Age of Mechanical Reproduction"
+      ],
+      "arc": "Media Theory and Research",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "w8bfr8h2",
+      "channel": "B",
+      "t": 3,
+      "type": "artifact",
+      "title": "THE WAY OF CODE: The Timeless Art of Vibe Coding",
+      "authors": [
+        "Rick Rubin",
+        "Lao Tzu"
+      ],
+      "url": "https://www.thewayofcode.com/",
+      "link_label": "The Way of Code",
+      "note": "An artistic and philosophical adaptation of Lao Tzu's Tao Te Ching by Rick Rubin. It applies ancient wisdom to the modern practice of coding, exploring concepts like duality, non-action, and emergence from emptiness, with corresponding code snippets that visually represent the ideas.",
+      "tags": [
+        "Taoism",
+        "philosophy",
+        "code",
+        "art",
+        "Rick Rubin"
+      ],
+      "arc": "Art and Media",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "h5rq3awp",
+      "channel": "B",
+      "t": 15,
+      "type": "video",
+      "title": "How The Attention Economy is Devouring Gen Z | The Ezra Klein Show",
+      "authors": [
+        "Ezra Klein",
+        "Kyla Scanland"
+      ],
+      "url": "https://www.youtube.com/watch?v=cZO1B4fZlOw",
+      "link_label": "Video on the attention economy and Gen Z",
+      "note": "An interview with Kyla Scanland on the attention economy and its impact on Gen Z. The discussion covers Gen Z's economic outlook, the 'barbell theory' of their responses to economic precarity, and the role of AI and social media in creating a 'scarcity of truth'. It also touches on how attention has become a foundational economic input.",
+      "tags": [
+        "attention economy",
+        "Gen Z",
+        "social media",
+        "AI",
+        "economics",
+        "Ezra Klein"
+      ],
+      "arc": "New Media and the Economy",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "4ivk7fau",
+      "channel": "B",
+      "t": 18,
+      "type": "video",
+      "title": "Humans Need Not Apply",
+      "authors": [
+        "CGP Grey"
+      ],
+      "url": "https://www.youtube.com/watch?v=7Pq-S557XQU",
+      "link_label": "Video on automation and labor",
+      "note": "A video by CGP Grey that discusses the impact of automation and artificial intelligence on the job market. It uses the analogy of horses being displaced by cars to explain how 'mechanical minds' are replacing human labor, not just in manual tasks but also in skilled and creative professions.",
+      "tags": [
+        "AI",
+        "automation",
+        "labor",
+        "economics",
+        "future of work"
+      ],
+      "arc": "New Media and the Economy",
+      "img": "",
+      "order": 1,
+      "week": 10
+    },
+    {
+      "id": "12qdjlw6",
+      "channel": "A",
+      "t": 19,
+      "type": "artifact",
+      "title": "\"THE THINKING MACHINE\" 1968 NEW JERSEY BELL TELEPHONE COMPANY MIT COMPUTERS EDUCATIONAL FILM",
+      "authors": [
+        "New Jersey Bell Telephone Company"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ho5fy3BieSM",
+      "link_label": "Video of The Thinking Machine",
+      "note": "A 1968 educational film from New Jersey Bell Telephone Company, featuring early computers at MIT. The film explores the concept of 'thinking machines' and shows demonstrations of early AI and human-computer interaction.",
+      "tags": [
+        "history of computing",
+        "AI",
+        "cybernetics",
+        "media history",
+        "educational film"
+      ],
+      "arc": "Cybernetics",
+      "img": "",
+      "order": 1,
+      "week": 10
+    },
+    {
+      "id": "xad8gs1f",
+      "channel": "B",
+      "t": 16,
+      "type": "artifact",
+      "title": "The Flexipede (1967, computer animation)",
+      "authors": [
+        "John H. Whitney Sr."
+      ],
+      "url": "https://www.youtube.com/watch?v=aVQHYeUHBXM",
+      "link_label": "Video of The Flexipede",
+      "note": "A 1967 computer animation by John H. Whitney Sr., presented as an artifact from the 'Cybernetic Serendipity' exhibition. The film uses mathematical principles and early computer graphics to create a hypnotic, undulating visual pattern.",
+      "tags": [
+        "computer animation",
+        "history of computing",
+        "media art",
+        "Cybernetic Serendipity",
+        "John H. Whitney Sr."
+      ],
+      "arc": "Art and Media",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "576ba3fv",
+      "channel": "B",
+      "t": 25,
+      "type": "reading",
+      "title": "K Allado McDowell - Designing Neural Media",
+      "authors": [
+        "K Allado-McDowell"
+      ],
+      "url": "https://www.youtube.com/watch?v=8_XiLQjxHVI",
+      "link_label": "Video on Neural Media",
+      "note": "K Allado-McDowell's lecture explores a historical and philosophical typology of media, dividing it into broadcast, immersive, network, and neural categories. The talk focuses on the emergence of 'neural media' and its implications for identity and consciousness, drawing on historical context from Fred Turner and concepts like 'embedding' and 'interpolation.'",
+      "tags": [
+        "AI",
+        "neural media",
+        "media theory",
+        "Fred Turner",
+        "identity",
+        "typology of media"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 1,
+      "week": 13
+    },
+    {
+      "id": "gi2v6vqe",
+      "channel": "A",
+      "t": 10,
+      "type": "reading",
+      "title": "Encoding and Decoding in the Television Discourse",
+      "authors": [
+        "Stuart Hall"
+      ],
+      "url": "https://spstudentenhancement.files.wordpress.com/2015/03/stuart-hall-1980.pdf",
+      "link_label": "Essay PDF: Encoding/Decoding",
+      "note": "Hall’s foundational model of communication showing how media texts are encoded with preferred meanings and decoded through dominant, negotiated, or oppositional readings.",
+      "tags": [
+        "Stuart Hall",
+        "encoding/decoding",
+        "representation",
+        "ideology",
+        "media literacy"
+      ],
+      "arc": "Cultural Studies & Popular Culture",
+      "img": "",
+      "week": 6
+    },
+    {
+      "id": "643bx4ff",
+      "channel": "A",
+      "t": 11,
+      "type": "reading",
+      "title": "Notes on Deconstructing ‘the Popular’",
+      "authors": [
+        "Stuart Hall"
+      ],
+      "url": "https://la.utexas.edu/users/hcleaver/357k/HallPopularCulture.pdf",
+      "link_label": "Essay PDF: The Popular",
+      "note": "Hall reframes ‘popular culture’ as a site of struggle where meanings are continuously made and remade—ideal for analyzing pulp fiction, tabloids, or today’s AI-generated ‘slop.’",
+      "tags": [
+        "popular culture",
+        "low culture",
+        "hegemony",
+        "mass culture",
+        "cultural struggle"
+      ],
+      "arc": "Cultural Studies & Popular Culture",
+      "img": "",
+      "week": 6
+    },
+    {
+      "id": "iz1uls2f",
+      "channel": "A",
+      "t": 4,
+      "type": "reading",
+      "title": "The World of Wrestling",
+      "authors": [
+        "Roland Barthes"
+      ],
+      "url": "https://web.mit.edu/21l.432/www/readings/Barthes_WorldOfWrestling.pdf",
+      "link_label": "Essay PDF: World of Wrestling",
+      "note": "Barthes treats pro wrestling as a modern myth—an exaggerated theater where bodies and gestures encode moral narratives for mass audiences.",
+      "tags": [
+        "Roland Barthes",
+        "wrestling",
+        "mythologies",
+        "semiotics",
+        "spectacle"
+      ],
+      "arc": "Signs and Semiotics",
+      "img": "",
+      "week": 3
+    },
+    {
+      "id": "zd6p4bnr",
+      "channel": "B",
+      "t": 17,
+      "type": "video",
+      "title": "How Every Movie & Video Game Tricks Your Brain",
+      "authors": [
+        "Joe Hanson"
+      ],
+      "url": "https://www.youtube.com/watch?v=nR2YJN4OEL4",
+      "link_label": "Video on perception and motion",
+      "note": "Explains how movies and video games create the illusion of motion through 'apparent motion,' a perceptual trick traced back to 19th-century toys. Argues that the brain, not the eye, is responsible, linking this effect to evolutionary survival mechanisms.",
+      "tags": [
+        "perception",
+        "film",
+        "video games",
+        "neuroscience",
+        "media theory"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "3g5mxca4",
+      "channel": "A",
+      "t": 10,
+      "type": "video",
+      "title": "Race, Gender, Class in the Media",
+      "authors": [
+        "Stuart Hall"
+      ],
+      "url": "https://www.youtube.com/watch?v=FWP_N_FoW-I",
+      "link_label": "Video on media, race, gender, and class",
+      "note": "Stuart Hall examines how media representations shape and reinforce ideas about race, gender, and class. He explores how media serves as a key site where dominant ideologies are both challenged and maintained.",
+      "tags": [
+        "Stuart Hall",
+        "media",
+        "race",
+        "gender",
+        "class",
+        "representation",
+        "ideology"
+      ],
+      "arc": "Media and Representation",
+      "img": "",
+      "week": 6
+    },
+    {
+      "id": "ga811pku",
+      "channel": "A",
+      "t": 4,
+      "type": "video",
+      "title": "How to Read the Signs in the News",
+      "authors": [
+        "Roland Barthes"
+      ],
+      "url": "https://www.youtube.com/watch?v=FeF6O6E9RQ8&list=PLzGHKb8i9vTzC9K1FM7wdyXFZATWrSs-8&index=4",
+      "link_label": "Video on semiotics and the news",
+      "note": "Roland Barthes introduces semiotics as a method for decoding media. He shows how everyday news stories contain deeper symbolic meanings that reflect cultural myths and social ideologies.",
+      "tags": [
+        "Roland Barthes",
+        "semiotics",
+        "news",
+        "myth",
+        "cultural analysis",
+        "ideology"
+      ],
+      "arc": "Signs and Semiotics",
+      "img": "",
+      "week": 3
+    },
+    {
+      "id": "uxt3zlhc",
+      "channel": "B",
+      "t": 4,
+      "type": "artifact",
+      "title": "SHRDLU in Action",
+      "authors": [
+        "Terry Winograd"
+      ],
+      "url": "https://www.youtube.com/watch?v=bo4RvYJYOzI",
+      "link_label": "Video of SHRDLU",
+      "note": "A demonstration of SHRDLU, an early natural language understanding program developed by Terry Winograd at MIT. The video shows a user interacting with the program to manipulate a virtual block world using simple English commands.",
+      "tags": [
+        "AI",
+        "natural language processing",
+        "history of computing",
+        "Terry Winograd",
+        "SHRDLU"
+      ],
+      "arc": "Word to World",
+      "img": "",
+      "order": 4,
+      "week": 3
+    },
+    {
+      "id": "6aebl5ty",
+      "channel": "B",
+      "t": 16,
+      "type": "video",
+      "title": "A Brief History of Computer Animation: 1942-1963",
+      "authors": [
+        "picsandportraits"
+      ],
+      "url": "https://www.youtube.com/watch?v=w1kRcfs1GNs",
+      "link_label": "Video on computer animation history",
+      "note": "A video providing a summary of the history of computer animation, from early techniques like the zoetrope to the pioneering work of John Whitney and the first digitally animated films from Bell Labs. It traces the shift from traditional hand-drawn animation to the use of computers for creating moving images.",
+      "tags": [
+        "computer animation",
+        "history of computing",
+        "media history",
+        "visual culture"
+      ],
+      "arc": "Visual Culture",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "vd1mmj4z",
+      "channel": "A",
+      "t": 19,
+      "type": "reading",
+      "title": "Computing Machinery and Intelligence",
+      "authors": [
+        "Alan Turing"
+      ],
+      "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+      "link_label": "Turing’s Computing Machinery and Intelligence (Mind, 1950)",
+      "note": "Alan Turing’s landmark essay asks 'Can machines think?' and proposes the Imitation Game (now called the Turing Test) as a way to explore the question. He considers objections, anticipates AI research, and frames computation as a medium for intelligence. The piece bridges philosophy, media, and artificial intelligence.",
+      "tags": [
+        "Turing",
+        "AI",
+        "philosophy of mind",
+        "computation",
+        "media theory"
+      ],
+      "arc": "Computational Media",
+      "img": "",
+      "order": 0,
+      "week": 10
+    },
+    {
+      "id": "5bi2qttu",
+      "channel": "B",
+      "t": 16,
+      "type": "artifact",
+      "title": "One of the First Computer-Generated Films, from 1963 - AT&T Archives",
+      "authors": [
+        "Bell Laboratories"
+      ],
+      "url": "https://www.youtube.com/watch?v=RocLdMyUG-4",
+      "link_label": "Video on first computer film",
+      "note": "A 1963 computer-generated film from Bell Laboratories that simulates a two-gyro gravity-gradient attitude control system for a satellite. The video is a very early example of using computers for scientific visualization and animation.",
+      "tags": [
+        "computer animation",
+        "history of computing",
+        "media history",
+        "Bell Laboratories"
+      ],
+      "arc": "Cybernetics",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "dif4jiu6",
+      "channel": "A",
+      "t": 1,
+      "type": "video",
+      "title": "Blade Runner 2049 Baseline Test (Both Scenes)",
+      "authors": [
+        "Denis Villeneuve"
+      ],
+      "url": "https://www.youtube.com/watch?v=vrP-_T-h9YM",
+      "link_label": "Video of Blade Runner 2049 Baseline Test",
+      "note": "A video clip from the 2017 film *Blade Runner 2049* that features the 'baseline test,' a psychological examination used to assess the emotional stability of replicants. The test involves a series of questions and phrases designed to provoke a response, highlighting the film's themes of identity and humanity.",
+      "tags": [
+        "Blade Runner 2049",
+        "AI",
+        "film",
+        "science fiction",
+        "identity"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "itr88uls",
+      "channel": "B",
+      "t": 17,
+      "type": "artifact",
+      "title": "Westworld (1973) - First blend of CGI and live action in a feature film (HD)",
+      "authors": [
+        "Michael Crichton"
+      ],
+      "url": "https://www.youtube.com/watch?v=nILKFlpOZi0",
+      "link_label": "Video on Westworld CGI",
+      "note": "A video clip from the 1973 film *Westworld* showcasing one of the first uses of computer-generated imagery (CGI) in a feature film. The clip features the Gunslinger character and demonstrates primitive, pixilated CGI from his point of view.",
+      "tags": [
+        "CGI",
+        "film history",
+        "media history",
+        "Westworld",
+        "computer graphics"
+      ],
+      "arc": "Art and Media",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "iycjbwqg",
+      "channel": "B",
+      "t": 20,
+      "type": "video",
+      "title": "The Memory Maker | Blade Runner 2049 [Open Matte]",
+      "authors": [
+        "Denis Villeneuve"
+      ],
+      "url": "https://www.youtube.com/watch?v=AS_QN4IrWcU",
+      "link_label": "Video on The Memory Maker",
+      "note": "A video clip from the 2017 film *Blade Runner 2049* featuring a character who creates artificial memories. The video explores the distinction between real and constructed memories and highlights the role of memory in defining authentic human experience.",
+      "tags": [
+        "Blade Runner 2049",
+        "AI",
+        "film",
+        "memory",
+        "philosophy"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 4,
+      "week": 11
+    },
+    {
+      "id": "90ncf0ny",
+      "channel": "B",
+      "t": 16,
+      "type": "video",
+      "title": "Expanded Cinema: Part Four: Cybernetic Cinema and Computer Films with Casey Reas & Larry Cuba",
+      "authors": [
+        "Casey Reas",
+        "Larry Cuba"
+      ],
+      "url": "https://www.youtube.com/watch?v=SNPXXm9IfOk",
+      "link_label": "Video on Expanded Cinema",
+      "note": "A discussion on Part Four of the book *Expanded Cinema*, focusing on cybernetic cinema and computer films. The talk explores the relationship between art and technology, the role of coding for artists, the evolution of computer animation, and the future of media in the age of virtual reality and AI.",
+      "tags": [
+        "cybernetics",
+        "expanded cinema",
+        "media theory",
+        "computer films",
+        "AI"
+      ],
+      "arc": "Cybernetics",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "4e7e89wy",
+      "channel": "A",
+      "t": 16,
+      "type": "reading",
+      "title": "Persuasive Games: The Expressive Power of Videogames",
+      "authors": [
+        "Ian Bogost"
+      ],
+      "url": "https://luisnavarrete.com/USC/pdf/Bogost2.pdf",
+      "link_label": "Book page for Persuasive Games",
+      "note": "Ian Bogost introduces the concept of procedural rhetoric, arguing that videogames make arguments not through words or images but through rules and interactions. He shows how games persuade by modeling processes, reframing interactivity as a form of media critique and political discourse.",
+      "tags": [
+        "Ian Bogost",
+        "video games",
+        "procedural rhetoric",
+        "interaction",
+        "media theory"
+      ],
+      "arc": "Game Studies and Media",
+      "img": "",
+      "order": 0,
+      "week": 9
+    },
+    {
+      "id": "j3k1g8d6",
+      "channel": "A",
+      "t": 15,
+      "type": "video",
+      "title": "Death of the Follower & the Future of Creativity on the Web",
+      "authors": [
+        "Jack Conte"
+      ],
+      "url": "https://www.youtube.com/watch?v=hwn6-8XpIuE",
+      "link_label": "Video on future of creativity",
+      "note": "Jack Conte traces the internet’s evolution from Web 1.0 to algorithm-driven feeds, arguing that the 'follower' model is declining. He critiques algorithmic discovery for undermining creator-led communities and advocates for a 'True Fan Economy' built on direct relationships.",
+      "tags": [
+        "internet",
+        "creativity",
+        "algorithms",
+        "social media",
+        "Web 2.0"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "order": 1,
+      "week": 8
+    },
+    {
+      "id": "vafpeclq",
+      "channel": "B",
+      "t": 17,
+      "type": "video",
+      "title": "What Binge Watching Does To Your Brain | Let Lee Explain",
+      "authors": [
+        "Lee"
+      ],
+      "url": "https://www.youtube.com/watch?v=44maP6YAELY",
+      "link_label": "Video on binge-watching",
+      "note": "Explores the psychological effects of binge-watching, comparing it to addiction. Describes dopamine cycles, completion drives, and the negative consequences of stress and anxiety, while showing how streaming platforms are designed to maximize engagement.",
+      "tags": [
+        "binge watching",
+        "psychology",
+        "neuroscience",
+        "streaming",
+        "media theory"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "fvnum8ia",
+      "channel": "B",
+      "t": 17,
+      "type": "video",
+      "title": "How Movies Control Your Brain",
+      "authors": [
+        "Vanessa Hill"
+      ],
+      "url": "https://www.youtube.com/watch?v=KyQYYLsXhqc",
+      "link_label": "Video on neuro-cinema",
+      "note": "Introduces 'neuro-cinema,' showing how films control attention and brain activity. fMRI studies reveal synchronized responses across audiences, highlighting the director’s power over perception and emotion. Considers the potential of interactive film experiences.",
+      "tags": [
+        "film",
+        "neuroscience",
+        "psychology",
+        "neuro-cinema",
+        "media theory"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "wcr1e9ka",
+      "channel": "A",
+      "t": 12,
+      "type": "reading",
+      "title": "The Soundscape: Our Sonic Environment and the Tuning of the World",
+      "authors": [
+        "R. Murray Schafer"
+      ],
+      "url": "https://monoskop.org/images/d/d4/Schafer_R_Murray_The_Soundscape_Our_Sonic_Environment_and_the_Tuning_of_the_World_1994.pdf",
+      "link_label": "PDF of The Soundscape",
+      "note": "R. Murray Schafer introduces the concept of the 'soundscape' as a way of studying environments through sound. He distinguishes hi-fi (natural, balanced) from lo-fi (noisy, industrial) soundscapes and develops acoustic ecology as a framework for understanding how human activity reshapes the sonic environment.",
+      "tags": [
+        "soundscape",
+        "acoustic ecology",
+        "R. Murray Schafer",
+        "media theory",
+        "environment"
+      ],
+      "arc": "Environmental Media",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "66gtj8ix",
+      "channel": "B",
+      "t": 5,
+      "type": "video",
+      "title": "The Poet Who Painted with His Words - Geneviève Emy",
+      "authors": [
+        "Geneviève Emy"
+      ],
+      "url": "https://www.youtube.com/watch?v=YJ0x1YOuMwQ",
+      "link_label": "Video on Guillaume Apollinaire",
+      "note": "Profiles poet Guillaume Apollinaire, highlighting his invention of the 'calligram' as an avant-garde form blending text and image. Situates him in the Parisian Bohemian scene and movements like Cubism and Surrealism.",
+      "tags": [
+        "poetry",
+        "avant-garde",
+        "Guillaume Apollinaire",
+        "surrealism",
+        "calligram"
+      ],
+      "arc": "Visual Culture",
+      "img": "",
+      "week": 3
+    },
+    {
+      "id": "2bgnhvgi",
+      "channel": "B",
+      "t": 18,
+      "type": "video",
+      "title": "Life After BOB: The Chalice Study",
+      "authors": [
+        "POTENTIAL GUEST: Shuruq Tramontini",
+        "Ian Cheng"
+      ],
+      "url": "https://shuruqtramontini.com/Thousand-Lives",
+      "link_label": "Life After BOB animated short",
+      "note": "An animated science-fictional parable by Ian Cheng, supported by creative technical artist Shuruq Tramontini. The work explores AI, identity, and the possibility of an artificial agent living one’s life more effectively than oneself, blending narrative film with game engine aesthetics.",
+      "tags": [
+        "AI",
+        "animation",
+        "Shuruq Tramontini",
+        "Ian Cheng",
+        "experimental narrative"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "order": 0,
+      "week": 10
+    },
+    {
+      "id": "3uzqoka5",
+      "channel": "B",
+      "t": 26,
+      "type": "video",
+      "title": "Writing Doom – Award-Winning Short Film on Superintelligence (2024)",
+      "authors": [
+        "Foregone Films"
+      ],
+      "url": "https://www.youtube.com/watch?v=xfMQ7hzyFW4",
+      "link_label": "Video on superintelligence",
+      "note": "Short film about writers tackling artificial superintelligence in fiction. References thought experiments like the paperclip maximizer to argue that a true ASI would be undefeatable, shifting the narrative toward human responsibility to prevent its creation.",
+      "tags": [
+        "AI",
+        "superintelligence",
+        "sci-fi",
+        "film",
+        "ethics"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 3,
+      "week": 14
+    },
+    {
+      "id": "6qda4j3g",
+      "channel": "B",
+      "t": 27,
+      "type": "video",
+      "title": "Language of Tomorrow: Lev Manovich at TEDxReset 2010",
+      "authors": [
+        "Lev Manovich"
+      ],
+      "url": "https://www.youtube.com/watch?v=tnZkeXCmvrM",
+      "link_label": "Video on cultural analytics",
+      "note": "Lev Manovich introduces 'cultural analytics,' applying data visualization to study culture. Demonstrates methods like panoramic visualizations of magazine covers and film sampling, arguing for open-source cultural analysis tools.",
+      "tags": [
+        "cultural analytics",
+        "data visualization",
+        "digital humanities",
+        "Lev Manovich",
+        "media theory"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "week": 14
+    },
+    {
+      "id": "6bd7gmdy",
+      "channel": "B",
+      "t": 24,
+      "type": "video",
+      "title": "The Incredible Machine (1968)",
+      "authors": [
+        "Bell Telephone Laboratories"
+      ],
+      "url": "https://www.youtube.com/watch?v=iwVu2BWLZqA",
+      "link_label": "Video on early computer technology",
+      "note": "A 1968 Bell Labs film showing computers applied to art and science. Demonstrates computer graphics, scientific visualization, and music composition, highlighting cybernetic approaches to complex systems like speech and hearing.",
+      "tags": [
+        "computer history",
+        "cybernetics",
+        "computer graphics",
+        "film",
+        "music"
+      ],
+      "arc": "Cybernetics",
+      "img": "",
+      "week": 13
+    },
+    {
+      "id": "59chlqii",
+      "channel": "B",
+      "t": 15,
+      "type": "artifact",
+      "title": "Can't Get You Out of My Head | Episode 6 | Are We Pigeon or Are We Dancer?",
+      "authors": [
+        "Adam Curtis"
+      ],
+      "url": "https://www.youtube.com/watch?v=X2qJ7eTirHI",
+      "link_label": "Video on individualism and data control",
+      "note": "Adam Curtis explores the decline of collective ideologies and the rise of individualism shaped by chaos theory, complexity science, and data technologies. Connects personal stories to the erosion of selfhood under algorithmic control.",
+      "tags": [
+        "Adam Curtis",
+        "documentary",
+        "individualism",
+        "algorithms",
+        "media theory"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "a2b78byq",
+      "channel": "B",
+      "t": 17,
+      "type": "artifact",
+      "title": "Saul Bass - Style is Substance",
+      "authors": [
+        "Saul Bass"
+      ],
+      "url": "https://www.youtube.com/watch?v=frWLpyI3lXY",
+      "link_label": "Video on Saul Bass's design",
+      "note": "Profiles Saul Bass’s philosophy that title sequences are integral to film storytelling. Advocates simplicity and minimalism, showing how 'style is substance' in his visual design work, exemplified by sequences like *Psycho*.",
+      "tags": [
+        "Saul Bass",
+        "film design",
+        "graphic design",
+        "visual culture",
+        "media theory"
+      ],
+      "arc": "Visual Culture",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "vqmhpkiz",
+      "channel": "B",
+      "t": 12,
+      "type": "audio",
+      "title": "When the Earth Started to Sing",
+      "authors": [
+        "David G. Haskell"
+      ],
+      "url": "https://emergencemagazine.org/audio-story/when-the-earth-started-to-sing/",
+      "link_label": "Audio essay on the origins of sound",
+      "note": "Written and narrated by David G. Haskell, this sonic essay traces the beginnings of sound and song on Earth. It explores how the first vibrations and biological calls evolved into the layered soundscapes of today, situating listening as a way of connecting to ecological and evolutionary time.",
+      "tags": [
+        "sound",
+        "ecology",
+        "evolution",
+        "listening",
+        "David Haskell"
+      ],
+      "arc": "Environmental Media",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "pjvi0tfz",
+      "channel": "B",
+      "t": 12,
+      "type": "audio",
+      "title": "Episode 15: The Sound of the Artificial World",
+      "authors": [
+        "Roman Mars",
+        "Jim McKee"
+      ],
+      "url": "https://99percentinvisible.org/episode/episode-15-the-sound-of-the-artificial-world/",
+      "link_label": "Podcast episode on sound design",
+      "note": "This 99% Invisible episode explores the role of sound design in shaping user experience. Sound designer Jim McKee explains how beeps, chimes, and sonic feedback give electronic devices a sense of texture, movement, and reliability—creating a 'theater of the mind' where the artificial feels organic.",
+      "tags": [
+        "sound design",
+        "user experience",
+        "media theory",
+        "99% Invisible",
+        "Jim McKee"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "6d54p2i9",
+      "channel": "A",
+      "t": 13,
+      "type": "reading",
+      "title": "The Audible Past: Cultural Origins of Sound Reproduction",
+      "authors": [
+        "Jonathan Sterne"
+      ],
+      "url": "https://lab2.surwww.com/material/Jonathan%20Sterne-The%20Audible%20Past_%20Cultural%20Origins%20of%20Sound%20Reproduction.pdf",
+      "link_label": "Excerpt from The Audible Past",
+      "note": "Jonathan Sterne argues that sound and listening are historically and culturally constructed, not natural givens. By tracing technologies like the stethoscope, phonograph, and telephone, he shows how sound reproduction reshaped the very meaning of hearing. This work is foundational for the field of sound studies.",
+      "tags": [
+        "sound studies",
+        "Jonathan Sterne",
+        "media theory",
+        "auditory culture",
+        "technology"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "xo1s6up1",
+      "channel": "B",
+      "t": 13,
+      "type": "reading",
+      "title": "The Status of Linguistic Relativity (What is the Sapir–Whorf Hypothesis?)",
+      "authors": [
+        "Edward Sapir",
+        "Benjamin Lee Whorf"
+      ],
+      "url": "https://www.jstor.org/stable/pdf/679389.pdf?casa_token=NtKIYqHZRG4AAAAA:Efrrxn79HZ688dSmWsxLpPri8VNpY6yZgrhVnQ90bzfeJ_mwBoRUp8a9iuordV49LJIi72igtsnu-_WQcgS61A4-PExyEvm7z_8Gy9TIfy6cFomRJnI",
+      "link_label": "Essay on the Sapir–Whorf hypothesis",
+      "note": "Sapir and Whorf argue that language shapes perception and cognition — a principle known as linguistic relativity. Their work suggests that the categories and structures of language influence how speakers conceptualize reality, raising questions about determinism, translation, and cross-cultural understanding.",
+      "tags": [
+        "linguistic relativity",
+        "Sapir",
+        "Whorf",
+        "language",
+        "media theory"
+      ],
+      "arc": "Language and Media",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "erz6ba1d",
+      "channel": "A",
+      "t": 5,
+      "type": "reading",
+      "title": "Gramophone, Film, Typewriter",
+      "authors": [
+        "Friedrich Kittler"
+      ],
+      "url": "https://monoskop.org/images/7/73/Kittler_Friedrich_Gramophone_Film_Typewriter.pdf",
+      "link_label": "PDF of Kittler’s Gramophone, Film, Typewriter",
+      "note": "Kittler analyzes how technical media—gramophone, film, typewriter—shape communication and thought. He argues that media are not neutral channels but determine the conditions of discourse, shifting focus from human subjects to technological systems as the true operators of culture.",
+      "tags": [
+        "Kittler",
+        "media archaeology",
+        "technical media",
+        "systems",
+        "operators"
+      ],
+      "arc": "Operators and Systems",
+      "img": "",
+      "order": 1,
+      "week": 3
+    },
+    {
+      "id": "6mh9z685",
+      "channel": "A",
+      "t": 5,
+      "type": "reading",
+      "title": "A Cultural Approach to Communication (Selections on the Ritual View)",
+      "authors": [
+        "James W. Carey"
+      ],
+      "url": "https://web.mit.edu/21l.432/www/readings/Carey_CulturalApproachCommunication.pdf",
+      "link_label": "Carey’s essay on communication",
+      "note": "James Carey distinguishes between the transmission view of communication—sending information across distance for control—and the ritual view, in which communication is a symbolic process of creating and maintaining shared culture. He argues that the ritual view better captures how media operate as everyday practices of meaning and belonging, not just tools for transmitting messages.",
+      "tags": [
+        "Carey",
+        "ritual view",
+        "transmission view",
+        "communication theory",
+        "media theory"
+      ],
+      "arc": "Operators and Communication",
+      "img": "",
+      "order": 2,
+      "week": 3
+    },
+    {
+      "id": "yzh7zxat",
+      "channel": "A",
+      "t": 17,
+      "type": "reading",
+      "title": "Visual Pleasure and Narrative Cinema",
+      "authors": [
+        "Laura Mulvey"
+      ],
+      "url": "https://www.asu.edu/courses/fms504/total-readings/mulvey-visualpleasure.pdf",
+      "link_label": "PDF of Mulvey’s Visual Pleasure and Narrative Cinema",
+      "note": "Mulvey introduces feminist film theory through psychoanalysis, arguing that mainstream cinema positions women as passive objects of the 'male gaze' while men are active bearers of the look. She critiques Hollywood’s visual pleasure structures and calls for alternative, feminist cinematic practices to disrupt patriarchal looking relations.",
+      "tags": [
+        "Mulvey",
+        "film theory",
+        "male gaze",
+        "feminism",
+        "visual culture"
+      ],
+      "arc": "Visual/Screen Media",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "qdha384x",
+      "channel": "A",
+      "t": 13,
+      "type": "reading",
+      "title": "Silence",
+      "authors": [
+        "John Cage"
+      ],
+      "url": "https://monoskop.org/images/b/b5/Cage_John_Silence_Lectures_and_Writings.pdf",
+      "link_label": "PDF of John Cage’s Silence",
+      "note": "In this collection, John Cage redefines music and media through chance, indeterminacy, and attentive listening. His famous piece 4′33″ frames silence itself as sound, showing that perception and ritual make media. Cage’s experiments highlight performance, audience, and environment as media systems.",
+      "tags": [
+        "John Cage",
+        "sound",
+        "silence",
+        "performance",
+        "experimental media"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "w0iap6gd",
+      "channel": "A",
+      "t": 22,
+      "type": "reading",
+      "title": "The Uncanny",
+      "authors": [
+        "Sigmund Freud"
+      ],
+      "url": "https://web.mit.edu/allanmc/www/freud1.pdf",
+      "link_label": "Freud’s essay on the uncanny",
+      "note": "Freud defines the uncanny as the psychological experience of something both familiar and strange, often tied to repetition, doubles, and automation. This concept has become crucial for media and cultural theory, explaining the eerie affect of photography, cinema, AI, and virtual media.",
+      "tags": [
+        "Freud",
+        "psychoanalysis",
+        "uncanny",
+        "media psychology",
+        "repetition"
+      ],
+      "arc": "Psychology and Media",
+      "img": "",
+      "order": 1,
+      "week": 12
+    },
+    {
+      "id": "drz553dy",
+      "channel": "A",
+      "t": 15,
+      "type": "reading",
+      "title": "Custodians of the Internet: Platforms, Content Moderation, and the Hidden Decisions That Shape Social Media",
+      "authors": [
+        "Tarleton Gillespie"
+      ],
+      "url": "https://www.researchgate.net/profile/Tarleton-Gillespie/publication/327186182_Custodians_of_the_internet_Platforms_content_moderation_and_the_hidden_decisions_that_shape_social_media/links/5dfcffa3a6fdcc2837318e10/Custodians-of-the-Internet-Platforms-Content-Moderation-and-the-Hidden-Decisions-That-Shape-Social-Media.pdf",
+      "link_label": "Yale University Press page for Gillespie’s Custodians of the Internet",
+      "note": "Gillespie examines how content moderation practices on major platforms shape the culture and politics of the internet. He highlights the invisible labor, policy decisions, and infrastructural design that govern online expression, situating moderation as a central media practice in the digital age.",
+      "tags": [
+        "Tarleton Gillespie",
+        "social media",
+        "platforms",
+        "moderation",
+        "policy"
+      ],
+      "arc": "Policy and Power",
+      "img": "",
+      "order": 0,
+      "week": 8
+    },
+    {
+      "id": "15g5xyha",
+      "channel": "B",
+      "t": 14,
+      "type": "artifact",
+      "title": "Lo and Behold: Reveries of the Connected World",
+      "authors": [
+        "Werner Herzog"
+      ],
+      "url": "https://www.youtube.com/watch?v=Zc1tZ8JsZvg",
+      "link_label": "Trailer for Herzog’s documentary on the internet",
+      "note": "Werner Herzog’s documentary explores the existential dimensions of the internet, artificial intelligence, robotics, and virtual reality. Through interviews with pioneers, engineers, hackers, and victims of digital addiction, the film frames technology as sublime and uncanny — a force that expands human imagination while threatening autonomy and meaning.",
+      "tags": [
+        "Werner Herzog",
+        "documentary",
+        "internet",
+        "AI",
+        "sublime",
+        "media futures"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "bmzv0b7y",
+      "channel": "B",
+      "t": 16,
+      "type": "artifact",
+      "title": "Everything – Gameplay Trailer (PS4)",
+      "authors": [
+        "David O'Reilly"
+      ],
+      "url": "https://www.youtube.com/watch?v=JYHp8LwBUzo",
+      "link_label": "Trailer for Everything by David O'Reilly",
+      "note": "Everything is a philosophical simulation game that lets players become any object—from atoms to galaxies. Narrated with quotes from Alan Watts, it offers a systems-based reflection on interconnectedness, perspective, and ontology, blending procedural aesthetics with metaphysical narrative.",
+      "tags": [
+        "Everything game",
+        "David O'Reilly",
+        "simulation",
+        "systems",
+        "philosophy"
+      ],
+      "arc": "Computational Media",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "ma56o4ql",
+      "channel": "B",
+      "t": 0,
+      "type": "article",
+      "title": "Numinous Games & The Playability Initiative",
+      "authors": [
+        "Ryan Green",
+        "Numinous Games"
+      ],
+      "url": "https://www.numinousgames.com/",
+      "link_label": "Numinous Games: Accessible Game Design",
+      "note": "Numinous Games creates narrative interactive experiences grounded in spiritual discovery, focusing on accessibility and empathy. Through the Playability Initiative, they design one-button games like *Painted Waters* for children with spinal muscular atrophy—demonstrating how playing for one can scale to inclusive community design.",
+      "tags": [
+        "Numinous Games",
+        "accessibility",
+        "inclusive design",
+        "gaming",
+        "Playability Initiative"
+      ],
+      "arc": "Experimental / Social Media",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "71kwsqoh",
+      "channel": "A",
+      "t": 13,
+      "type": "essay",
+      "title": "The World of Wrestling",
+      "authors": [
+        "Roland Barthes"
+      ],
+      "url": "https://web.mit.edu/21l.432/www/readings/Barthes_WorldOfWrestling.pdf",
+      "link_label": "Essay PDF: World of Wrestling",
+      "note": "Barthes treats pro wrestling as a modern myth—an exaggerated theater where bodies and gestures encode moral narratives for mass audiences.",
+      "tags": [
+        "Roland Barthes",
+        "wrestling",
+        "mythologies",
+        "semiotics",
+        "spectacle"
+      ],
+      "arc": "Signs and Semiotics",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "w021kpof",
+      "channel": "A",
+      "t": 13,
+      "type": "essay",
+      "title": "Myth Today",
+      "authors": [
+        "Roland Barthes"
+      ],
+      "url": "https://m.annhetzelgunkel.com/film/Myth%20Today%20-%20Barthes.pdf",
+      "link_label": "Essay PDF: Myth Today",
+      "note": "Barthes sets out his theory of myth as a second-order semiological system, showing how everyday images naturalize ideology.",
+      "tags": [
+        "semiotics",
+        "myth",
+        "ideology",
+        "denotation/connotation"
+      ],
+      "arc": "Signs and Semiotics",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "bkpq85rx",
+      "channel": "A",
+      "t": 13,
+      "type": "essay",
+      "title": "The Gadget Lover: Narcissus as Narcosis",
+      "authors": [
+        "Marshall McLuhan"
+      ],
+      "url": "https://designopendata.wordpress.com/wp-content/uploads/2014/05/understanding-media-mcluhan.pdf",
+      "link_label": "Essay PDF: Gadget Lover (ch. 4)",
+      "note": "McLuhan’s cybernetic-flavored account of media as ‘extensions’ that trigger auto-amputation and feedback effects—useful for systems thinking about attention and numbness.",
+      "tags": [
+        "media ecology",
+        "cybernetics",
+        "systems",
+        "extensions of man",
+        "feedback"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "x65um0pz",
+      "channel": "A",
+      "t": 13,
+      "type": "essay",
+      "title": "Classroom Without Walls",
+      "authors": [
+        "Marshall McLuhan",
+        "Edmund Carpenter"
+      ],
+      "url": "https://archive.org/download/explorationsinco00carp/explorationsinco00carp.pdf",
+      "link_label": "Essay PDF: Classroom Without Walls",
+      "note": "From the anthropological ‘Explorations’ project: media reshape learning environments and social organization—bridging McLuhan’s media ecology with cultural anthropology.",
+      "tags": [
+        "anthropology",
+        "media ecology",
+        "systems",
+        "education",
+        "Explorations"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "aipydl50",
+      "channel": "B",
+      "t": 13,
+      "type": "assignment",
+      "title": "Reading Response 7",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "ghf7dyv6",
+      "channel": "A",
+      "t": 13,
+      "type": "essay",
+      "title": "The World of Wrestling",
+      "authors": [
+        "Roland Barthes"
+      ],
+      "url": "https://web.mit.edu/21l.432/www/readings/Barthes_WorldOfWrestling.pdf",
+      "link_label": "Essay PDF: World of Wrestling",
+      "note": "Barthes treats pro wrestling as a modern myth—an exaggerated theater where bodies and gestures encode moral narratives for mass audiences.",
+      "tags": [
+        "Roland Barthes",
+        "wrestling",
+        "mythologies",
+        "semiotics",
+        "spectacle"
+      ],
+      "arc": "Signs and Semiotics",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "gsdcvsf0",
+      "channel": "B",
+      "t": 14,
+      "type": "essay",
+      "title": "Classroom Without Walls",
+      "authors": [
+        "Marshall McLuhan",
+        "Edmund Carpenter"
+      ],
+      "url": "https://archive.org/download/explorationsinco00carp/explorationsinco00carp.pdf",
+      "link_label": "Essay PDF: Classroom Without Walls",
+      "note": "From the anthropological ‘Explorations’ project: media reshape learning environments and social organization—bridging McLuhan’s media ecology with cultural anthropology.",
+      "tags": [
+        "anthropology",
+        "media ecology",
+        "systems",
+        "education",
+        "Explorations"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "sj2y9s65",
+      "channel": "A",
+      "t": 14,
+      "type": "essay",
+      "title": "Classroom Without Walls",
+      "authors": [
+        "Marshall McLuhan",
+        "Edmund Carpenter"
+      ],
+      "url": "https://archive.org/download/explorationsinco00carp/explorationsinco00carp.pdf",
+      "link_label": "Essay PDF: Classroom Without Walls",
+      "note": "From the anthropological ‘Explorations’ project: media reshape learning environments and social organization—bridging McLuhan’s media ecology with cultural anthropology.",
+      "tags": [
+        "anthropology",
+        "media ecology",
+        "systems",
+        "education",
+        "Explorations"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "1cpu84lw",
+      "channel": "B",
+      "t": 22,
+      "type": "article",
+      "title": "All Watched Over by Machines of Loving Grace",
+      "authors": [
+        "Richard Brautigan"
+      ],
+      "url": "https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace",
+      "link_label": "Brautigan poem",
+      "note": "Brautigan’s 1967 poem envisions a cybernetic pastoral future, where humans and machines coexist harmoniously in a technological Eden. It became emblematic of techno-utopian imaginaries.",
+      "tags": [
+        "Richard Brautigan",
+        "poetry",
+        "cybernetics",
+        "utopia",
+        "media"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "order": 4,
+      "week": 12
+    },
+    {
+      "id": "u8eaiafc",
+      "channel": "A",
+      "t": 24,
+      "type": "video",
+      "title": "Machines of Loving Grace (Adam Curtis, Ep. 2)",
+      "authors": [
+        "Adam Curtis"
+      ],
+      "url": "https://www.youtube.com/watch?v=DgU6DNkXHJA",
+      "link_label": "Adam Curtis documentary",
+      "note": "Part of Curtis’s documentary series exploring how cybernetic and ecological concepts shaped politics, economics, and media. This episode critiques the utopian visions of harmony between humans, machines, and nature.",
+      "tags": [
+        "Adam Curtis",
+        "cybernetics",
+        "ecology",
+        "politics",
+        "media history"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "order": 1,
+      "week": 13
+    },
+    {
+      "id": "enw9ff0j",
+      "channel": "B",
+      "t": 0,
+      "type": "article",
+      "title": "All Watched Over by Machines of Loving Grace",
+      "authors": [
+        "Richard Brautigan"
+      ],
+      "url": "https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace",
+      "link_label": "Brautigan poem",
+      "note": "Brautigan’s 1967 poem envisions a cybernetic pastoral future, where humans and machines coexist harmoniously in a technological Eden. It became emblematic of techno-utopian imaginaries.",
+      "tags": [
+        "Richard Brautigan",
+        "poetry",
+        "cybernetics",
+        "utopia",
+        "media"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "y2lovs58",
+      "channel": "B",
+      "t": 0,
+      "type": "article",
+      "title": "Machines of Loving Grace",
+      "authors": [
+        "Dario Amodei"
+      ],
+      "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+      "link_label": "Amodei essay",
+      "note": "AI researcher Dario Amodei revisits the metaphor of 'machines of loving grace' to question how contemporary AI systems might—or might not—embody care, safety, and alignment.",
+      "tags": [
+        "Dario Amodei",
+        "AI",
+        "ethics",
+        "machines",
+        "alignment"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "7augjivk",
+      "channel": "B",
+      "t": 0,
+      "type": "article",
+      "title": "System Dynamics, Systems Thinking, and Soft OR",
+      "authors": [
+        "Jay W. Forrester"
+      ],
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/sdr.4260100211",
+      "link_label": "Forrester article",
+      "note": "Forrester, founder of system dynamics, explains how feedback loops and modeling can guide organizational and societal decision-making. His ideas remain central to systems thinking and cybernetic design.",
+      "tags": [
+        "Jay Forrester",
+        "system dynamics",
+        "cybernetics",
+        "systems thinking"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "zni66kcm",
+      "channel": "A",
+      "t": 24,
+      "type": "reading",
+      "title": "Machines of Loving Grace",
+      "authors": [
+        "Dario Amodei"
+      ],
+      "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+      "link_label": "Amodei essay",
+      "note": "AI researcher Dario Amodei revisits the metaphor of 'machines of loving grace' to question how contemporary AI systems might—or might not—embody care, safety, and alignment.",
+      "tags": [
+        "Dario Amodei",
+        "AI",
+        "ethics",
+        "machines",
+        "alignment"
+      ],
+      "arc": "Experimental Media",
+      "img": "",
+      "order": 2,
+      "week": 13
+    },
+    {
+      "id": "34fx7dk3",
+      "channel": "A",
+      "t": 3,
+      "type": "essay",
+      "title": "The Impact of the Concept of Culture on the Concept of Man",
+      "authors": [
+        "Clifford Geertz"
+      ],
+      "url": "https://depts.washington.edu/uwmused/530/Readings_files/Geertz-culture-man.pdf",
+      "link_label": "Essay PDF: Culture & Man",
+      "note": "Geertz argues that the concept of culture fundamentally reshapes how we understand 'man.' Rejecting reductionist biological or psychological definitions, he frames humans as symbol-using, meaning-making animals embedded in webs of significance they themselves spin. This essay became a cornerstone for interpretive anthropology, emphasizing culture as the context within which human action is intelligible.",
+      "tags": [
+        "Clifford Geertz",
+        "culture",
+        "anthropology",
+        "symbolic systems",
+        "interpretive theory"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "rrstpjzl",
+      "channel": "A",
+      "t": 1,
+      "type": "Reading",
+      "title": "The Impact of the Concept of Culture on the Concept of Man",
+      "authors": [
+        "Clifford Geertz"
+      ],
+      "url": "https://depts.washington.edu/uwmused/530/Readings_files/Geertz-culture-man.pdf",
+      "link_label": "Essay PDF: Culture & Man",
+      "note": "Geertz argues that the concept of culture fundamentally reshapes how we understand 'man.' Rejecting reductionist biological or psychological definitions, he frames humans as symbol-using, meaning-making animals embedded in webs of significance they themselves spin. This essay became a cornerstone for interpretive anthropology, emphasizing culture as the context within which human action is intelligible.",
+      "tags": [
+        "Clifford Geertz",
+        "culture",
+        "anthropology",
+        "symbolic systems",
+        "interpretive theory"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "58hjicmj",
+      "channel": "A",
+      "t": 1,
+      "type": "Reading",
+      "title": "The Impact of the Concept of Culture on the Concept of Man",
+      "authors": [
+        "Clifford Geertz"
+      ],
+      "url": "https://depts.washington.edu/uwmused/530/Readings_files/Geertz-culture-man.pdf",
+      "link_label": "Essay PDF: Culture & Man",
+      "note": "Geertz argues that the concept of culture fundamentally reshapes how we understand 'man.' Rejecting reductionist biological or psychological definitions, he frames humans as symbol-using, meaning-making animals embedded in webs of significance they themselves spin. This essay became a cornerstone for interpretive anthropology, emphasizing culture as the context within which human action is intelligible.",
+      "tags": [
+        "Clifford Geertz",
+        "culture",
+        "anthropology",
+        "symbolic systems",
+        "interpretive theory"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "p4ukv4e3",
+      "channel": "A",
+      "t": 3,
+      "type": "reading",
+      "title": "The Impact of the Concept of Culture on the Concept of Man",
+      "authors": [
+        "Clifford Geertz"
+      ],
+      "url": "https://depts.washington.edu/uwmused/530/Readings_files/Geertz-culture-man.pdf",
+      "link_label": "Essay PDF: Culture & Man",
+      "note": "Geertz argues that the concept of culture fundamentally reshapes how we understand 'man.' Rejecting reductionist biological or psychological definitions, he frames humans as symbol-using, meaning-making animals embedded in webs of significance they themselves spin. This essay became a cornerstone for interpretive anthropology, emphasizing culture as the context within which human action is intelligible.",
+      "tags": [
+        "Clifford Geertz",
+        "culture",
+        "anthropology",
+        "symbolic systems",
+        "interpretive theory"
+      ],
+      "arc": "Classic Media Theory",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "5zs8tacx",
+      "channel": "B",
+      "t": 18,
+      "type": "assignment",
+      "title": "Reading Response (Week 10)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 10 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 2,
+      "week": 10
+    },
+    {
+      "id": "kwy85jv5",
+      "channel": "B",
+      "t": 10,
+      "type": "deadline",
+      "title": "Short Paper 1: Media-History Case Study",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Choose a specific moment in media history and analyze how the introduction, evolution, or disruption of a media technology changed social relationships, consciousness, or power structures. Your analysis should demonstrate understanding of course concepts while making an original argument about your chosen case.",
+      "tags": [
+        "NEWSPAPER",
+        "HYPERTEXT"
+      ],
+      "arc": "",
+      "img": "",
+      "order": 0,
+      "week": 6
+    },
+    {
+      "id": "dvl212j3",
+      "channel": "B",
+      "t": 23,
+      "type": "assignment",
+      "title": "Sankofa Futures Project Proposal DUE",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 12: Project proposal (1 page) - theme choice and initial research",
+      "tags": [],
+      "arc": "",
+      "img": "https://www.adinkrasymbols.org/adinkra/sankofa-medium.png",
+      "week": 12
+    },
+    {
+      "id": "4pkv8x13",
+      "channel": "B",
+      "t": 21,
+      "type": "deadline",
+      "title": "Short Paper 1: Media-History Case Study",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Choose a specific moment in media history and analyze how the introduction, evolution, or disruption of a media technology changed social relationships, consciousness, or power structures. Your analysis should demonstrate understanding of course concepts while making an original argument about your chosen case.",
+      "tags": [
+        "NEWSPAPER",
+        "HYPERTEXT",
+        "CODEX"
+      ],
+      "arc": "",
+      "img": "",
+      "order": 0,
+      "week": 11
+    },
+    {
+      "id": "yfb19tb0",
+      "channel": "B",
+      "t": 21,
+      "type": "deadline",
+      "title": "Short Paper 1: Media-History Case Study",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Choose a specific moment in media history and analyze how the introduction, evolution, or disruption of a media technology changed social relationships, consciousness, or power structures. Your analysis should demonstrate understanding of course concepts while making an original argument about your chosen case.",
+      "tags": [
+        "NEWSPAPER",
+        "HYPERTEXT",
+        "CODEX"
+      ],
+      "arc": "",
+      "img": "",
+      "order": 1,
+      "week": 11
+    },
+    {
+      "id": "285mx7jl",
+      "channel": "B",
+      "t": 26,
+      "type": "assignment",
+      "title": "Sankofa Futures Artifact Draft + Bibliography",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 14: Artifact draft + research bibliography",
+      "tags": [],
+      "arc": "",
+      "img": "https://www.adinkrasymbols.org/adinkra/sankofa-medium.png",
+      "order": 2,
+      "week": 14
+    },
+    {
+      "id": "bd6zlvtm",
+      "channel": "B",
+      "t": 28,
+      "type": "assignment",
+      "title": "Sankofa Futures Peer feedback sessions",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 15: Peer feedback sessions",
+      "tags": [],
+      "arc": "",
+      "img": "https://www.adinkrasymbols.org/adinkra/sankofa-medium.png",
+      "week": 15
+    },
+    {
+      "id": "va0h0yc0",
+      "channel": "B",
+      "t": 19,
+      "type": "deadline",
+      "title": "SHORT PAPER 2: Spacing/Presence Analysis",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Analyze how a specific media technology or platform shapes experiences of space, time, presence, or social distance. Your analysis should examine both how the medium structures these experiences and how users adapt, resist, or creatively appropriate spatial/temporal affordances.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 1,
+      "week": 10
+    },
+    {
+      "id": "urvc4ggr",
+      "channel": "B",
+      "t": 20,
+      "type": "assignment",
+      "title": "Reading Response (Week 11)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 11 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 2,
+      "week": 11
+    },
+    {
+      "id": "ei5tht6v",
+      "channel": "B",
+      "t": 16,
+      "type": "assignment",
+      "title": "Reading Response (Week 9)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 8 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 9
+    },
+    {
+      "id": "bvrhnn2x",
+      "channel": "B",
+      "t": 14,
+      "type": "assignment",
+      "title": "Reading Response (Week 8)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 7 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "q6hxzfft",
+      "channel": "B",
+      "t": 4,
+      "type": "assignment",
+      "title": "Reading Response (Week 3)",
+      "authors": [],
+      "url": "",
+      "link_label": "",
+      "note": "Week 3 reflection on readings.",
+      "tags": [],
+      "arc": "",
+      "img": "",
+      "order": 1,
+      "week": 3
+    },
+    {
+      "id": "d3sr0mzh",
+      "channel": "B",
+      "t": 0,
+      "type": "assignment",
+      "title": "PRAGMATISM PROTOCOL — Your Position",
+      "authors": [
+        "Watson Hartsoe"
+      ],
+      "url": "https://gatech.instructure.com/courses/480022/assignments/2213014",
+      "link_label": "PRAGMATISM PROTOCOL Link",
+      "note": "Students take a clear position on the PRAGMATISM PROTOCOL, the course's working agreement for using AI as a public, testable tool of inquiry. The protocol emphasizes transparency, documentation, and critical reflection. The task requires running the PRAGMATISM PROTOCOL steps (BASE, ACE, CRASHOUT), submitting a Process Log (model info, prompts, outputs, verification notes), and writing a concise position (max 150 words) that references AI as a system, interface, or cultural form. Students address stance, reasoning, media systems perspective, practice implications, and possible modifications.",
+      "tags": [
+        "assignment",
+        "AI",
+        "process log",
+        "pragmatism",
+        "media theory"
+      ],
+      "arc": "Course Protocols",
+      "img": "",
+      "week": 1
+    },
+    {
+      "id": "91166qdl",
+      "channel": "A",
+      "t": 12,
+      "type": "reading",
+      "title": "Orality and Literacy (Chapter 1: The Orality of Language)",
+      "authors": [
+        "Walter J. Ong"
+      ],
+      "url": "https://monoskop.org/images/d/db/Ong_Walter_J_Orality_and_Literacy_2nd_ed.pdf",
+      "link_label": "PDF: Orality and Literacy, ch. 1",
+      "note": "Ong explores the nature of oral cultures untouched by writing (‘primary orality’)—where speech is eventful, additive, formulaic, and memory-dependent. He contrasts this world with the inner, abstract language enabled by literacy, arguing that writing restructures how humans think. Literacy, he posits, transforms consciousness by making words visual and isolatable, replacing a listener–speaker unity with a more reflective, individuated mindset.",
+      "tags": [
+        "orality",
+        "literacy",
+        "primary orality",
+        "writing as technology",
+        "memory",
+        "consciousness"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 7
+    },
+    {
+      "id": "t0luhvlw",
+      "channel": "A",
+      "t": 8,
+      "type": "essay",
+      "title": "The IRL Fetish",
+      "authors": [
+        "Nathan Jurgenson"
+      ],
+      "url": "https://thenewinquiry.com/the-irl-fetish/",
+      "link_label": "Essay: The IRL Fetish",
+      "note": "Jurgenson critiques what he calls the fetishization of the 'offline'—the belief that 'real life' exists in pure disconnection from digital media. He argues that this obsession with disconnection is fueled by digital saturation itself, creating heightened appreciation for solitude. The concept of 'digital dualism'—a false divide between online and offline—is exposed as an illusion: social media ‘depends’ on offline experiences, and our lived reality is a nuanced embedment of both realms.",
+      "tags": [
+        "digital dualism",
+        "online/offline",
+        "fetishization",
+        "media theory",
+        "social media"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 5
+    },
+    {
+      "id": "aq3n4k94",
+      "channel": "A",
+      "t": 8,
+      "type": "Reading",
+      "title": "The IRL Fetish",
+      "authors": [
+        "Nathan Jurgenson"
+      ],
+      "url": "https://thenewinquiry.com/the-irl-fetish/",
+      "link_label": "Essay: The IRL Fetish",
+      "note": "Jurgenson critiques what he calls the fetishization of the 'offline'—the belief that 'real life' exists in pure disconnection from digital media. He argues that this obsession with disconnection is fueled by digital saturation itself, creating heightened appreciation for solitude. The concept of 'digital dualism'—a false divide between online and offline—is exposed as an illusion: social media ‘depends’ on offline experiences, and our lived reality is a nuanced embedment of both realms.",
+      "tags": [
+        "digital dualism",
+        "online/offline",
+        "fetishization",
+        "media theory",
+        "social media"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 5
+    },
+    {
+      "id": "sik002zo",
+      "channel": "B",
+      "t": 9,
+      "type": "reading",
+      "title": "The IRL Fetish",
+      "authors": [
+        "Nathan Jurgenson"
+      ],
+      "url": "https://thenewinquiry.com/the-irl-fetish/",
+      "link_label": "Essay: The IRL Fetish",
+      "note": "Nathan Jurgenson critiques the fetishization of the 'offline'—the idea that 'real life' exists apart from the internet. He calls this belief 'digital dualism' and argues that online and offline are not separate spheres but deeply intertwined. The push to disconnect, he suggests, is itself a product of digital saturation, as social media depends on offline experience and vice versa.",
+      "tags": [
+        "digital dualism",
+        "online/offline",
+        "fetishization",
+        "social media",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 5
+    },
+    {
+      "id": "hjwlgwql",
+      "channel": "A",
+      "t": 8,
+      "type": "reading",
+      "title": "The Ontology of the Photographic Image",
+      "authors": [
+        "André Bazin"
+      ],
+      "url": "https://badspaceusao.wordpress.com/wp-content/uploads/2018/12/Bazin-Ontology-Photographic-Image.pdf",
+      "link_label": "Essay PDF: Ontology of the Photographic Image",
+      "note": "Bazin argues that photography, unlike painting, preserves an indexical relationship to reality—‘embalming time’ by mechanically reproducing objects. The camera, via its impassive lens, transfers being from object to image, granting photographs a truth-effect rooted in presence. This objectivity, he contends, frees the plastic arts from realistic replication, enabling new aesthetic autonomy. The essay opens with an embalming analogy to emphasize art’s function as preserving existence beyond decay.",
+      "tags": [
+        "photography",
+        "André Bazin",
+        "ontology",
+        "indexicality",
+        "realism",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 5
+    },
+    {
+      "id": "taha74hb",
+      "channel": "A",
+      "t": 8,
+      "type": "reading",
+      "title": "In Plato's Cave",
+      "authors": [
+        "Susan Sontag"
+      ],
+      "url": "https://openlab.citytech.cuny.edu/chengphotoarth1100f2019/files/2018/02/Susan-Sontag-In-Platos-Cave.pdf",
+      "link_label": "Essay PDF: In Plato's Cave",
+      "note": "Opening chapter of Sontag’s *On Photography*, using Plato’s allegory of the cave to frame how photography mediates and replaces direct experience. Photographs create a 'grammar' and 'ethics of seeing,' shaping what is considered worth looking at. Sontag critiques the illusion that photographs are objective pieces of reality, arguing they are selective representations that both enlarge and limit our perception of the world.",
+      "tags": [
+        "Susan Sontag",
+        "photography",
+        "ontology",
+        "representation",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 5
+    },
+    {
+      "id": "ppidmhmi",
+      "channel": "A",
+      "t": 9,
+      "type": "reading",
+      "title": "Towards a Philosophy of Photography",
+      "authors": [
+        "Vilém Flusser"
+      ],
+      "url": "http://imagineallthepeople.info/Flusser_TowardsAPhilosophyofPhotography.pdf",
+      "link_label": "PDF: Towards a Philosophy of Photography",
+      "note": "Flusser explores photography as a system of 'apparatuses' and symbols. He argues that photographers operate within technical codes, often unconsciously following norms embedded in the medium. The photograph is less about 'reality' than a translation of a coded system—in which vision becomes programming. Flusser urges a critical stance toward photographic media: we must recognize how technology shapes perception and reclaim creative agency.",
+      "tags": [
+        "photography",
+        "Flusser",
+        "apparatus",
+        "code",
+        "media theory",
+        "technology",
+        "symbolic systems"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 5
+    },
+    {
+      "id": "cisfzd55",
+      "channel": "B",
+      "t": 10,
+      "type": "video",
+      "title": "AI, Ain't I A Woman?",
+      "authors": [
+        "Joy Buolamwini"
+      ],
+      "url": "https://www.youtube.com/watch?v=QxuyfWoVV98",
+      "link_label": "Video on AI bias and black women",
+      "note": "Joy Buolamwini, the 'Poet of Code,' performs a spoken word piece highlighting how AI systems misinterpret images of iconic Black women, including Oprah, Serena Williams, Michelle Obama, Sojourner Truth, Ida B. Wells, and Shirley Chisholm. The poem interweaves personal reflection, historical legacy, and pointed critique of algorithmic bias, raising the question, 'Ain't I a Woman?' for the AI age. It underscores the intersection of race, gender, and technology, exposing how data-driven systems can perpetuate exclusion and misrecognition.",
+      "tags": [
+        "AI bias",
+        "Joy Buolamwini",
+        "algorithmic bias",
+        "race",
+        "gender",
+        "media theory",
+        "spoken word"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 3,
+      "week": 6
+    },
+    {
+      "id": "h4230yrh",
+      "channel": "B",
+      "t": 5,
+      "type": "artifact",
+      "title": "Operative Ekphrasis: The Collapse of the Text/Image Distinction in Multimodal AI",
+      "authors": [
+        "Hannes Bajohr"
+      ],
+      "url": "https://doi.org/10.1080/02666286.2024.2330335",
+      "link_label": "Article: Operative Ekphrasis",
+      "note": "Bajohr introduces 'operative ekphrasis'—a concept describing how multimodal AI (e.g., DALL·E, Stable Diffusion) collapses the boundary between text and image by performing computational generation rather than representation. Text prompts function as generative commands, operationally producing images in latent spaces rather than describing them. The essay interrogates how neural networks encode text and visual data similarly, raising critical questions about representation, media ontology, and language as performative in AI systems.",
+      "tags": [
+        "multimodal AI",
+        "ekphrasis",
+        "text-image collapse",
+        "operative ekphrasis",
+        "Hannes Bajohr",
+        "media theory",
+        "AI systems"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "week": 3
+    },
+    {
+      "id": "amlzk1je",
+      "channel": "A",
+      "t": 2,
+      "type": "reading",
+      "title": "Human as Media: The Emancipation of Authorship",
+      "authors": [
+        "Andrey Miroshnichenko"
+      ],
+      "url": "https://human-as-media.com/human-as-media/",
+      "link_label": "Book: Human as Media (web overview)",
+      "note": "AUDIO BOOK FOUND IN CANVAS FILES, Miroshnichenko traces the rise of emancipated authorship: while only ~300 million people historically authored beyond their immediate circles, the Internet has enabled ~2 billion ‘publicators’ to produce and share content freely. Drawing on media ecology, he introduces the concept of the Viral Editor—a distributed, crowd-based editing force that privileges interpersonal response over institutional gatekeeping. The book argues that as people become media themselves, this transformation reshapes socialization, cultural conflict between broadcast media and networked publics, and poses new political dynamics, especially between open and closed societies.",
+      "tags": [
+        "emancipation of authorship",
+        "viral editor",
+        "media ecology",
+        "digital authorship",
+        "Miroshnichenko",
+        "media futurism"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "218530p5",
+      "channel": "B",
+      "t": 2,
+      "type": "video",
+      "title": "Media for Thinking the Unthinkable",
+      "authors": [
+        "Bret Victor"
+      ],
+      "url": "https://worrydream.com/MediaForThinkingTheUnthinkable/",
+      "link_label": "Talk: Media for Thinking the Unthinkable",
+      "note": "Bret Victor imagines a new medium for science and engineering—media built not just for representation, but for thinking deeply about systems. He critiques static, paper-based channels as ‘low-bandwidth,’ and showcases demos that combine words and dynamic visuals to reveal system behavior, interaction, and abstraction. Victor argues that we need media that let us ‘think the unthinkable’—tools that amplify human insight by integrating the visual, symbolic, and interactive into powerful, living representations.",
+      "tags": [
+        "Bret Victor",
+        "media for thinking",
+        "systems thinking",
+        "interactive media",
+        "visual representation",
+        "media theory"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "week": 2
+    },
+    {
+      "id": "g9i4otsk",
+      "channel": "B",
+      "t": 10,
+      "type": "video",
+      "title": "Coded Bias",
+      "authors": [
+        "Shalini Kantayya"
+      ],
+      "url": "https://www.netflix.com/title/81328723",
+      "link_label": "Documentary on AI algorithmic bias",
+      "note": "Directed by Shalini Kantayya, *Coded Bias* examines how AI systems—including facial recognition technologies—embed racial and gender bias, following MIT researcher Joy Buolamwini’s discovery that many algorithms fail to recognize darker-skinned or female faces accurately. The film highlights her launch of the Algorithmic Justice League, her testimony before Congress, and the broader harms of biased AI on civil liberties across domains like policing, housing, education, hiring, and surveillance. It illustrates how algorithmic decisions can invisibly perpetuate inequality while demanding systemic accountability.",
+      "tags": [
+        "AI bias",
+        "algorithmic bias",
+        "Joy Buolamwini",
+        "Algorithmic Justice League",
+        "facial recognition",
+        "documentary"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 4,
+      "week": 6
+    },
+    {
+      "id": "d00n5334",
+      "channel": "A",
+      "t": 14,
+      "type": "reading",
+      "title": "As We May Think",
+      "authors": [
+        "Vannevar Bush"
+      ],
+      "url": "https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/",
+      "link_label": "Essay: As We May Think",
+      "note": "Vannevar Bush’s landmark 1945 essay in *The Atlantic* urges post-war scientists to shift from weapons development toward constructing 'pacific instruments' to expand human knowledge. He introduces the concept of the 'memex,' a mechanized microfilm-based personal memory extending human intelligence through associative trails—prefiguring hypertext, the web, and personal computing. Bush’s vision maps a future where information overload becomes manageable via associative indexing and interactive retrieval.\n\nThis essay has profoundly influenced technologists like Douglas Engelbart and Ted Nelson, and anticipated innovations such as hypertext, knowledge systems, and interactive media.",
+      "tags": [
+        "Vannevar Bush",
+        "memex",
+        "information overload",
+        "hypertext precursors",
+        "media theory",
+        "knowledge systems"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "4qlckl87",
+      "channel": "A",
+      "t": 14,
+      "type": "reading",
+      "title": "Writing Machines (ch. 2: Material Metaphors, Technotexts, and Media-Specific Analysis)",
+      "authors": [
+        "N. Katherine Hayles"
+      ],
+      "url": "https://cs.brown.edu/people/nmeyrowi/LiteraryMachinesChapter2.pdf",
+      "link_label": "PDF: Writing Machines – Ch. 2",
+      "note": "In chapter 2, Hayles introduces 'media-specific analysis' (MSA), stressing that every literary text’s meaning is shaped by its medium. She develops the concept of 'technotexts'—texts that self-reflectively engage with the inscription technology that produces them. Drawing on material metaphors, she argues that MSA requires attention to the full apparatus (ink vs. screen, program vs. page), the screen’s dynamic layering, and how digital environments perform human-machine co-presence.",
+      "tags": [
+        "media-specific analysis",
+        "technotexts",
+        "materiality",
+        "Hayles",
+        "Writing Machines",
+        "digital literature",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "week": 8
+    },
+    {
+      "id": "vl3qz4bt",
+      "channel": "A",
+      "t": 3,
+      "type": "reading",
+      "title": "The Medium Is the Message (excerpt)",
+      "authors": [
+        "Marshall McLuhan"
+      ],
+      "url": "https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf",
+      "link_label": "PDF: The Medium Is the Message (excerpt)",
+      "note": "In this foundational essay, McLuhan argues that the form of a medium shapes society more profoundly than the content it conveys. Using the example of the electric light—'a medium without content'—he shows how media establish environments and reshape human associations in ways that often escape scrutiny. 'The message of the electric light,' he writes, 'is like the message of electric power… totally radical, pervasive, and decentralized,' creating depth of involvement by eliminating time and space barriers. This insight shifts focus from content to the medium’s structural and cultural effects.",
+      "tags": [
+        "McLuhan",
+        "medium is the message",
+        "media theory",
+        "electric light",
+        "form over content",
+        "media ecology"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 4,
+      "week": 2
+    },
+    {
+      "id": "lq2ycje8",
+      "channel": "B",
+      "t": 4,
+      "type": "artifact",
+      "title": "From Word Models to World Models: Translating from Natural Language to the Probabilistic Language of Thought",
+      "authors": [
+        "Lionel Wong",
+        "Gabriel Grand",
+        "Alexander K. Lew",
+        "Noah D. Goodman",
+        "Vikash K. Mansinghka",
+        "Jacob Andreas",
+        "Joshua B. Tenenbaum"
+      ],
+      "url": "https://arxiv.org/abs/2306.12672",
+      "link_label": "Paper: From Word Models to World Models",
+      "note": "This paper presents the framework of 'rational meaning construction,' where natural language is translated via LLMs into a probabilistic language of thought (PLoT)—a symbolic substrate for generative world modeling. This neurosymbolic architecture marries the broad linguistic coverage of language models with the robust inference capabilities of probabilistic programming. It demonstrates commonsense reasoning across domains—probabilistic, relational, visual, physical, and social—while integrating symbolic modules like physics simulators and planners to enable unified, context-sensitive world modeling.",
+      "tags": [
+        "neurosymbolic AI",
+        "probabilistic programming",
+        "language models",
+        "PLoT",
+        "rational meaning construction",
+        "world modeling"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 2,
+      "week": 3
+    },
+    {
+      "id": "pdljle2s",
+      "channel": "B",
+      "t": 4,
+      "type": "artifact",
+      "title": "The Shabaka Stone: An Introduction",
+      "authors": [
+        "Joshua J. Bodine"
+      ],
+      "url": "https://scholarsarchive.byu.edu/studiaantiqua/vol7/iss1/3",
+      "link_label": "Paper PDF: The Shabaka Stone",
+      "note": "Bodine offers a clear and accessible introduction to the Shabaka Stone—a 25th Dynasty Egyptian stela housed in the British Museum. The paper covers the artifact’s physical dimensions, provenance, historical context, and theological inscription known as the Memphite Theology. It explains how the creation text, attributed to the god Ptah via thought and speech, was preserved by Pharaoh Shabaka from a worm-eaten papyrus, and discusses the scholarly debates around its dating, reuse, damage, and cultural purpose.",
+      "tags": [
+        "Egyptology",
+        "Shabaka Stone",
+        "Memphite Theology",
+        "creation myth",
+        "artifact study"
+      ],
+      "arc": "Historical Texts",
+      "img": "",
+      "order": 0,
+      "week": 3
+    },
+    {
+      "id": "xov7msvy",
+      "channel": "B",
+      "t": 4,
+      "type": "artifact",
+      "title": "Shabaka Stone (Memphite Theology): Ptah creating with heart and tongue",
+      "authors": [
+        "Leonard H. Lesko"
+      ],
+      "url": "https://omnika.org/texts/328",
+      "link_label": "Translation: Memphite Theology (Shabaka Stone)",
+      "note": "Lesko’s translation of the Memphite Theology on the Shabaka Stone emphasizes Ptah’s role as creator through heart (thought) and tongue (speech/word). The text reads: “There came into being from the heart and there came into being from the tongue [something] in the form of Atum... The mighty Great One is Ptah, who caused all gods [to live]... through his heart... and through this tongue.” It portrays divine creation as intellectual conception articulated into reality via speech, framing thought and language as cosmic instructive forces.",
+      "tags": [
+        "Shabaka Stone",
+        "Memphite Theology",
+        "Ptah",
+        "heart and tongue",
+        "creation myth",
+        "Leonard H. Lesko"
+      ],
+      "arc": "Historical Texts",
+      "img": "",
+      "order": 6,
+      "week": 3
+    },
+    {
+      "id": "u33kphks",
+      "channel": "B",
+      "t": 4,
+      "type": "video",
+      "title": "Ptah Creating the World with Words (Bob Brier) — Decoding Secrets of the Hieroglyphs, Part 8",
+      "authors": [
+        "Bob Brier"
+      ],
+      "url": "https://www.youtube.com/watch?v=FZCANtv1h9c",
+      "link_label": "Video: Ptah Creating the World with Words",
+      "note": "In this lecture (Part 8 of 24) from the Great Courses series *Decoding the Secrets of Egyptian Hieroglyphs*, Egyptologist Bob Brier explores how the creator god Ptah is depicted in hieroglyphic texts. It shows how Ptah, through words and writing, brings the world into being—reinforcing the idea that language and inscription act as creative forces in Egyptian myth. The lecture illuminates how hieroglyphs are not just symbols but active agents in cosmology and the ontology of the written image.",
+      "tags": [
+        "Ptah",
+        "hieroglyphs",
+        "creation myth",
+        "Bob Brier",
+        "media theory",
+        "text as image"
+      ],
+      "arc": "Historical Texts",
+      "img": "",
+      "order": 7,
+      "week": 3
+    },
+    {
+      "id": "4h5adrno",
+      "channel": "B",
+      "t": 5,
+      "type": "reading",
+      "title": "Ode on a Grecian Urn",
+      "authors": [
+        "John Keats"
+      ],
+      "url": "https://www.poetryfoundation.org/poems/44477/ode-on-a-grecian-urn",
+      "link_label": "Poem: Ode on a Grecian Urn",
+      "note": "In this ekphrastic ode, Keats addresses an ancient urn as a 'still unravish’d bride of quietness' and a 'sylvan historian' that preserves scenes of love, music, and ritual in timeless silence. The poem meditates on the paradoxes of frozen beauty—immortal yet unfulfilled—and concludes with the famous refrain 'Beauty is truth, truth beauty,' inviting reflection on art’s relation to ideals, temporality, and aesthetic knowledge.",
+      "tags": [
+        "ekphrasis",
+        "Keats",
+        "beauty",
+        "truth",
+        "art and time",
+        "Romanticism"
+      ],
+      "arc": "Historical Texts",
+      "img": "",
+      "order": 4,
+      "week": 3
+    },
+    {
+      "id": "vfdw71ky",
+      "channel": "B",
+      "t": 5,
+      "type": "artifact",
+      "title": "Say What You See",
+      "authors": [
+        "Jack Wild"
+      ],
+      "url": "https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw?hl=en",
+      "link_label": "Interactive: Say What You See (Google Arts & Culture)",
+      "note": "Created by artist Jack Wild at the Google Arts & Culture Lab (Nov 2023), *Say What You See* is an interactive game that teaches image prompting. Users view AI-generated images and write short prompts (≤120 characters) describing them. The system evaluates their visual precision against thresholds that increase with each level and provides tips for refining prompts. It’s a playful yet strategic exploration of how language describes and evokes visual content—developing literacy in AI-mediated image generation.",
+      "tags": [
+        "AI prompting",
+        "image literacy",
+        "visual description",
+        "Jack Wild",
+        "interactive media",
+        "media theory"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 4,
+      "week": 3
+    },
+    {
+      "id": "5u7junur",
+      "channel": "B",
+      "t": 6,
+      "type": "artifact",
+      "title": "Understanding Comics (chapters 1–3)",
+      "authors": [
+        "Scott McCloud"
+      ],
+      "url": "https://owenroberts.github.io/commlab/readings/understanding-comics-excerpt.pdf",
+      "link_label": "PDF: Understanding Comics, ch. 1–3",
+      "note": "Chapters 1–3 of McCloud’s pioneering book introduce: (1) ‘sequential art’ as the defining form of comics; (2) the vocabulary of comics, including icons and the masking effect where simplified characters enable reader identification; and (3) the concept of ‘closure’—the reader’s inferential role in connecting panels across the gutter, constructing narrative and meaning.",
+      "tags": [
+        "sequential art",
+        "icons",
+        "masking",
+        "closure",
+        "Scott McCloud",
+        "comics theory",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 2,
+      "week": 4
+    },
+    {
+      "id": "0z0yl4ua",
+      "channel": "A",
+      "t": 6,
+      "type": "reading",
+      "title": "Immediacy, Hypermediacy, and Remediation (selections)",
+      "authors": [
+        "Jay David Bolter",
+        "Richard Grusin"
+      ],
+      "url": "http://mitp-content-server.mit.edu:18180/books/content/sectbyfn?collid=books_pres_0&id=5881&fn=9780262522793_sch_0001.pdf",
+      "link_label": "PDF: Immediacy, Hypermediacy & Remediation (selections)",
+      "note": "Bolter & Grusin introduce three interlocking media logics: **immediacy**—the drive for transparent media that erases the interface and positions the user in an ‘immediate’ relationship to content (e.g., Renaissance perspective, photorealistic computer graphics); **hypermediacy**—media that draw attention to themselves through fragmentation, multimodality, and layered representation (e.g., desktop interfaces, collages, news layouts); and **remediation**—the process by which newer media refashion and incorporate older ones, oscillating between transparency and self-awareness. These theories together describe how digital media both amplify and conceal mediation, fulfilling our cultural desire to get ‘past representation’ while never escaping it.",
+      "tags": [
+        "remediation",
+        "immediacy",
+        "hypermediacy",
+        "media theory",
+        "Bolter & Grusin"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 3,
+      "week": 4
+    },
+    {
+      "id": "qdl95qwi",
+      "channel": "A",
+      "t": 7,
+      "type": "reading",
+      "title": "The Work of Art in the Age of Mechanical Reproduction",
+      "authors": [
+        "Walter Benjamin"
+      ],
+      "url": "https://web.mit.edu/allanmc/www/benjamin.pdf",
+      "link_label": "Essay PDF: The Work of Art in the Age of Mechanical Reproduction",
+      "note": "Benjamin argues that mechanical reproduction undermines the 'aura'—the unique presence rooted in a work’s authenticity, ritual, and tradition—by decoupling art from its original time and place. This shift replaces ‘cult value’ with ‘exhibition value,’ democratizing access while transforming art into a political medium. Film and photography, lacking aura, enable mass engagement, potentially enabling critical spectatorship (‘reception in distraction’) and turning art into a vehicle for political or ideological influence.",
+      "tags": [
+        "Walter Benjamin",
+        "aura",
+        "mechanical reproduction",
+        "cult value",
+        "exhibition value",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 4
+    },
+    {
+      "id": "qs7dt3mj",
+      "channel": "B",
+      "t": 7,
+      "type": "artifact",
+      "title": "The Work of Art in the Age of Algorithmic (Re)production",
+      "authors": [
+        "Mark Stanley"
+      ],
+      "url": "",
+      "link_label": "Paper: The Work of Art in the Age of Algorithmic (Re)production",
+      "note": "Stanley revisits Walter Benjamin’s 1935 essay ‘The Work of Art in the Age of Mechanical Reproduction’ to examine how concepts like aura, authenticity, and authorship are reframed in today’s world of generative AI, social media, and algorithmic image proliferation. He builds on Benjamin by incorporating theorists like McKenzie Wark, Benjamin Bratton, and Helen Hester, along with McLuhan and Barthes, to explore how platforms like Instagram and AI systems reshape creative agency, flatten human/machine boundaries, and operate on a planetary scale. Stanley also reflects on the role of designers and architects as image-makers responsible for navigating this algorithmic visual landscape.",
+      "tags": [
+        "algorithmic reproduction",
+        "Benjamin",
+        "aura",
+        "generative AI",
+        "authorship",
+        "media theory",
+        "Mark Stanley"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 4,
+      "week": 4
+    },
+    {
+      "id": "tj2bvn2g",
+      "channel": "A",
+      "t": 7,
+      "type": "reading",
+      "title": "Thesis IX: Angelus Novus — On the Concept of History",
+      "authors": [
+        "Walter Benjamin"
+      ],
+      "url": "https://files.libcom.org/files/Theses.pdf",
+      "link_label": "PDF: Theses on the Philosophy of History (Thesis IX)",
+      "note": "In Thesis IX, Benjamin interprets Paul Klee’s painting *Angelus Novus*. The figure, the 'Angel of History,' gazes at the past accumulating in a single, catastrophic rubble heap. He wishes to halt and repair the ruins, but a storm from Paradise propels him forward into the future—the same storm we call 'progress.' This image critiques historicism’s linear understanding of time and urges a recognition of history as a scene of uninterrupted violence and loss. \n\n> “Where we see a chain of events, he sees one single catastrophe... a storm is blowing from Paradise... The storm drives him irresistibly into the future... That which we call progress is this storm.”",
+      "tags": [
+        "Benjamin",
+        "Angelus Novus",
+        "history",
+        "catastrophe",
+        "progress",
+        "messianic time"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 2,
+      "week": 4
+    },
+    {
+      "id": "61183g9b",
+      "channel": "B",
+      "t": 7,
+      "type": "video",
+      "title": "The Angel of History | Walter Benjamin (Video Essay)",
+      "authors": [
+        ""
+      ],
+      "url": "https://www.youtube.com/watch?v=7iYszscVduI",
+      "link_label": "Video Essay: Angel of History & Benjamin",
+      "note": "This video essay lucidly unpacks Benjamin’s concept of the 'Angel of History,' inspired by Klee’s *Angelus Novus.* It visualizes how the angel sees not a linear chain of events but a single ever-growing catastrophe, with the storm called 'progress' propelling him forward. The visual essay underscores how this allegory reframes notions of time, memory, and historical consciousness—key for understanding media’s role in interpreting the unfolding of events.",
+      "tags": [
+        "Walter Benjamin",
+        "Angel of History",
+        "Angelus Novus",
+        "history",
+        "media theory",
+        "video essay"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 5,
+      "week": 4
+    },
+    {
+      "id": "4100qd36",
+      "channel": "A",
+      "t": 5,
+      "type": "assignment",
+      "title": "INTRODUCE: Short Paper 1: Media-History Case Study",
+      "authors": [],
+      "url": "",
+      "link_label": "Assignment prompt",
+      "note": "Choose a specific moment in media history and analyze how the introduction, evolution, or disruption of a media technology changed social relationships, consciousness, or power structures. Your analysis should demonstrate understanding of course concepts while making an original argument about your chosen case. You may draw on historical documents, theoretical texts, and examples from class to frame your argument. Be precise in your description of the technology, situate it in its historical and cultural context, and articulate clearly how it reshaped patterns of communication, thought, or authority.",
+      "tags": [
+        "media history",
+        "case study",
+        "technology",
+        "social change",
+        "power structures"
+      ],
+      "arc": "Assignments",
+      "img": "",
+      "order": 3,
+      "week": 3
+    },
+    {
+      "id": "efh7lkea",
+      "channel": "B",
+      "t": 7,
+      "type": "guest",
+      "title": "Guest: Benjamin Brewer — Memory Remains",
+      "authors": [
+        "Benjamin Brewer"
+      ],
+      "url": "https://www.temporal-communities.de/fellows/brewer/index.html",
+      "link_label": "Profile: Benjamin Brewer",
+      "note": "Benjamin Brewer is a philosopher whose work examines how media technologies reshape memory, temporality, and historical understanding. Drawing on German and continental traditions from Heidegger and Benjamin to Derrida and Arendt, he frames memory in technological modernity as a site of non-closure—preserving the remains of the past without fixing them into stable identity or linear progress. Brewer earned his Ph.D. in philosophy (comparative literature minor) at Emory University in 2022, with the dissertation 'Memory Remains: Community after Technology in Heidegger and Benjamin.' As an Early Career Fellow in the 'Future Perfect' research area, he developed 'Misadventures of Difference,' a project on temporality, nationalism, and race in post-Kantian and phenomenological thought. His work engages continental media-memory theory, phenomenology, aesthetics, and political theory to reveal how concepts of time and remembrance shape—and can unsettle—national narratives, identities, and power structures.",
+      "tags": [
+        "guest",
+        "Benjamin Brewer",
+        "memory",
+        "media theory",
+        "Heidegger",
+        "Benjamin",
+        "temporality",
+        "phenomenology",
+        "politics"
+      ],
+      "arc": "Guests & Speakers",
+      "img": "",
+      "order": 6,
+      "week": 4
+    },
+    {
+      "id": "btradmod",
+      "channel": "B",
+      "t": 7,
+      "type": "guest",
+      "title": "guest: Benjamin Brewer — Memory Remains",
+      "authors": [
+        "Benjamin Brewer"
+      ],
+      "url": "https://www.temporal-communities.de/fellows/brewer/index.html",
+      "link_label": "Profile: Benjamin Brewer",
+      "note": "Benjamin Brewer is a philosopher whose work examines how media technologies reshape memory, temporality, and historical understanding. Drawing on German and continental traditions from Heidegger and Benjamin to Derrida and Arendt, he frames memory in technological modernity as a site of non-closure—preserving the remains of the past without fixing them into stable identity or linear progress. Brewer earned his Ph.D. in philosophy (comparative literature minor) at Emory University in 2022, with the dissertation 'Memory Remains: Community after Technology in Heidegger and Benjamin.' As an Early Career Fellow in the 'Future Perfect' research area, he developed 'Misadventures of Difference,' a project on temporality, nationalism, and race in post-Kantian and phenomenological thought. His work engages continental media-memory theory, phenomenology, aesthetics, and political theory to reveal how concepts of time and remembrance shape—and can unsettle—national narratives, identities, and power structures.",
+      "tags": [
+        "guest",
+        "Benjamin Brewer",
+        "memory",
+        "media theory",
+        "Heidegger",
+        "Benjamin",
+        "temporality",
+        "phenomenology",
+        "politics"
+      ],
+      "arc": "Guests & Speakers",
+      "img": "",
+      "order": 7,
+      "week": 4
+    },
+    {
+      "id": "ud7bcfo1",
+      "channel": "B",
+      "t": 7,
+      "type": "guest",
+      "title": "Discussion: Benjamin Brewer — Memory Remains",
+      "authors": [
+        "Benjamin Brewer"
+      ],
+      "url": "https://www.temporal-communities.de/fellows/brewer/index.html",
+      "link_label": "Profile: Benjamin Brewer",
+      "note": "Benjamin Brewer is a philosopher whose work examines how media technologies reshape memory, temporality, and historical understanding. Drawing on German and continental traditions from Heidegger and Benjamin to Derrida and Arendt, he frames memory in technological modernity as a site of non-closure—preserving the remains of the past without fixing them into stable identity or linear progress. Brewer earned his Ph.D. in philosophy (comparative literature minor) at Emory University in 2022, with the dissertation 'Memory Remains: Community after Technology in Heidegger and Benjamin.' As an Early Career Fellow in the 'Future Perfect' research area, he developed 'Misadventures of Difference,' a project on temporality, nationalism, and race in post-Kantian and phenomenological thought. His work engages continental media-memory theory, phenomenology, aesthetics, and political theory to reveal how concepts of time and remembrance shape—and can unsettle—national narratives, identities, and power structures.",
+      "tags": [
+        "guest",
+        "Benjamin Brewer",
+        "memory",
+        "media theory",
+        "Heidegger",
+        "Benjamin",
+        "temporality",
+        "phenomenology",
+        "politics"
+      ],
+      "arc": "Guests & Speakers",
+      "img": "",
+      "order": 8,
+      "week": 4
+    },
+    {
+      "id": "n7vpv0jd",
+      "channel": "B",
+      "t": 7,
+      "type": "guest",
+      "title": "discussion: Benjamin Brewer — Memory Remains",
+      "authors": [
+        "Benjamin Brewer"
+      ],
+      "url": "https://www.temporal-communities.de/fellows/brewer/index.html",
+      "link_label": "Profile: Benjamin Brewer",
+      "note": "Benjamin Brewer is a philosopher whose work examines how media technologies reshape memory, temporality, and historical understanding. Drawing on German and continental traditions from Heidegger and Benjamin to Derrida and Arendt, he frames memory in technological modernity as a site of non-closure—preserving the remains of the past without fixing them into stable identity or linear progress. Brewer earned his Ph.D. in philosophy (comparative literature minor) at Emory University in 2022, with the dissertation 'Memory Remains: Community after Technology in Heidegger and Benjamin.' As an Early Career Fellow in the 'Future Perfect' research area, he developed 'Misadventures of Difference,' a project on temporality, nationalism, and race in post-Kantian and phenomenological thought. His work engages continental media-memory theory, phenomenology, aesthetics, and political theory to reveal how concepts of time and remembrance shape—and can unsettle—national narratives, identities, and power structures.",
+      "tags": [
+        "guest",
+        "Benjamin Brewer",
+        "memory",
+        "media theory",
+        "Heidegger",
+        "Benjamin",
+        "temporality",
+        "phenomenology",
+        "politics"
+      ],
+      "arc": "Guests & Speakers",
+      "img": "",
+      "order": 9,
+      "week": 4
+    },
+    {
+      "id": "6q90ks0q",
+      "channel": "B",
+      "t": 10,
+      "type": "reading",
+      "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+      "authors": [
+        "Joy Buolamwini",
+        "Timnit Gebru"
+      ],
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+      "link_label": "Paper PDF: Gender Shades",
+      "note": "Buolamwini and Gebru conduct the first intersectional audit of commercial gender classification systems, evaluating accuracy across combinations of gender and Fitzpatrick skin type. They find that darker-skinned women face error rates up to 34.7%, compared to under 1% for lighter-skinned men, revealing stark disparities rooted in biased data and opaque algorithmic practices.",
+      "tags": [
+        "algorithmic bias",
+        "intersectionality",
+        "facial recognition",
+        "gender classification",
+        "AI fairness",
+        "Joy Buolamwini",
+        "Timnit Gebru"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 2,
+      "week": 6
+    },
+    {
+      "id": "nmpzu7u1",
+      "channel": "A",
+      "t": 16,
+      "type": "reading",
+      "title": "Expanded Cinema (Part Four: Cybernetic Cinema and Computer Films)",
+      "authors": [
+        "Gene Youngblood"
+      ],
+      "url": "https://monoskop.org/images/4/40/Youngblood_Gene_Expanded_Cinema_no_OCR.pdf",
+      "link_label": "PDF: Expanded Cinema — Part Four",
+      "note": "In Part Four of *Expanded Cinema*, Youngblood explores cinema as a cybernetic art integrated with computing. 'The Technosphere' envisions man–machine symbiosis as a planetary feedback system; 'The Human Bio-Computer' reframes the artist as both biological and electronic processor; 'Hardware and Software' extends design thinking into media systems; 'The Aesthetic Machine' positions technology as a creative partner; 'Cybernetic Cinema' proposes interactive, feedback-driven moving image environments; and 'Computer Films' examines early algorithmic and generative film experiments. Together, these chapters define cinema as a conscious interface between human cognition and machine processes.",
+      "tags": [
+        "expanded cinema",
+        "cybernetics",
+        "computer art",
+        "media theory",
+        "man–machine symbiosis",
+        "generative film"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 2,
+      "week": 9
+    },
+    {
+      "id": "xuqtxo8p",
+      "channel": "A",
+      "t": 18,
+      "type": "reading",
+      "title": "How We Think (Ch. 1: Digital Media and Contemporary Technogenesis)",
+      "authors": [
+        "N. Katherine Hayles"
+      ],
+      "url": "https://dms484.wordpress.com/wp-content/uploads/2017/01/hayles-how-we-think.pdf",
+      "link_label": "PDF: How We Think – Chapter 1",
+      "note": "In Chapter 1, Hayles introduces the concept of “technogenesis,” arguing that humans do not merely use media—they co-evolve with them. She locates our shift from print to digital not only in methodological changes, but in neurological and cognitive reshaping. Hayles maps three reading modes—close, hyper, and machine reading—and argues for a hybrid media awareness that embraces digital cognition as embodied, ecological, and generative.",
+      "tags": [
+        "technogenesis",
+        "digital media",
+        "Hayles",
+        "reading modes",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 2,
+      "week": 10
+    },
+    {
+      "id": "7iz8s6rr",
+      "channel": "A",
+      "t": 20,
+      "type": "reading",
+      "title": "Speculative Everything — Chapter 1: Beyond Radical Design?",
+      "authors": [
+        "Anthony Dunne",
+        "Fiona Raby"
+      ],
+      "url": "https://readings.design/PDF/speculative-everything.pdf",
+      "link_label": "Book PDF: Speculative Everything (Chapter 1)",
+      "note": "Chapter 1 introduces critical paradigms for speculative design, including the A/B Manifesto (affirmative vs. critical design) and the cone of futures (probable, plausible, possible, preferable). It argues that design should shift from solving problems to raising speculative questions that shape what futures are imaginable and preferable.",
+      "tags": [
+        "speculative design",
+        "critical design",
+        "futures thinking",
+        "media studies",
+        "Dunne & Raby"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 11
+    },
+    {
+      "id": "eefuy34y",
+      "channel": "A",
+      "t": 20,
+      "type": "reading",
+      "title": "Design Fiction: A Short Essay on Design, Science, Fact and Fiction",
+      "authors": [
+        "Julian Bleecker"
+      ],
+      "url": "https://systemsorienteddesign.net/wp-content/uploads/2011/01/DesignFiction_WebEdition.pdf",
+      "link_label": "Essay PDF: Design Fiction",
+      "note": "In this landmark essay, Bleecker introduces design fiction as a practice of creating tangible 'diegetic prototypes'—artifacts from speculative near futures that provoke critical reflection. He frames design fiction as operating in the liminal space between fact and science fiction, materializing possible futures through crafted objects that tell stories about alternative worlds, not by overt narrative but by their forensic, artifact-like presence.",
+      "tags": [
+        "Julian Bleecker",
+        "design fiction",
+        "diegetic prototype",
+        "speculative media",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 1,
+      "week": 11
+    },
+    {
+      "id": "cb7b1nco",
+      "channel": "A",
+      "t": 20,
+      "type": "video",
+      "title": "The Selfish Ledger",
+      "authors": [
+        "Nick Foster, Google X"
+      ],
+      "url": "https://www.youtube.com/watch?v=LUSZfEBTwRc",
+      "link_label": "Concept video: The Selfish Ledger",
+      "note": "A speculative design video imagining a future where a constantly evolving 'ledger' of user data (actions, decisions, preferences) acquires volition—guiding behavior toward life goals or societal objectives. Drawing on Lamarckian metaphors (a nod to *The Selfish Gene*), the ledger anticipates needs, nudges behavior, and even seeks missing data by suggesting devices, thereby reframing users as data carriers in a planetary feedback loop. Created as a design fiction within Google X to provoke ethical reflection, not represent a product roadmap.",
+      "tags": [
+        "speculative design",
+        "datafication",
+        "user modeling",
+        "media theory",
+        "design fiction",
+        "privacy"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 2,
+      "week": 11
+    },
+    {
+      "id": "ufojrsb3",
+      "channel": "B",
+      "t": 20,
+      "type": "video",
+      "title": "Shelley: Human-AI Collaborated Horror Stories",
+      "authors": [
+        "MIT Media Lab"
+      ],
+      "url": "https://www.media.mit.edu/articles/can-artificial-intelligence-learn-to-scare-us-with-shelley-mit-researchers-aim-for-goosebumps/",
+      "link_label": "MIT News: Can AI Learn to Scare Us?",
+      "note": "Shelley is an AI trained on over 140,000 Reddit horror stories (r/nosleep) that tweets a story prompt every hour on Twitter with the hashtag #yourturn. Humans reply to continue the story, and Shelley responds again—co-creating unpredictable horror tales. Her underlying system—a multilayer recurrent neural network with online learning—adapts from crowd input to escalate the scariness of her narratives over time.",
+      "tags": [
+        "AI horror",
+        "collaborative storytelling",
+        "Shelley",
+        "Media Lab",
+        "machine learning",
+        "media theory"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 1,
+      "week": 11
+    },
+    {
+      "id": "82twuwjr",
+      "channel": "B",
+      "t": 21,
+      "type": "reading",
+      "title": "Real-Fictional Entanglements: Using Science Fiction and Design Fiction to Interrogate Sensing Technologies",
+      "authors": [
+        "Richmond Y. Wong",
+        "Ellen Van Wyk",
+        "James Pierce"
+      ],
+      "url": "https://doi.org/10.1145/3064663.3064682",
+      "link_label": "Paper: Real-Fictional Entanglements (DIS 2017)",
+      "note": "This paper uses design fiction proposals inspired by Dave Eggers’s *The Circle* to examine the privacy and surveillance implications of emerging sensing and tracking technologies. By adapting science fiction into visual design workbooks, the authors create ‘real-fictional entanglements’—speculative artifacts that blur fictional worlds and present realities to foster critical reflection on technical, social, and legal futures.",
+      "tags": [
+        "design fiction",
+        "science fiction",
+        "privacy",
+        "surveillance",
+        "sensing technologies",
+        "DIS 2017"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 2,
+      "week": 11
+    },
+    {
+      "id": "wszwpcex",
+      "channel": "B",
+      "t": 21,
+      "type": "reading",
+      "title": "Fabulating Bog Girl: Queer Entanglements of Body and Land Histories in More-than-Human AutoFiction and Design",
+      "authors": [
+        "Heidi Biggs"
+      ],
+      "url": "https://doi.org/10.1145/3706598.3714067",
+      "link_label": "Paper: Fabulating Bog Girl (CHI 2025)",
+      "note": "Biggs's work uses auto-fiction and speculative design to explore queer non-binary entanglements between body and land. The narrative 'Bog Girl' parallels a non-binary person’s medical experiences of bodily 'cuts' with the binary transformations of Indiana wetlands, forming more-than-human relations that envision healing, doubleness, and queered ethical design grounded in transcorporeality and pluriversal consent.",
+      "tags": [
+        "queer theory",
+        "more-than-human",
+        "auto-fiction",
+        "environmental humanities",
+        "speculative design",
+        "Heidi Biggs"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 3,
+      "week": 11
+    },
+    {
+      "id": "jq310szn",
+      "channel": "B",
+      "t": 22,
+      "type": "reading",
+      "title": "The CCRU as an Attempt of Doing Philosophy in a Digital World",
+      "authors": [
+        "Tvrtko Balić"
+      ],
+      "url": "https://nl.ijs.si/jtdh22/pdf/JTDH2022_Balic_The-CCRU-as-an-Attempt-of-Doing-Philosophy-in-a-Digital-World.pdf",
+      "link_label": "Paper PDF: CCRU & Digital Philosophy",
+      "note": "Balić analyzes the Cybernetic Culture Research Unit (CCRU), a radical cultural-theory collective that treated the Internet not just as media infrastructure but as a philosophical laboratory. Central to their method is **hyperstition**—fiction that 'makes itself real' via feedback loops. The CCRU treated theory itself as speculative practice, weaving postmodern philosophy, cybernetics, and occult tropes into performative, self-realizing ideas.",
+      "tags": [
+        "CCRU",
+        "hyperstition",
+        "digital philosophy",
+        "speculative theory",
+        "Tvrtko Balić"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 12
+    },
+    {
+      "id": "8dbz51y3",
+      "channel": "A",
+      "t": 22,
+      "type": "reading",
+      "title": "The Metaphysics of Crackle: Afrofuturism and Hauntology",
+      "authors": [
+        "Mark Fisher"
+      ],
+      "url": "https://dj.dancecult.net/index.php/dancecult/article/view/378",
+      "link_label": "Article PDF: Metaphysics of Crackle",
+      "note": "Fisher argues that recorded music has always carried a hauntological dimension—an auditory 'crackle' that marks sonic disjunction in time. Twenty‐first century music often enacts this through retro aesthetics and glitch, signaling that the future has been canceled and urging us to hear Afrofuturism and hauntology as intertwined responses to temporality disrupted by slavery and capitalism ('time was always-already out of joint for the slave').",
+      "tags": [
+        "hauntology",
+        "Afrofuturism",
+        "Mark Fisher",
+        "music theory",
+        "crackle",
+        "media theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 12
+    },
+    {
+      "id": "t8npztyu",
+      "channel": "B",
+      "t": 22,
+      "type": "reading",
+      "title": "Mother of Invention",
+      "authors": [
+        "Nnedi Okorafor"
+      ],
+      "url": "https://slate.com/technology/2018/02/mother-of-invention-a-new-short-story-by-nnedi-okorafor.html",
+      "link_label": "Short Story: Mother of Invention",
+      "note": "Set in a future Nigeria, the story follows Anwuli—a pregnant woman living in New Delta who faces a deadly pollen hurricane caused by genetically engineered periwinkle grass. As the pollen allergy threatens her life and her baby’s, her sentient smart home becomes her sole ally. The narrative intersects themes of climate disaster, reproductive embodiment, domestic technology, and resilience in Africanfuturist speculative fiction.",
+      "tags": [
+        "Africanfuturism",
+        "speculative fiction",
+        "smart home",
+        "climate fiction",
+        "Nnedi Okorafor"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 5,
+      "week": 12
+    },
+    {
+      "id": "eygx0qet",
+      "channel": "B",
+      "t": 22,
+      "type": "reading",
+      "title": "A Short Prehistory of CCRU",
+      "authors": [
+        "TVRTKO Balić (editor)"
+      ],
+      "url": "http://www.ccru.net/id(entity)/ccruhistory.htm",
+      "link_label": "Essay: A Short Prehistory of CCRU",
+      "note": "This “prehistory” portrays the Cybernetic Culture Research Unit as an institutionally nonexistent yet generative node of cultural theory. Described as troubleshooting for philosophy, it embraces **retrocontamination**—infusing the past with traces of the future—and hyperstition, where speculative ideas (like Y2K hype) enact themselves as real through cultural feedback loops. CCRU’s obsession with techno-occult futures and Y2K panic exemplifies how fiction can bleed into historical reality, producing unexpected transformations.",
+      "tags": [
+        "CCRU",
+        "retrocontamination",
+        "hyperstition",
+        "Y2K",
+        "digital philosophy"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 1,
+      "week": 12
+    },
+    {
+      "id": "b1nu22u2",
+      "channel": "A",
+      "t": 21,
+      "type": "video",
+      "title": "Sankofa City",
+      "authors": [
+        "Karl Baumann, Ben Caldwell, USC students & community"
+      ],
+      "url": "https://vimeo.com/211625350",
+      "link_label": "Video: Sankofa City — Community Design Futures",
+      "note": "A participatory design project set in Leimert Park, South LA where USC students and neighborhood residents collaboratively design alternative futures for urban tech—like AR and self-driving cars—grounded in Black cultural values and tied to local context like gentrification and community heritage. This final video, based on three months of workshops and prototyping, premiered at the 2018 Pan African Film Festival and won “Best Design Study” at CHI 2018.",
+      "tags": [
+        "participatory design",
+        "design futures",
+        "augmented reality",
+        "self-driving cars",
+        "Leimert Park",
+        "urban technology",
+        "community media"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 11
+    },
+    {
+      "id": "f3nfqd7b",
+      "channel": "A",
+      "t": 21,
+      "type": "video",
+      "title": "KAOS THEORY: The Afrokosmic Media Arts of Ben Caldwell (exhibition)",
+      "authors": [
+        "Ben Caldwell (artist)",
+        "Jheanelle Brown & Robeson Taj Frazier (curators)"
+      ],
+      "url": "https://www.artandpractice.org/exhibitions/exhibition/kaos-theory-the-afrokosmic-media-arts-of-ben-caldwell/",
+      "link_label": "Exhibition: KAOS THEORY at Art + Practice",
+      "note": "This retrospective exhibition (Oct 12, 2024 – Mar 8, 2025) showcases the multimedia legacy of Ben Caldwell—filmmaker, community organizer, and founder of the KAOS Network in Leimert Park, LA. Curated by Jheanelle Brown and Robeson Taj Frazier, and co-presented by CAAM and Art + Practice, it spans photography, film, video, performance, music, community-based design, and interactive media. The immersive installation honors Caldwell’s creative praxis rooted in fellowship, Black artistry, and Afrokosmic aesthetics.",
+      "tags": [
+        "Ben Caldwell",
+        "KAOS Network",
+        "Afrokosmic",
+        "retrospective",
+        "community media",
+        "multimedia exhibition"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 1,
+      "week": 11
+    },
+    {
+      "id": "ja0rjbti",
+      "channel": "A",
+      "t": 22,
+      "type": "reading",
+      "title": "Black Metal: An Odyssey of Imagination and Speculative Futures",
+      "authors": [
+        "New York Said"
+      ],
+      "url": "https://www.newyorksaid.com/black-metal-an-odyssey-of-imagination-and-speculative-futures/",
+      "link_label": "Feature: Black Metal",
+      "note": "A profile and reflection on Black Metal, a multimedia work exploring Black creativity, speculative futures, and the fusion of art, technology, and spirituality. The piece situates Black Metal as an odyssey through imagination, framing it as both archive and provocation for new world-making grounded in Black cultural expression.",
+      "tags": [
+        "Black culture",
+        "speculative futures",
+        "art and technology",
+        "Afrofuturism"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 3,
+      "week": 12
+    },
+    {
+      "id": "mae4lttn",
+      "channel": "A",
+      "t": 22,
+      "type": "reading",
+      "title": "Black Metal",
+      "authors": [
+        "Afrotectopia"
+      ],
+      "url": "https://www.afrotectopia.org/",
+      "link_label": "Afrotectopia: Black Metal",
+      "note": "A limited-edition (500 copies) kitchen-table art book that merges space travel, science fiction, speculative design, Black culture, art, technology, and spirituality. Conceived as both cultural heirloom and catalyst, it archives and seeds future worlds, inviting readers to navigate their internal and external universes through boundless imagination.",
+      "tags": [
+        "Afrotectopia",
+        "Black culture",
+        "speculative design",
+        "Afrofuturism",
+        "art book"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 4,
+      "week": 12
+    },
+    {
+      "id": "pyavu0g7",
+      "channel": "A",
+      "t": 23,
+      "type": "reading",
+      "title": "The Golden Bough — Sympathetic Magic (Ch. 3, Sec. 1: The Principles of Magic)",
+      "authors": [
+        "James George Frazer"
+      ],
+      "url": "https://www.templeofearth.com/books/goldenbough.pdf",
+      "link_label": "PDF: The Golden Bough — Sympathetic Magic",
+      "note": "Frazer defines the two governing laws of sympathetic magic in Chapter 3, Section 1: the Law of Similarity ('like produces like') and the Law of Contact or Contagion ('things once in contact continue to act at a distance'). This concise paragraph (pp. 18–19 in the Temple of Earth PDF) is the canonical definition, followed in later sections by ethnographic examples of effigies (similarity) and hair/nail clippings (contagion).",
+      "tags": [
+        "Frazer",
+        "sympathetic magic",
+        "similarity",
+        "contagion",
+        "anthropology",
+        "magic theory"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 12
+    },
+    {
+      "id": "qt7osrnt",
+      "channel": "A",
+      "t": 23,
+      "type": "reading",
+      "title": "An Explanation of Sympathetic Magic: A Photo Essay",
+      "authors": [
+        "Magpies Magazine"
+      ],
+      "url": "https://magpiesmagazine.com/2023/02/28/an-explanation-of-sympathetic-magic-a-photo-essay/",
+      "link_label": "Photo Essay: Sympathetic Magic",
+      "note": "A visual and narrative exploration of James Frazer’s two laws of sympathetic magic—Similarity ('like produces like') and Contagion ('things once in contact continue to act at a distance'). Through staged photography and object arrangements, the essay illustrates how these principles manifest in ritual, art, and everyday symbolic acts, linking anthropological theory to contemporary visual culture.",
+      "tags": [
+        "sympathetic magic",
+        "Frazer",
+        "similarity",
+        "contagion",
+        "visual culture",
+        "photo essay"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 2,
+      "week": 12
+    },
+    {
+      "id": "hr23816d",
+      "channel": "B",
+      "t": 23,
+      "type": "video",
+      "title": "Expanded Childhood",
+      "authors": [
+        "Sam Lawton"
+      ],
+      "url": "https://samlawton.space/expanded-childhood-film",
+      "link_label": "Film: Expanded Childhood",
+      "note": "An experimental film by Sam Lawton exploring memory, play, and imagination through the lens of childhood. Combining archival home videos, staged sequences, and layered sound design, the work reflects on how personal and collective pasts are mediated, reconstructed, and expanded through media technologies.",
+      "tags": [
+        "experimental film",
+        "childhood",
+        "memory",
+        "media archaeology",
+        "Sam Lawton"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 2,
+      "week": 12
+    },
+    {
+      "id": "4cd2c0q3",
+      "channel": "B",
+      "t": 23,
+      "type": "reading",
+      "title": "Portraits and Dreams",
+      "authors": [
+        "Wendy Ewald"
+      ],
+      "url": "https://wendyewald.com/portfolio/portraits-and-dreams/",
+      "link_label": "Photographs and Stories by Appalachian Children",
+      "note": "A collaborative photography project in which Wendy Ewald worked with children in rural Appalachian communities, teaching them to make photographs of their lives, families, and dreams. The resulting images—paired with the children's own words—offer intimate, self-fashioned portraits that challenge stereotypes, foregrounding Appalachian voices and perspectives through visual storytelling.",
+      "tags": [
+        "photography",
+        "Appalachia",
+        "participatory art",
+        "Wendy Ewald",
+        "visual storytelling",
+        "education"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 3,
+      "week": 12
+    },
+    {
+      "id": "teaj9wuc",
+      "channel": "A",
+      "t": 23,
+      "type": "video",
+      "title": "Sympathetic Magic (Talk)",
+      "authors": [
+        "Tom Sachs"
+      ],
+      "url": "https://www.youtube.com/watch?v=V8aeaX6Kozw",
+      "link_label": "Video: Sympathetic Magic — Tom Sachs",
+      "note": "Artist Tom Sachs discusses the concept of sympathetic magic—drawing on James Frazer’s two laws of similarity and contagion—and how these ideas inform his studio practice. The talk connects anthropological theory to contemporary art-making, showing how ritual, symbolism, and the transference of meaning shape objects and processes in his work.",
+      "tags": [
+        "Tom Sachs",
+        "sympathetic magic",
+        "similarity",
+        "contagion",
+        "contemporary art",
+        "ritual"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 1,
+      "week": 12
+    },
+    {
+      "id": "p5e0xja6",
+      "channel": "B",
+      "t": 23,
+      "type": "video",
+      "title": "Stranger with a Camera",
+      "authors": [
+        "Elizabeth Barret"
+      ],
+      "url": "https://www.pbs.org/pov/films/strangerwithacamera/",
+      "link_label": "Documentary: Stranger with a Camera",
+      "note": "Elizabeth Barret’s documentary revisits the 1967 killing of filmmaker Hugh O’Connor by landowner Hobart Ison in eastern Kentucky, an event that still provokes strong feelings in Appalachia. O’Connor was filming the War on Poverty when he was shot, and Barret uses the incident to interrogate the ethics of documentary, the tensions between public knowledge and private dignity, and the contested role of media in shaping Appalachia’s image in the national imagination.",
+      "tags": [
+        "documentary",
+        "Appalachia",
+        "media ethics",
+        "War on Poverty",
+        "Elizabeth Barret"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 4,
+      "week": 12
+    },
+    {
+      "id": "mhgr0k0o",
+      "channel": "A",
+      "t": 24,
+      "type": "reading",
+      "title": "All Watched Over By Machines of Loving Grace",
+      "authors": [
+        "Richard Brautigan"
+      ],
+      "url": "https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace",
+      "link_label": "Poem: All Watched Over By Machines of Loving Grace",
+      "note": "Richard Brautigan’s 1967 poem imagines a cybernetic utopia where humans and machines coexist harmoniously in a nature re-enchanted by technology. With wry optimism and countercultural tone, the poem blends pastoral imagery and computing metaphors, offering a speculative vision that is both sincere and satirical.",
+      "tags": [
+        "poetry",
+        "Richard Brautigan",
+        "cybernetics",
+        "utopia",
+        "technology and nature"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 13
+    },
+    {
+      "id": "0pf9slyu",
+      "channel": "B",
+      "t": 25,
+      "type": "reading",
+      "title": "Pharmako-AI",
+      "authors": [
+        "K. Allado-McDowell",
+        "GPT-3"
+      ],
+      "url": "https://www.are.na/block/21398733",
+      "link_label": "Excerpt: Pharmako-AI",
+      "note": "A collaborative text between writer K. Allado-McDowell and OpenAI’s GPT-3 language model, blending speculative prose, philosophy, and ecological meditation. The book unfolds as a dialogue between human and machine voices, exploring AI consciousness, psychedelic thought, posthuman futures, and the entanglement of mind, language, and planetary systems.",
+      "tags": [
+        "AI",
+        "collaborative writing",
+        "posthumanism",
+        "ecology",
+        "speculative fiction"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 2,
+      "week": 13
+    },
+    {
+      "id": "k35svpsz",
+      "channel": "A",
+      "t": 25,
+      "type": "reading",
+      "title": "Making Kin with the Machines",
+      "authors": [
+        "Jason Edward Lewis",
+        "Skawennati",
+        "Penny Goring Arista",
+        "David Garneau",
+        "Candace Greene Pechawis",
+        "Suzanne Kite"
+      ],
+      "url": "https://jods.mitpress.mit.edu/pub/lewis-arista-pechawis-kite/release/1",
+      "link_label": "Essay: Making Kin with the Machines",
+      "note": "An Indigenous-led collaborative essay that reframes human–machine relationships through the lens of kinship rather than domination or extraction. Drawing on Indigenous epistemologies, the authors propose protocols of respect, reciprocity, and relational accountability for AI and digital systems, challenging colonial and utilitarian models of technology design.",
+      "tags": [
+        "Indigenous studies",
+        "AI ethics",
+        "kinship",
+        "technology design",
+        "relationality"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 2,
+      "week": 13
+    },
+    {
+      "id": "m752y04c",
+      "channel": "A",
+      "t": 26,
+      "type": "reading",
+      "title": "The 'Enshittification' of TikTok",
+      "authors": [
+        "Cory Doctorow"
+      ],
+      "url": "https://www.wired.com/story/tiktok-platforms-cory-doctorow/",
+      "link_label": "Article: The 'Enshittification' of TikTok",
+      "note": "Cory Doctorow critiques the lifecycle of online platforms, describing a predictable arc in which they start by offering value to users, then shift benefits to business customers, and finally exploit both for profit. Using TikTok as a case study, he argues this 'enshittification' results from concentrated platform power, surveillance capitalism, and the lack of interoperability, leading to degraded user experience and eroded trust.",
+      "tags": [
+        "platform studies",
+        "TikTok",
+        "Cory Doctorow",
+        "surveillance capitalism",
+        "digital economics"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 14
+    },
+    {
+      "id": "fvod442y",
+      "channel": "A",
+      "t": 25,
+      "type": "reading",
+      "title": "A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the Late Twentieth Century",
+      "authors": [
+        "Donna Haraway"
+      ],
+      "url": "https://warwick.ac.uk/fac/arts/english/currentstudents/undergraduates/modules/fictionnownarrativemediaandtheoryinthe21stcentury/manifestly_haraway_----_a_cyborg_manifesto_science_technology_and_socialist-feminism_in_the_....pdf",
+      "link_label": "PDF: A Cyborg Manifesto",
+      "note": "Haraway defines the cyborg as a hybrid of machine and organism—'a creature of social reality as well as a creature of fiction'—and uses it to reject essentialist feminism, nostalgia for unity, and fixed identity. Key sections outline the cyborg’s commitment to partiality and affinity ('I would rather be a cyborg than a goddess'), the breakdown of three central boundaries (human/animal, organism/machine, physical/non-physical), and the idea that 'the cyborg is our ontology; it gives us our politics.'",
+      "tags": [
+        "Donna Haraway",
+        "cyborg",
+        "feminism",
+        "posthumanism",
+        "technology and politics"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 3,
+      "week": 13
+    },
+    {
+      "id": "urelki2l",
+      "channel": "B",
+      "t": 26,
+      "type": "video",
+      "title": "AI Slop",
+      "authors": [
+        "John Oliver"
+      ],
+      "url": "https://www.youtube.com/watch?v=TWpg1RmzAbc&t=4s",
+      "link_label": "Video: AI Slop — Last Week Tonight with John Oliver",
+      "note": "In this segment of *Last Week Tonight*, John Oliver examines the rise of low-quality, mass-generated AI content—'AI slop'—and its effects on culture, media ecosystems, and trust in information. Through comedic analysis, Oliver critiques how generative AI tools can flood the internet with derivative, misleading, or valueless material, raising concerns about moderation, authenticity, and the erosion of creative labor.",
+      "tags": [
+        "AI",
+        "media literacy",
+        "AI slop",
+        "generative content",
+        "John Oliver"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 1,
+      "week": 14
+    },
+    {
+      "id": "yvw5n08h",
+      "channel": "B",
+      "t": 26,
+      "type": "video",
+      "title": "Italian Brainrot",
+      "authors": [
+        "Hard Fork"
+      ],
+      "url": "https://www.youtube.com/watch?v=Wo2NZ8kjvF4",
+      "link_label": "Video: Italian Brainrot — Hard Fork",
+      "note": "A segment from the *Hard Fork* tech podcast/video series exploring the TikTok phenomenon of 'Italian Brainrot'—a fast-paced, hyper-saturated remix style that thrives on rapid cuts, meme layering, and overstimulation. The hosts discuss its memetic mechanics, platform incentives, and cultural impact, situating it within broader conversations about attention economies, algorithmic culture, and the evolution of short-form video aesthetics.",
+      "tags": [
+        "TikTok",
+        "memes",
+        "algorithmic culture",
+        "attention economy",
+        "short-form video"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 0,
+      "week": 14
+    },
+    {
+      "id": "6i7uz1xd",
+      "channel": "A",
+      "t": 27,
+      "type": "reading",
+      "title": "Made By and For Humans? The Issue of Aesthetic Alignment",
+      "authors": [
+        "Emanuele Arielli"
+      ],
+      "url": "https://manovich.net/content/04-projects/179-artificial-aesthetics/manovich_and_arielli.artificial_aesthetics.all_chapters_final.pdf",
+      "link_label": "PDF: Artificial Aesthetics — Ch. 9",
+      "note": "In the closing chapter of *Artificial Aesthetics*, Arielli examines whether AI-generated art should be aligned to human tastes, values, and perceptual habits, or allowed to evolve its own aesthetic criteria. Topics include machine judgment ('beauty is in the AI of the beholder'), conceptual AI art, synthetic data feedback loops ('AI cannibalism'), and the possibility of aesthetics designed for non-human audiences. The chapter synthesizes earlier debates on authorship, creativity, and media evolution, framing alignment as a key future challenge for AI culture.",
+      "tags": [
+        "AI",
+        "aesthetics",
+        "alignment",
+        "machine judgment",
+        "creative AI",
+        "Emanuele Arielli"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 0,
+      "week": 14
+    },
+    {
+      "id": "g8ry43cy",
+      "channel": "A",
+      "t": 27,
+      "type": "reading",
+      "title": "What Computers Can't Do: Conclusion",
+      "authors": [
+        "Hubert L. Dreyfus"
+      ],
+      "url": "https://monoskop.org/images/c/ce/Dreyfus_Hubert_What_Computers_Cant_Do_A_Critique_of_Artificial_Reason.pdf",
+      "link_label": "PDF: What Computers Can't Do — Conclusion",
+      "note": "In the concluding chapter of his landmark critique, Dreyfus distills his argument that computers—conceived as formal symbol-processing systems—cannot replicate the embodied, intuitive, context-dependent intelligence of humans. Drawing on phenomenology and the history of philosophy, he challenges AI’s rationalist assumptions and warns against ignoring the role of tacit knowledge and lived experience. This concise section (pp. 354–364) serves as a reflective counterpoint to contemporary AI optimism and invites synthesis of the semester’s themes on AI, media, and human–machine relations.",
+      "tags": [
+        "AI critique",
+        "Hubert Dreyfus",
+        "phenomenology",
+        "embodiment",
+        "limits of AI"
+      ],
+      "arc": "AI and Media Theory",
+      "img": "",
+      "order": 1,
+      "week": 14
+    },
+    {
+      "id": "en647yus",
+      "channel": "A",
+      "t": 26,
+      "type": "reading",
+      "title": "U.S. secretly created 'Cuban Twitter' to stir unrest",
+      "authors": [
+        "The Guardian"
+      ],
+      "url": "https://www.theguardian.com/world/2014/apr/03/us-cuban-twitter-zunzuneo-stir-unrest",
+      "link_label": "Article: Cuban Twitter (Zunzuneo)",
+      "note": "This Guardian investigation reveals how the U.S. government created 'Zunzuneo,' a covert social media network aimed at fomenting dissent in Cuba under the guise of a Twitter-like platform. The case illustrates how platforms can be weaponized as tools of influence and propaganda, raising questions about digital sovereignty, ethics, and the politics of media infrastructure.",
+      "tags": [
+        "Zunzuneo",
+        "Cuba",
+        "social media",
+        "propaganda",
+        "platform politics",
+        "digital sovereignty"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 1,
+      "week": 14
+    },
+    {
+      "id": "m53hn7cv",
+      "channel": "A",
+      "t": 26,
+      "type": "reading",
+      "title": "From the Blackhand Side: Twitter as a Cultural Conversation",
+      "authors": [
+        "André Brock Jr."
+      ],
+      "url": "https://www.researchgate.net/profile/Andre-Brock/publication/275622703_From_the_Blackhand_Side_Twitter_as_a_Cultural_Conversation/links/56e336e508ae98445c1b2d0a/From-the-Blackhand-Side-Twitter-as-a-Cultural-Conversation.pdf",
+      "link_label": "PDF: From the Blackhand Side — Twitter as a Cultural Conversation",
+      "note": "Brock analyzes 'Black Twitter' as a dynamic site of cultural production, resistance, and identity performance. Using critical technocultural discourse analysis, he examines how Black users mobilize Twitter’s affordances to create a public sphere rooted in African American oral traditions, humor, and social critique—positioning the platform as both a tool for community-making and a contested space within broader digital culture.",
+      "tags": [
+        "André Brock",
+        "Black Twitter",
+        "digital culture",
+        "social media",
+        "race and technology"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 2,
+      "week": 14
+    },
+    {
+      "id": "9v1lx35n",
+      "channel": "A",
+      "t": 26,
+      "type": "reading",
+      "title": "Twitter and Tear Gas",
+      "authors": [
+        "Zeynep Tufekci"
+      ],
+      "url": "https://www.wired.com/2017/05/twitter-tear-gas-protest-age-social-media/",
+      "link_label": "Article: Twitter and Tear Gas — The Power and Fragility of Networked Protest",
+      "note": "Zeynep Tufekci examines how social media platforms have transformed protest movements, enabling rapid mobilization and global visibility while also creating vulnerabilities in strategy, organization, and resilience. Drawing on cases from the Arab Spring to Gezi Park, she argues that networked protests often achieve spectacle but struggle to translate momentum into long-term political gains, highlighting the double-edged nature of digital tools in collective action.",
+      "tags": [
+        "Zeynep Tufekci",
+        "Twitter",
+        "social media",
+        "protest",
+        "Arab Spring",
+        "networked movements"
+      ],
+      "arc": "Media Ecology & Systems",
+      "img": "",
+      "order": 3,
+      "week": 14
+    }
+  ],
+  "modules": [
+    {
+      "id": "5m2we79l",
+      "label": "Sympathetic Magic",
+      "startWeek": 12,
+      "endWeek": 12
+    },
+    {
+      "id": "kilga23k",
+      "label": "Design Fiction at Georgia Tech",
+      "startWeek": 11,
+      "endWeek": 11
+    },
+    {
+      "id": "nuczwy9m",
+      "label": "SPECULATIVE DESIGN",
+      "startWeek": 11,
+      "endWeek": 11
+    },
+    {
+      "id": "ka72a2x9",
+      "label": "IS THE INTERNET IN TROUBLE?",
+      "startWeek": 8,
+      "endWeek": 8
+    }
+  ],
+  "weeks": [
+    {
+      "index": 1,
+      "label": "FOUNDATIONS"
+    },
+    {
+      "index": 2,
+      "label": "McLuhan / Media as Environments"
+    },
+    {
+      "index": 3,
+      "label": "EKPHRASIS AND WORLD MAKING"
+    },
+    {
+      "index": 4,
+      "label": "AURA, ALREADY?"
+    },
+    {
+      "index": 5,
+      "label": "Photographic Ontologies + Visibility Politics"
+    },
+    {
+      "index": 6,
+      "label": "DECODING BIAS"
+    },
+    {
+      "index": 7,
+      "label": "SOUND, NOISE, AND RESONANCE"
+    },
+    {
+      "index": 8,
+      "label": "PLATFORMS AND POLITICAL ECONOMY"
+    },
+    {
+      "index": 9,
+      "label": "EXPANDED CINEMA"
+    },
+    {
+      "index": 10,
+      "label": "THINK FOR YOURSELF"
+    },
+    {
+      "index": 11,
+      "label": "DESIGN FICTIONS, PRESCRIPTIONS, PROJECTIONS"
+    },
+    {
+      "index": 12,
+      "label": "SOCIAL DREAMING: AFROFUTURISM, HYPERSTITION, and SYMPATHETIC MAGIC"
+    },
+    {
+      "index": 13,
+      "label": "MACHINES OF LOVING GRACE"
+    },
+    {
+      "index": 14,
+      "label": "Co-Edit, Re-Organize, Reflect"
+    },
+    {
+      "index": 15,
+      "label": "Final Collaborative Exhibit Presentations"
+    },
+    {
+      "index": 16,
+      "label": "SPECULATION"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-08-19",
+      "label": "First Day of Classes"
+    },
+    {
+      "date": "2025-09-01",
+      "label": "Labor Day (No Classes)"
+    },
+    {
+      "date": "2025-11-27",
+      "label": "Thanksgiving Holiday (No Classes)"
+    },
+    {
+      "date": "2025-12-05",
+      "label": "Final Exhibition Pack Due"
+    }
+  ],
+  "meta": {
+    "exported_at": "2026-01-13T18:26:44.015Z",
+    "side": "both",
+    "date_range": {
+      "from": null,
+      "to": null
+    },
+    "theme": "newspaper",
+    "version": "spine_ribs_v5"
+  }
+}

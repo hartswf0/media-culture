@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMC 2400 — Time Atlas</title>
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --bg-elev: #12121a;
+            --text: #e8e6e3;
+            --textSoft: #9a9a9a;
+            --accent: #ffd700;
+            --border: #2a2a35;
+            --col-width: 280px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            height: 100vh;
+            overflow: hidden;
+            /* Main scroll is in timeline container */
+            display: flex;
+            flex-direction: column;
+        }
+
+        .atlas-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .atlas-header {
+            padding: 16px 24px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--bg);
+            z-index: 20;
+        }
+
+        .atlas-header h1 {
+            font-size: 1.2rem;
+            color: var(--accent);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* Timeline Scroll Area */
+        .timeline-scroll {
+            flex: 1;
+            overflow: auto;
+            position: relative;
+            padding: 20px;
+        }
+
+        /* Timeline Grid */
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: 80px repeat(15, var(--col-width));
+            grid-template-rows: auto 1fr 1fr;
+            gap: 16px;
+        }
+
+        /* Sticky Column (Lane Labels) */
+        .lane-label {
+            position: sticky;
+            left: 0;
+            background: var(--bg);
+            z-index: 10;
+            font-weight: 700;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--textSoft);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-right: 1px solid var(--border);
+            box-shadow: 4px 0 8px rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+
+        /* Sticky Row (Week Headers) */
+        .week-header {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .week-header .num {
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+        }
+
+        .week-header .date {
+            font-size: 0.75rem;
+            color: var(--textSoft);
+        }
+
+        /* Cells */
+        .lane-cell {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            min-height: 200px;
+            border: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        .lane-cell:hover {
+            border-color: var(--border);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        /* Event Cards */
+        .event-card {
+            background: var(--bg-elev);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 6px;
+            padding: 10px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .event-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            z-index: 2;
+        }
+
+        .event-card .type-badge {
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 2px 4px;
+            border-radius: 4px;
+            background: rgba(0, 0, 0, 0.3);
+            display: inline-block;
+            margin-bottom: 4px;
+            opacity: 0.8;
+        }
+
+        .event-card .title {
+            font-weight: 600;
+            font-size: 0.85rem;
+            line-height: 1.3;
+            margin-bottom: 4px;
+            color: #ddd;
+        }
+
+        .event-card .note {
+            font-size: 0.75rem;
+            color: var(--textSoft);
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* Type Colors */
+        .reading {
+            border-left-color: #4CAF50;
+        }
+
+        .reading .type-badge {
+            color: #4CAF50;
+        }
+
+        .assignment {
+            border-left-color: #FF7043;
+        }
+
+        .assignment .type-badge {
+            color: #FF7043;
+        }
+
+        .activity {
+            border-left-color: #42A5F5;
+        }
+
+        .activity .type-badge {
+            color: #42A5F5;
+        }
+
+        .video {
+            border-left-color: #AB47BC;
+        }
+
+        .video .type-badge {
+            color: #AB47BC;
+        }
+
+        .discussion {
+            border-left-color: #FFA726;
+        }
+
+        .discussion .type-badge {
+            color: #FFA726;
+        }
+
+        .info {
+            border-left-color: #78909C;
+        }
+
+        .info .type-badge {
+            color: #78909C;
+        }
+
+        /* Legend */
+        .legend {
+            display: flex;
+            gap: 16px;
+            font-size: 0.75rem;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .legend-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 2px;
+        }
+
+        .loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--textSoft);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="atlas-container">
+        <header class="atlas-header">
+            <div>
+                <h1>Time Atlas</h1>
+                <p style="font-size:0.8rem; color:var(--textSoft); margin-top:4px;">Course maps and visualizations —
+                    switch views below.</p>
+            </div>
+            <div style="display:flex; gap:12px; align-items:center;">
+                <div class="legend">
+                    <div class="legend-item"><span class="legend-dot" style="background:#4CAF50;"></span>Reading</div>
+                    <div class="legend-item"><span class="legend-dot" style="background:#FF7043;"></span>Assignment
+                    </div>
+                    <div class="legend-item"><span class="legend-dot" style="background:#42A5F5;"></span>Activity</div>
+                </div>
+                <div style="height:20px; width:1px; background:var(--border); margin:0 8px;"></div>
+                <div class="modes"
+                    style="display:flex; gap:2px; background:var(--bg-elev); padding:2px; border-radius:6px; border:1px solid var(--border);">
+                    <button
+                        style="padding:4px 10px; border:none; background:var(--bg); color:var(--accent); font-weight:600; border-radius:4px; font-size:0.75rem; cursor:default; box-shadow:0 1px 2px rgba(0,0,0,0.2);">Overview
+                        Map</button>
+                    <button
+                        style="padding:4px 10px; border:none; background:transparent; color:var(--textSoft); font-weight:500; border-radius:4px; font-size:0.75rem; cursor:pointer;"
+                        onclick="alert('Local Spine view coming soon')">Local Spine</button>
+                </div>
+            </div>
+        </header>
+
+        <div class="timeline-scroll">
+            <div id="timeline" class="loading">Loading spine data...</div>
+        </div>
+    </div>
+
+    <script>
+        async function loadTimeline() {
+            try {
+                const resp = await fetch('spine_ribs_both.json');
+                const data = await resp.json();
+                renderTimeline(data);
+            } catch (e) {
+                // Try parent fallback
+                if (window.parent && window.parent.SPINE_DATA) {
+                    renderTimeline(window.parent.SPINE_DATA);
+                } else {
+                    document.getElementById('timeline').innerHTML = 'Run local server to view data.';
+                }
+            }
+        }
+
+        function renderTimeline(data) {
+            const $container = document.querySelector('.timeline-scroll');
+
+            // Group events
+            const byWeek = {};
+            // Initialize weeks 1-15
+            for (let i = 1; i <= 15; i++) byWeek[i] = { A: [], B: [] };
+
+            data.events.forEach(ev => {
+                const w = ev.week || 1;
+                if (!byWeek[w]) byWeek[w] = { A: [], B: [] };
+                byWeek[w][ev.channel || 'A'].push(ev);
+            });
+
+            // Flatten events for sorting
+            Object.keys(byWeek).forEach(w => {
+                byWeek[w].A.sort((a, b) => (a.order || 0) - (b.order || 0));
+                byWeek[w].B.sort((a, b) => (a.order || 0) - (b.order || 0));
+            });
+
+            let html = '<div class="timeline-grid">';
+
+            // Header Corner
+            html += '<div class="week-header" style="opacity:0;"></div>';
+
+            // Week Headers
+            for (let w = 1; w <= 15; w++) {
+                const idx = (w - 1) * 2;
+                const d = data.sessions[idx] ? new Date(data.sessions[idx]) : null;
+                const dStr = d ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '';
+                html += `<div class="week-header">
+                    <div class="num">Week ${w}</div>
+                    <div class="date">${dStr}</div>
+                </div>`;
+            }
+
+            // Channel A Row
+            html += '<div class="lane-label" style="border-left: 3px solid #ff5f57;">THEORY (A)</div>';
+            for (let w = 1; w <= 15; w++) {
+                html += renderCell(byWeek[w].A);
+            }
+
+            // Channel B Row
+            html += '<div class="lane-label" style="border-left: 3px solid #42A5F5;">MEDIA (B)</div>';
+            for (let w = 1; w <= 15; w++) {
+                html += renderCell(byWeek[w].B);
+            }
+
+            html += '</div>';
+            $container.innerHTML = html;
+        }
+
+        function renderCell(events) {
+            if (!events || events.length === 0) return '<div class="lane-cell"></div>';
+
+            let html = '<div class="lane-cell">';
+            events.forEach(ev => {
+                const typeClass = ev.type || 'info';
+                const urlAttr = ev.url ? `onclick="window.open('${ev.url}', '_blank')"` : '';
+                html += `<div class="event-card ${typeClass}" ${urlAttr} title="${ev.title}">
+                    <span class="type-badge">${ev.type}</span>
+                    <div class="title">${ev.title}</div>
+                    ${ev.note ? `<div class="note">${ev.note}</div>` : ''}
+                </div>`;
+            });
+            html += '</div>';
+            return html;
+        }
+
+        loadTimeline();
+    </script>
+</body>
+
+</html>

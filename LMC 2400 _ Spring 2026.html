@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Watson Hartsoe" />
+  <title>LMC 2400 | Spring 2026</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap');
+    
+    :root {
+      --primary: #0066cc;
+      --primary-dark: #004499;
+      --accent: #e63946;
+      --text: #222;
+      --text-light: #555;
+      --bg-light: #f8f9fa;
+      --border: #ddd;
+    }
+    
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      max-width: 8.5in;
+      margin: 0 auto;
+      padding: 0.75in;
+      line-height: 1.7;
+      color: var(--text);
+      font-size: 11pt;
+      background: #fff;
+    }
+    
+    /* ACT HEADERS - Big, bold, distinctive */
+    h1 {
+      font-size: 28pt;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-top: 0.6in;
+      margin-bottom: 0.3in;
+      padding: 16px 20px;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: white;
+      border-radius: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    /* First h1 - no page break */
+    h1:first-of-type {
+      margin-top: 0;
+    }
+    
+    /* WEEK HEADERS */
+    h2 {
+      font-size: 18pt;
+      font-weight: 600;
+      color: var(--primary);
+      margin-top: 0.5in;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 3px solid var(--primary);
+    }
+    
+    /* SESSION HEADERS */
+    h3 {
+      font-size: 14pt;
+      font-weight: 600;
+      color: #333;
+      margin-top: 0.35in;
+      margin-bottom: 8px;
+      padding: 8px 12px;
+      background: var(--bg-light);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 4px 4px 0;
+    }
+    
+    h4 {
+      font-size: 12pt;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 0.25in;
+    }
+    
+    /* HYPERLINKS - Blue and obvious! */
+    a {
+      color: var(--primary) !important;
+      text-decoration: underline !important;
+      font-weight: 500;
+    }
+    a:hover {
+      color: var(--primary-dark) !important;
+    }
+    
+    /* Code blocks - for <text>, <code>, etc. */
+    code {
+      font-family: 'IBM Plex Mono', 'Consolas', monospace;
+      background: #fff3cd;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 10pt;
+      color: #856404;
+      border: 1px solid #ffc107;
+    }
+    
+    pre {
+      padding: 12px;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      background: var(--bg-light);
+      border-radius: 4px;
+      font-size: 10pt;
+    }
+    
+    pre code {
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: #333;
+    }
+    
+    /* Lists */
+    ul, ol {
+      margin-left: 0.25in;
+      margin-bottom: 12px;
+    }
+    li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+    
+    /* Nested lists (sub-bullets) */
+    li ul, li ol {
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+    
+    /* Bold text */
+    strong {
+      font-weight: 600;
+      color: #111;
+    }
+    
+    /* Italic */
+    em {
+      font-style: italic;
+      color: var(--text-light);
+    }
+    
+    /* Horizontal rules - Act separators */
+    hr {
+      border: none;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+      margin: 0.5in 0;
+      border-radius: 2px;
+    }
+    
+    /* Tables */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 12px 0;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: var(--bg-light);
+      font-weight: 600;
+    }
+    
+    /* Due dates - make them stand out */
+    strong:has(+ em), p strong {
+      color: var(--accent);
+    }
+    
+    /* Print styles */
+    @media print {
+      body {
+        padding: 0.5in;
+        max-width: none;
+        font-size: 10pt;
+      }
+      h1 {
+        background: #1a1a2e !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      h3 {
+        background: var(--bg-light) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      hr {
+        background: var(--primary) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      a {
+        color: var(--primary) !important;
+        text-decoration: underline !important;
+      }
+      h1 { page-break-before: always; }
+      h1:first-of-type { page-break-before: avoid; }
+      h2, h3 { page-break-after: avoid; }
+      pre, table, ul { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">LMC 2400 | Spring 2026</h1>
+<p class="author">Watson Hartsoe</p>
+</header>
+<h3 id="core-impacts-arts-humanities-ethics">Core IMPACTS | Arts,
+Humanities &amp; Ethics</h3>
+<p>This is a <strong>Core IMPACTS</strong> course in the <strong>Arts,
+Humanities &amp; Ethics</strong> area, providing essential knowledge in
+foundational academic areas to support students’ broad academic and
+career goals.</p>
+<p><strong>Orienting Question:</strong> - How do I interpret the human
+experience through creative, linguistic, and philosophical works?</p>
+<p><strong>Learning Outcome:</strong> - Students will effectively
+analyze and interpret the meaning, cultural significance and ethical
+implications of literary/philosophical texts or works in the
+visual/performing arts.</p>
+<p><strong>Career-Ready Competencies:</strong> - Ethical Reasoning -
+Information Literacy - Intercultural Competence</p>
+<hr />
+<h2 id="lmc-2400-spring-2026">LMC 2400 | Spring 2026</h2>
+<p>Meeting Time: Tue/Thu · 2:00–3:15 PM ET Location: Skiles 370
+Instructor: Watson Hartsoe, PhD Candidate, Digital Media Email: <a
+href="mailto:whartsoe3@gatech.edu">whartsoe3@gatech.edu</a></p>
+<h2 id="intro-to-media-studies-shaping-reality-through-media">Intro to
+Media Studies: Shaping Reality Through Media</h2>
+<p>Media shapes reality—but who shapes media? Humans are the first
+medium; every story, symbol, and system shapes who we are. This course
+examines the nature of media, its co-evolution with cultural systems,
+its role in power, and its influence on our future. From ancient myths
+to AI-generated worlds, we will explore how media define humanity and
+expand (or limit) what is possible.</p>
+<h3 id="course-ethos-you-are-here-to-contribute-to-culture">Course Ethos
+— You Are Here to Contribute to Culture</h3>
+<p>You are not here to passively consume course content. Your work is
+both academic credit and a cultural act. Through active engagement, you
+generate <em>symbolic capital</em> —ideas, artifacts, and connections
+that endure beyond the semester.</p>
+<h3 id="how-the-course-works">How the Course Works</h3>
+<p>Think of this class as a living loop:</p>
+<ol type="1">
+<li>Readings introduce concepts and perspectives.</li>
+<li>Assignments transform those concepts into original work.</li>
+<li>Rubrics clarify expectations and evaluate outcomes.</li>
+<li>Mood Tracking captures our collective state and informs
+adjustments.</li>
+</ol>
+<p>This cycle repeats—each stage feeding the next—so the course evolves
+as both a learning environment and a cultural system.</p>
+<p><strong>Grade Breakdown:</strong></p>
+<ul>
+<li>Weekly Reading Responses: 25%</li>
+<li>Discussion Leader: 20%</li>
+<li>Short Paper 1 (Media-History): 15%</li>
+<li>Short Paper 2 (Spacing/Presence): 15%</li>
+<li>Final Project (Sankofa Futures): 25%</li>
+</ul>
+<h3 id="the-course-journey-6-acts-of-discovery">The Course Journey: 6
+Acts of Discovery</h3>
+<p><strong>Meaning</strong> is a provisional pattern, [stabilizing]
+through repeated <code>&lt;practice&gt;</code>:
+<code>&lt;text&gt;</code> → <code>&lt;code&gt;</code> →
+<code>&lt;interface&gt;</code> → <code>&lt;platform&gt;</code> →
+<code>&lt;public&gt;</code> → <code>&lt;culture&gt;</code> →
+<code>&lt;human&gt;</code> → <code>&lt;text&gt;</code> <em>Meaning is
+never fixed; it’s always [deferred], [re-staged], and [remediated] by
+media we both produce and are produced by.</em></p>
+<ol type="1">
+<li><strong>Act I: Origins — Humans Were Always Media (Wks
+2-4)</strong></li>
+</ol>
+<ul>
+<li><strong>Stakes:</strong> Identity. <strong>Core Idea:</strong> We
+didn’t get media — we became them. <em>Media</em> <em>made us
+human.</em></li>
+</ul>
+<ol start="2" type="1">
+<li><strong>Act II: Seeing Like a Medium (Wks 5-7)</strong></li>
+</ol>
+<ul>
+<li><strong>Stakes:</strong> Reality, belonging, perception.
+<strong>Core Idea:</strong> Every apparatus tells us what is real.
+Cameras, broadcasts, feeds: each claims objectivity, each encodes bias.
+<em>Every frame is already a program.</em></li>
+</ul>
+<ol start="3" type="1">
+<li><strong>Act III: Sensing and Ritualizing (Wk 8)</strong></li>
+</ol>
+<ul>
+<li><strong>Stakes:</strong> Mind, attention, knowledge. <strong>Core
+Idea:</strong> Media retrain our bodies — our listening, our silence,
+our rituals of belonging. <em>Attention is not natural; it’s</em>
+<em>engineered.</em></li>
+</ul>
+<ol start="4" type="1">
+<li><strong>Act IV: Computation and Futurity (Wks 9-11)</strong></li>
+</ol>
+<ul>
+<li><strong>Stakes:</strong> Your future. <strong>Core Idea:</strong>
+Once media compute, they stop reflecting and start generating.
+Simulations, games, design fictions: <em>the future is no longer</em>
+<em>predicted — it is prototyped.</em></li>
+</ul>
+<ol start="5" type="1">
+<li><strong>Act V: Haunted Presents (Wks 12-14)</strong></li>
+</ol>
+<ul>
+<li><strong>Stakes:</strong> Time, memory, kinship. <strong>Core
+Idea:</strong> Reproduction didn’t kill aura, it moved it. Media fold
+time, carrying ghosts forward and canceling futures before they arrive.
+<em>The past is never past; the future is never free.</em></li>
+</ul>
+<ol start="6" type="1">
+<li><strong>Act VI: Exhibition / Accountability (Wk 15)</strong></li>
+</ol>
+<ul>
+<li><strong>Stakes:</strong> Responsibility. <strong>Core Idea:</strong>
+Meaning is provisional, staged in publics. <em>To</em> <em>exhibit is to
+take responsibility for a world.</em></li>
+</ul>
+<h3 id="guiding-frameworks-arcs-critical-questions">Guiding Frameworks:
+Arcs &amp; Critical Questions</h3>
+<ol type="1">
+<li><p><strong>Nature of Media:</strong> How do <em>forms</em> &amp;
+<em>systems</em> of media reshape perception, communication, &amp;
+‘reality’?</p></li>
+<li><p><strong>Media, Power, &amp; Construction:</strong> How do media
+encode, transmit, &amp; contest power, ideology, &amp;
+identity?</p></li>
+<li><p><strong>Temporality, Memory, &amp; Future-Making:</strong> How do
+media transform time/memory, &amp; what ethical responsibilities in
+<em>designing</em> futures?</p></li>
+<li><p><strong>Human/Machine Co-Evolution:</strong> As humans &amp; AI
+co-evolve, how are intelligence, creativity, identity, &amp; ‘kinship’
+redefined?</p></li>
+</ol>
+<h3 id="policies-resources">Policies &amp; Resources</h3>
+<p><strong>I. AI Usage: Pragmatism Protocol</strong></p>
+<ul>
+<li>Core Principle: AI is a required tool for inquiry , not an invisible
+ghostwriter. This protocol fosters transparent, iterative, and critical
+engagement with AI as both an interface and a cultural form, akin to a
+lab notebook for experimentation. It rewards learning from both
+successes and documented failures, cultivating judgment over mere
+output.</li>
+<li>Underlying Rubric for ALL Written Assignments (RR, SP1, SP2, FP
+Memo): The grade for every written assignment incorporates:
+<ul>
+<li>Process Integrity (50% of assignment grade): Quality, completeness,
+and machine-readability of your Process Log (documenting setup, BASE,
+ACE, CRASHOUT, verification). Failure to submit a compliant/compiling
+log will result in 0% for this component.</li>
+<li>Argument Strength (30% of assignment grade): Quality of core
+argument, content, and final output, as per the assignment’s specific
+rubric.</li>
+<li>AI Application &amp; Reflection (20% of assignment grade):
+Documented AI successes (ACE) and failures (CRASHOUT), including
+analysis of why an intervention worked or failed, diagnosis, and
+proposed mitigations. This showcases critical thinking about AI’s
+capabilities and limitations.</li>
+<li>Merit: Up to +10 bonus for exceptional engagement (e.g., novel
+prompt techniques, verifiable replications).</li>
+</ul></li>
+<li>Key Deliverables within Log: For each assignment, you must perform
+and log: BASE (control run), ACE (best one-shot optimized run), and
+CRASHOUT (documented, reproducible failure + mitigation).</li>
+<li>Verification: All factual claims, citations, page numbers, and DOIs
+must be human-verified with concrete evidence. Do not assert
+unverifiable information.</li>
+<li>Prohibited Conduct: Undisclosed AI use, fabrication/falsification of
+sources/content, and uploading private/restricted data. Unlogged AI use
+will result in 0% for the Process Integrity component of that
+assignment.</li>
+<li>(Full Pragmatism Protocol, including detailed logging schema and
+rationale, is available on Canvas and <a
+href="https://hartswf0.github.io/os-dope-faa/#tab=protocol">Pragmatism
+Protocol</a>. For institutional policies and other resources consult GT
+OIT AI Guidance: <a href="https://oit.gatech.edu/ai/guidance">GT OIT AI
+Guidance</a>)</li>
+</ul>
+<p><strong>II. Academic Integrity &amp; Honor Code:</strong></p>
+<ul>
+<li>This course demands the highest academic integrity. All work must be
+original, properly cited, and adhere to the Georgia Tech Honor Code.
+Plagiarism (deliberate use of unacknowledged outside sources) and
+undisclosed AI use are violations. Penalties include zero on assignment,
+course failure, Dean’s report.</li>
+<li>(Full GT Honor Code: <a
+href="https://policylibrary.gatech.edu/student-life/academic-honor-code">GT
+Honor Code</a>)</li>
+</ul>
+<p><strong>III. Classroom Engagement &amp; Attendance:</strong></p>
+<ul>
+<li>This is a 95% in-person, interactive course. Active attendance and
+respectful participation are crucial for your learning and classmates’
+success. All members are expected to treat peers with kindness and
+respect, engaging constructively with diverse views.
+Inappropriate/abusive behavior will be reported. If uncomfortable,
+contact instructor immediately.</li>
+</ul>
+<p><strong>IV. Late Work:</strong></p>
+<ul>
+<li>RRs: 10% deduction/day. Due Thursday @ midnight for full credit.
+(80% completion of RRs earns full RR grade).</li>
+<li>Papers/Projects: 10% deduction/day (max 3 days). &gt;3 days = no
+credit without prior written, documented extension (24hrs in advance).
+Tech issues not typically excused. Communicate ahead of time.</li>
+</ul>
+<p><strong>V. Accessibility &amp; Accommodations:</strong></p>
+<ul>
+<li>For health or accessibility concerns (learning, mental health),
+register with Georgia Tech Disability Services (phone: 404.894.2563,
+email: <a
+href="mailto:disability.services@gatech.edu">disability.services@gatech.edu</a>).
+Email instructor with your official accommodation letter for support
+planning.</li>
+<li>(Disability Services Website: <a
+href="https://disabilityservices.gatech.edu">Disability
+Services</a>)</li>
+</ul>
+<p><strong>VI. Technology Usage:</strong></p>
+<ul>
+<li>Devices are for coursework. Distracting use (e.g., social media) may
+result in policy changes. No recording without instructor’s written
+permission.</li>
+</ul>
+<p><strong>VII. Communication:</strong></p>
+<ul>
+<li>Canvas/Email (<a
+href="mailto:whartsoe3@gatech.edu">whartsoe3@gatech.edu</a>). Response
+24-48 hrs (weekdays). Office Hours: Thursdays 13:00-15:00 ET, or by
+request.</li>
+</ul>
+<p><strong>University Resources:</strong></p>
+<ul>
+<li><p>Writing &amp; Communication Center: Free consultations (Clough
+447). <a href="https://writing.gatech.edu">Writing &amp; Communication
+Center</a></p></li>
+<li><p>Georgia Tech Library: Research, citation, sources. <a
+href="https://library.gatech.edu">GT Library</a></p></li>
+<li><p>Center for Mental Health Care &amp; Resources (Counseling
+Center): Confidential mental health support. <a
+href="https://counseling.gatech.edu">Counseling Center</a></p></li>
+<li><p>Bill Moore Student Success Center: Academic planning/strategies.
+<a href="https://success.gatech.edu">Student Success Center</a></p></li>
+<li><p>Writing Resources: Purdue OWL (MLA), MLA Style Center, UNC
+Writing Center Tips. (Full resource details/additional links on Canvas.)
+### Assignments &amp; Grading (Full Details &amp; Rubrics on
+Canvas)</p></li>
+<li><p>I. Weekly Reading Responses (25%): 200-300w. Due Thursday @
+midnight. 80% completion = 100% credit.</p></li>
+<li><ol start="2" type="I">
+<li>Discussion Leader (DL) (20%): One session/student, 20-25 min in
+class + 500w write-up. DL Changes: Require 1-week advance notice
+(documented emergencies exempt).</li>
+</ol></li>
+<li><ol start="3" type="I">
+<li>Short Paper 1: Media-History Case Study (15%): 750–1000w. Due Wk 6
+(Tue, 02/17 @ 11:59 PM).</li>
+</ol></li>
+<li><ol start="4" type="I">
+<li>Short Paper 2: Spacing/Presence Analysis (15%): 750–1000w. Due Wk 10
+(Thu, 03/12 @ 11:59 PM).</li>
+</ol></li>
+<li><p>V. Final Project: Sankofa Futures (25%): Speculative artifact +
+analytical memo (1000-1500w) + presentation. Due Wk 16 (Tue, 04/28 @
+11:59 PM). # Media Theory &amp; Future-Making</p></li>
+</ul>
+<h2 id="course-overview">Course Overview</h2>
+<p>If humans are the first medium, every story, symbol, and system
+rewires us—constitutions, scriptures, and memes alike are program
+updates to <em>human</em>. This course examines media as an active force
+that shapes perception, distributes power, and scripts the future. We
+will investigate its nature, its entanglement with consciousness, and
+its capacity to redraw reality, tracing how media from ancient myths to
+AI-generated worlds define humanity and set the boundaries of the
+possible. Media theory is not observation; it is intervention. You are
+expected to engage fully with readings, discussions, and projects as
+live parts of a shared system; contribute to culture by creating work
+that did not exist before; think critically and act deliberately by
+testing frameworks, questioning assumptions, and tracking consequences;
+and work the loop—readings, assignments, rubrics, and mood tracking
+feeding and depending on each other. By the end of this course, you will
+be able to analyze media as both a tool for thought and a cultural
+system; trace its co-evolution with consciousness, power, and
+possibility; apply theoretical frameworks to current and emerging media
+forms; and create media artifacts that actively intervene in cultural
+narratives.</p>
+<hr />
+<h1 id="act-i-origins-human-media-co-evolution-weeks-2-4">Act I —
+Origins &amp; Human-Media Co-Evolution (Weeks 2-4)</h1>
+<p><strong>Stakes:</strong> Your identity. <strong>Core Idea:</strong>
+Every story, symbol, system doesn’t just reflect — it <em>makes</em> us.
+Media are human “program updates.” <strong>Your Task:</strong> As a
+primal storyteller, bind people with words that outlive you, making a
+world. <em>You don’t just use media — you are media. Every story, meme,
+and TikTok is a ritual shaping what being human means.</em></p>
+<h2 id="week-2-origins-when-humans-became-media">Week 2: Origins — When
+Humans Became Media</h2>
+<p><strong>Focus:</strong> Nature of Media; Human/Machine Co-Evolution.
+| <strong>Theme:</strong> Humans Were Always Media.</p>
+<p><strong>Due: Reading Response (Wk 2) — Thu, 01/15 @
+midnight.</strong></p>
+<h3
+id="session-3-tue-0113-when-people-became-media-from-gatekeepers-to-viral-editors">Session
+3: Tue, 01/13 | When People Became Media: From Gatekeepers to Viral
+Editors</h3>
+<p><strong>Core Idea:</strong> Networked publics make each person a
+node, unsettling authority. <strong>Key Question:</strong> How do media
+technologies alter <em>who can author</em> and <em>what can be
+thought</em>? <strong>Prompt:</strong> Compare Miroshnichenko’s
+“publicators” with Victor’s “media for thinking the unthinkable.”</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT1.W2.S3.A.1 (DL: [ ]) <a
+href="https://human-as-media.com/human-as-media/">Miroshnichenko, Human
+as Media: Emancipation of</a> Authorship</li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT1.W2.S3.B.1 (DL: [ ]) <a
+href="https://worrydream.com/MediaForThinkingTheUnthinkable/">Victor,
+Media for Thinking the Unthinkable</a></li>
+</ul></li>
+</ul>
+<h3
+id="session-4-thu-0115-the-way-of-the-vibe-coder-culture-media-and-the-making-of-man">Session
+4: Thu, 01/15 | The Way of the Vibe Coder: Culture, Media, and the
+Making of “Man”</h3>
+<p><strong>Core Idea:</strong> “What is man?” is “Through what
+code/medium are we written?” <strong>Key Question:</strong> Culture is
+human software, re-coded by new media, making the “message” the
+architect of reality.</p>
+<p><strong>Prompt:</strong> Using McLuhan/Geertz, discuss how a medium
+reshapes “man.” How does Rick Rubin’s “Way of Code” illuminate this?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT1.W2.S4.A.1 (DL: [ ]) <a
+href="https://depts.washington.edu/uwmused/530/Readings_files/Geertz-culture-man.pdf">Geertz,
+Concept of Culture on Concept of Man</a></li>
+<li>ACT1.W2.S4.A.2 (DL: [ ]) <a
+href="https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf">McLuhan,
+Medium Is the Message (excerpt)</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT1.W2.S4.B.1 (DL: [ ]) <a
+href="https://www.thewayofcode.com/">Rubin, The Way of Code</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 2) — Thu, 01/15 @
+midnight.</strong></p>
+<h2 id="week-3-semiotics-language-and-world-making">Week 3: Semiotics,
+Language, and World-Making</h2>
+<p><strong>Focus:</strong> Nature of Media; Human/Machine Co-Evolution.
+| <strong>Theme:</strong> Myth as Operating System.</p>
+<p><strong>Due: Reading Response (Wk 3) — Thu, 01/22 @
+midnight.</strong></p>
+<h3
+id="session-5-tue-0120-myth-engines-why-news-and-wrestling-tell-the-same-story">Session
+5: Tue, 01/20 | Myth Engines: Why News and Wrestling Tell the Same
+Story</h3>
+<p><strong>Core Idea:</strong> Myth is the operating system of modern
+media. <strong>Key Question:</strong> Language is generative; it
+actively brings worlds into being. <strong>Prompt:</strong> Barthes
+(wrestling) + Ptah (words) + AI “world models”: how does language make
+worlds?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT1.W3.S5.A.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=FeF6O6E9RQ8">Barthes, How to Read
+Signs in News</a></li>
+<li>ACT1.W3.S5.A.2 (DL: [ ]) <a
+href="https://web.mit.edu/21l.432/www/readings/Barthes_WorldOfWrestling.pdf">Barthes,
+World of Wrestling</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT1.W3.S5.B.1 (DL: [ ]) <a
+href="https://arxiv.org/abs/2306.12672">LLMs, From Word Models to World
+Models</a></li>
+<li>ACT1.W3.S5.B.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=FZCANtv1h9c">Brier, Ptah Creating
+World with Words</a></li>
+<li>ACT1.W3.S5.B.3 (DL: [ ]) <a
+href="https://omnika.org/texts/328">Memphite Theology, Shabaka Stone
+&amp; Intro</a></li>
+</ul></li>
+</ul>
+<h3
+id="session-6-thu-0122-the-medium-as-operator-from-ritual-belonging-to-technical-systems">Session
+6: Thu, 01/22 | The Medium as Operator: From Ritual Belonging to
+Technical Systems</h3>
+<p><strong>Core Idea:</strong> Media don’t just transmit messages; they
+script social life. <strong>Key Question:</strong> Are media cultural
+rituals (Carey) or deterministic systems (Kittler)? How does this inform
+AI text–image?</p>
+<p><strong>Prompt:</strong> Compare Carey’s “ritual view” with Kittler’s
+materialist view. Apply to “operative ekphrasis” in AI.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT1.W3.S6.A.1 (DL: [ ]) <a
+href="https://web.mit.edu/21l.432/www/readings/Carey_CulturalApproachCommunication.pdf">Carey,
+Cultural Approach to Communication</a></li>
+<li>ACT1.W3.S6.A.2 (DL: [ ]) <a
+href="https://monoskop.org/images/7/73/Kittler_Friedrich_Gramophone_Film_Typewriter.pdf">Kittler,
+Gramophone, Film, Typewriter</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT1.W3.S6.B.1 (DL: [ ]) <a
+href="https://www.poetryfoundation.org/poems/44477/ode-on-a-grecian-urn">Keats,
+Ode on a Grecian Urn</a></li>
+<li>ACT1.W3.S6.B.2 (DL: [ ]) <a
+href="https://www.researchgate.net/publication/372400146_Operative_ekphrasis_The_collapse_of_the_textimage_distinction_in_multimodal_AI_PLEASE_REFER_TO_PUBLISHED_VERSION">Bajohr,
+Operative Ekphrasis</a></li>
+<li>ACT1.W3.S6.B.3 (DL: [ ]) <a
+href="https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw">Wild,
+Say What You See</a></li>
+<li>ACT1.W3.S6.B.4 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=YJ0x1YOuMwQ">Apollinaire, Poet Who
+Painted with Words</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 3) — Thu, 01/22 @
+midnight.</strong></p>
+<h2 id="week-4-digital-media-logics-transparency-and-layers">Week 4:
+Digital Media Logics: Transparency and Layers</h2>
+<p><strong>Focus:</strong> Nature of Media. | <strong>Theme:</strong>
+Immediacy, Hypermediacy, and Remediation.</p>
+<p><strong>Due: Reading Response (Wk 4) — Thu, 01/29 @
+midnight.</strong></p>
+<h3
+id="session-7-tue-0127-windows-mirrors-the-special-effect-of-immediacy">Session
+7: Tue, 01/27 | Windows &amp; Mirrors: The Special Effect of
+Immediacy</h3>
+<p><strong>Core Idea:</strong> All “immediacy” is a special effect,
+remediating what came before. <strong>Key Question:</strong> New media
+oscillate between transparent immediacy and hypermediated
+self-awareness. <strong>Prompt:</strong> Analyze a digital medium
+(social media, game UI) for immediacy, hypermediacy, remediation (Bolter
+&amp; Grusin), and closure (McCloud).</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT1.W4.S7.A.1 (DL: [ ]) <a
+href="http://mitp-content-server.mit.edu:18180/books/content/sectbyfn?collid=books_pres_0&amp;id=5881&amp;fn=9780262522793_sch_0001.pdf">Bolter
+&amp; Grusin, Immediacy, Hypermediacy, and</a> Remediation</li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT1.W4.S7.B.1 (DL: [ ]) <a
+href="https://owenroberts.github.io/commlab/readings/understanding-comics-excerpt.pdf">McCloud,
+Understanding Comics (ch. 1–3)</a> Guest: Jay Bolter (Q&amp;A).</li>
+</ul></li>
+</ul>
+<h3
+id="session-8-thu-0129-aura-after-copies-the-angel-of-history-meets-the-algorithm">Session
+8: Thu, 01/29 | Aura After Copies: The Angel of History Meets the
+Algorithm</h3>
+<p><strong>Core Idea:</strong> Reproduction doesn’t kill aura; it
+relocates it, shaping memory and progress. <strong>Key
+Question:</strong> Algorithmic reproduction demands new authenticity,
+memory, and progress.</p>
+<p><strong>Prompt:</strong> Using Benjamin (“Work of Art,” “Thesis IX”),
+discuss how mechanical to algorithmic reproduction changes
+aura/historical consciousness.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT1.W4.S8.A.1 (DL: [ ]) <a
+href="https://web.mit.edu/allanmc/www/benjamin.pdf">Benjamin, Work of
+Art in Age of Mech. Repro.</a></li>
+<li>ACT1.W4.S8.A.2 (DL: [ ]) <a
+href="https://files.libcom.org/files/Theses.pdf">Benjamin, Thesis IX:
+Angelus Novus</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT1.W4.S8.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=GXWI3iB-7aA">Video Essay, Angel of
+History</a></li>
+<li>ACT1.W4.S8.B.2 (DL: [ ]) <a
+href="https://www.acsa-arch.org/proceedings/Annual%20Meeting%20Proceedings/ACSA.AM.113/ACSA.AM.113.19.pdf">Stanley,
+“Work of Art in Age of Algo. (Re)production”</a> Guest: Ben Brewer
+(Memory, media, temporality).</li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 4) — Thu, 01/29 @
+midnight.</strong></p>
+<hr />
+<h1 id="act-ii-seeing-like-a-medium-weeks-57">Act II — Seeing Like a
+Medium (Weeks 5–7)</h1>
+<p><strong>Stakes:</strong> Reality, belonging, perception. <strong>Core
+Idea:</strong> Every medium tells us what is real. Cameras, broadcasts,
+feeds — each claims objectivity, each encodes bias. Media define what is
+seen, heard, and valued, shaping both cultural consensus and individual
+experience. <strong>Your Task:</strong> Unpack the codes embedded in
+images, popular culture, and soundscapes, revealing how they construct
+our shared reality.</p>
+<h2 id="week-5-the-photographic-image-reality-illusion-and-code">Week 5:
+The Photographic Image: Reality, Illusion, and Code</h2>
+<p><strong>Focus:</strong> Nature of Media; Media, Power, &amp; Social
+Construction. | <strong>Theme:</strong> Photography &amp; the Frame.</p>
+<p><strong>Due: Reading Response (Wk 5) — Thu, 02/05 @ 11:59
+PM.</strong></p>
+<h3
+id="session-9-tue-0203-caves-of-light-how-photography-rewrote-reality">Session
+9: Tue, 02/03 | Caves of Light: How Photography Rewrote Reality</h3>
+<p><strong>Core Idea:</strong> Photography frees us from reality by
+convincing us we’ve captured it. <strong>Key Question:</strong> All
+media create illusions of presence; “IRL fetish” is paradoxically born
+from seeking the unmediated.</p>
+<p><strong>Prompt:</strong> Compare Bazin’s “ontology” with Sontag’s
+framing. How does Jurgenson’s “IRL fetish” expand or challenge
+these?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT2.W5.S9.A.1 (DL: [ ]) <a
+href="https://openlab.citytech.cuny.edu/chengphotoarth1100f2019/files/2018/02/Susan-Sontag-In-Platos-Cave.pdf">Sontag,
+In Plato’s Cave</a></li>
+<li>ACT2.W5.S9.A.2 (DL: [ ]) <a
+href="https://badspaceusao.wordpress.com/wp-content/uploads/2018/12/Bazin-Ontology-Photographic-Image.pdf">Bazin,
+Ontology of Photographic Image</a></li>
+</ul></li>
+<li>Side B Readings: (No additional readings for this session)</li>
+</ul>
+<h3
+id="session-10-thu-0205-to-shoot-is-to-program-flussers-camera-rules">Session
+10: Thu, 02/05 | To Shoot Is to Program: Flusser’s Camera Rules</h3>
+<p><strong>Core Idea:</strong> To take a photograph is to follow a
+program. <strong>Key Question:</strong> Photos are outputs of a
+technological program, making even “IRL” experience mediated/coded.
+<strong>Prompt:</strong> Using Flusser’s “coded system,” analyze how a
+photographic practice (filters, surveillance) distorts perception.
+Connect to Jurgenson’s online/offline.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT2.W5.S10.A.1 (DL: [ ]) <a
+href="http://imagineallthepeople.info/Flusser_TowardsAPhilosophyofPhotography.pdf">Flusser,
+Towards a Philosophy of Photography</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT2.W5.S10.B.1 (DL: [ ]) <a
+href="https://thenewinquiry.com/the-irl-fetish/">Jurgenson, The IRL
+Fetish</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 5) — Thu, 02/05 @ 11:59
+PM.</strong></p>
+<h2 id="week-6-media-power-and-the-politics-of-representation">Week 6:
+Media, Power, and the Politics of Representation</h2>
+<p><strong>Focus:</strong> Media, Power, &amp; Social Construction;
+Human/Machine Co-Evolution. | <strong>Theme:</strong> Encoding Bias,
+Decoding Ideology.</p>
+<p><strong>Due: Reading Response (Wk 6) — Thu, 02/12 @ 11:59
+PM.</strong></p>
+<p><strong>Due: Short Paper 1: Media-History Case Study — Tue, 02/17 @
+11:59 PM.</strong></p>
+<h3
+id="session-11-tue-0210-encoding-decoding-and-the-politics-of-the-popular">Session
+11: Tue, 02/10 | Encoding, Decoding, and the Politics of the
+Popular</h3>
+<p><strong>Core Idea:</strong> Encoding aims at control, but decoding
+organizes culture. <strong>Key Question:</strong> Media perpetuate or
+challenge ideologies via their “grammar” of representation.
+<strong>Prompt:</strong> Using Hall’s encoding/decoding, analyze
+algorithmic bias (Buolamwini). What challenges for oppositional readings
+when the encoder is an algorithm?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT2.W6.S11.A.1 (DL: [ ]) <a
+href="https://spstudentenhancement.files.com/2015/03/stuart-hall-1980.pdf">Hall,
+Encoding/Decoding in TV Discourse</a></li>
+<li>ACT2.W6.S11.A.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=FWP_N_FoW-I">Hall, Race, Gender,
+Class in Media</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT2.W6.S11.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=QxuyfWoVV98">Buolamwini, AI, Ain’t
+I a Woman?</a></li>
+<li>ACT2.W6.S11.B.2 (DL: [ ]) <a
+href="https://www.netflix.com/title/81328723">Film, Coded Bias</a></li>
+<li>ACT2.W6.S11.B.3 (DL: [ ]) <a
+href="https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf">Buolamwini
+&amp; Gebru, Gender Shades</a></li>
+</ul></li>
+</ul>
+<h3
+id="session-12-thu-0212-the-popular-as-battleground-whose-stories-stick">Session
+12: Thu, 02/12 | The Popular as Battleground: Whose Stories Stick?</h3>
+<p><strong>Core Idea:</strong> The popular is what power cannot
+stabilize, not just what people like. <strong>Key Question:</strong>
+Popular culture is struggle (Hall); media bias (Innis) shapes enduring
+stories. How to design media for the deep future?
+<strong>Prompt:</strong> Analyze a contemporary “popular” phenomenon via
+Hall + Innis. Consider 10,000-year endurance.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT2.W6.S12.A.1 (DL: [ ]) <a
+href="https://la.utexas.edu/users/hcleaver/357k/HallPopularCulture.pdf">Hall,
+Notes on Deconstructing “the Popular”</a></li>
+<li>ACT2.W6.S12.A.2 (DL: [ ]) <a
+href="https://archive.org/details/biasofcommunicat0000inni">Innis, The
+Bias of Communication</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT2.W6.S12.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=Xn2n7N7Q2vw">Gaiman, How Stories
+Last</a></li>
+<li>ACT2.W6.S12.B.2 (DL: [ ]) <a
+href="https://99percentinvisible.org/episode/ten-thousand-years/">99%
+Invisible, Ten Thousand Years</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 6) — Thu, 02/12 @ 11:59
+PM.</strong></p>
+<p><strong>Due: Short Paper 1: Media-History Case Study — Tue, 02/17 @
+11:59 PM.</strong></p>
+<h2
+id="week-7-the-sensory-world-soundscapes-orality-and-perception">Week 7:
+The Sensory World: Soundscapes, Orality, and Perception</h2>
+<p><strong>Focus:</strong> Nature of Media; Human/Machine Co-Evolution.
+| <strong>Theme:</strong> Listening as Interface.</p>
+<p><strong>Due: Reading Response (Wk 7) — Thu, 02/19 @ 11:59
+PM.</strong></p>
+<h3
+id="session-13-tue-0217-tongues-before-text-orality-memory-and-the-sounding-world">Session
+13: Tue, 02/17 | Tongues Before Text: Orality, Memory, and the Sounding
+World</h3>
+<p><strong>Core Idea:</strong> Literacy is a cognitive plugin replacing
+memory with inscription. <strong>Key Question:</strong> Consciousness is
+shaped by media (Ong), soundscapes (Schafer), and now artificial sonic
+intelligence. <strong>Prompt:</strong> Compare Ong’s “primary orality”
+and Schafer’s “soundscape.” How do AI sounds reshape listening/world
+experience?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT2.W7.S13.A.1 (DL: [ ]) <a
+href="https://monoskop.org/images/d/db/Ong_Walter_J_Orality_and_Literacy_2nd_ed.pdf">Ong,
+Orality and Literacy (ch. 1)</a></li>
+<li>ACT2.W7.S13.A.2 (DL: [ ]) <a
+href="https://monoskop.org/images/d/d4/Schafer_R_Murray_The_Soundscape_Our_Sonic_Environment_and_the_Tuning_of_the_World_1994.pdf">Schafer,
+The Soundscape</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT2.W7.S13.B.1 (DL: [ ]) <a
+href="https://99percentinvisible.org/episode/episode-15-the-sound-of-the-artificial-world/">99%
+Invisible, Ep 15: Sound of Artificial World</a></li>
+<li>ACT2.W7.S13.B.2 (DL: [ ]) <a
+href="https://unfoldingai.mit.edu/panelist/holly-herndon/">Herndon,
+PROTO</a></li>
+<li>ACT2.W7.S13.B.3 (DL: [ ]) <a
+href="https://emergencemagazine.org/audio-story/when-the-earth-started-to-sing/">Haskell,
+When Earth Started to Sing</a></li>
+</ul></li>
+</ul>
+<h3
+id="session-14-thu-0219-silence-has-rules-sound-absence-and-the-shape-of-attention">Session
+14: Thu, 02/19 | Silence Has Rules: Sound, Absence, and the Shape of
+Attention</h3>
+<p><strong>Core Idea:</strong> Silence is a medium with laws structuring
+how we listen/belong. <strong>Key Question:</strong> How do different
+media environments choreograph attention through sound and silence?
+<strong>Prompt:</strong> Analyze a media form/space (podcast, silent
+film) for how it uses sound/silence to guide
+perception/attention/connection (Cage, Sterne).</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT2.W7.S14.A.1 (DL: [ ]) <a
+href="https://monoskop.org/images/b/b5/Cage_John_Silence_Lectures_and_Writings.pdf">Cage,
+Silence</a></li>
+<li>ACT2.W7.S14.A.2 (DL: [ ]) <a
+href="https://lab2.surwww.com/material/Jonathan%20Sterne-The%20Audible%20Past_%20Cultural%20Origins%20of%20Sound%20Reproduction.pdf">Sterne,
+The Audible Past</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT2.W7.S14.B.1 (DL: [ ]) <a
+href="https://www.sciencedirect.com/topics/psychology/sapir-whorf-hypothesis">Sapir/Whorf,
+Status of Linguistic Relativity</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 7) — Thu, 02/19 @ 11:59
+PM.</strong></p>
+<hr />
+<h1 id="act-iii-sensing-and-ritualizing-week-8-week-8">Act III — Sensing
+and Ritualizing (Week 8) (Week 8)</h1>
+<p><strong>Stakes:</strong> Mind, attention, and the architecture of
+knowledge. <strong>Core Idea:</strong> Media retrain our bodies and
+minds — engineering how we listen, when we stay silent, and the rituals
+that bind belonging. Attention isn’t natural; it’s designed.</p>
+<p><strong>Your Task:</strong> Uncover the hidden curricula of digital
+platforms, showing how their logics shape our cognition, focus, and
+collective patterns of thought.</p>
+<h2 id="week-8-expanding-cognition-from-memex-to-attention-economy">Week
+8: Expanding Cognition: From Memex to Attention Economy</h2>
+<p><strong>Focus:</strong> Nature of Media; Media, Power, &amp; Social
+Construction; Human/Machine Co-Evolution. | <strong>Theme:</strong>
+Media as Cognitive Extension.</p>
+<p><strong>Due: Reading Response (Wk 8) — Thu, 02/26 @ 11:59
+PM.</strong></p>
+<h3
+id="session-15-tue-0224-trails-before-links-bush-hypertext-and-the-technotext">Session
+15: Tue, 02/24 | Trails Before Links: Bush, Hypertext, and the
+Technotext</h3>
+<p><strong>Core Idea:</strong> The memex was about association as
+interface. <strong>Key Question:</strong> How do Bush’s “memex” and
+Nelson’s hypertext vision reshape human intelligence?
+<strong>Prompt:</strong> Using Bush/Nelson, analyze a digital platform
+(Wikipedia, Notion) as an “extension of mind.” How does its design
+influence thought/memory?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT3.W8.S15.A.1 (DL: [ ]) <a
+href="https://www.atlantic.com/magazine/archive/1945/07/as-we-may-think/303881/">Bush,
+As We May Think</a></li>
+<li>ACT3.W8.S15.A.2 (DL: [ ]) <a
+href="https://cs.brown.edu/people/nmeyrowi/LiteraryMachinesChapter2.pdf">Nelson,
+Literary Machines (Ch. 2)</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT3.W8.S15.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=Zc1tZ8JsZvg">Herzog, Lo and
+Behold</a></li>
+</ul></li>
+</ul>
+<h3
+id="session-16-thu-0226-custodians-feeds-the-hidden-curricula-of-platforms">Session
+16: Thu, 02/26 | Custodians &amp; Feeds: The Hidden Curricula of
+Platforms</h3>
+<p><strong>Core Idea:</strong> Moderation is the hidden curriculum of
+the internet. <strong>Key Question:</strong> How do algorithmic feeds
+and moderation train us in valid speech, creativity, and belonging?
+<strong>Prompt:</strong> Using Gillespie/Conte, analyze a platform’s
+moderation/discovery. Connect to attention economy (Scanland) and
+individualism (Curtis).</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT3.W8.S16.A.1 (DL: [ ]) <a
+href="https://www.researchgate.net/profile/Andre-Brock/publication/327186182_Custodians_of_the_internet_Platforms_content_moderation_and_the_hidden_decisions_that_shape_social_media/links/5dfcffa3a6fdcc2837318e10/Custodians-of-the-Internet-Platforms-Content-Moderation-and-the-Hidden-Decisions-That-Shape-Social-Media.pdf">Gillespie,
+Custodians of the Internet</a></li>
+<li>ACT3.W8.S16.A.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=hwn6-8XpIuE">Conte, Death of the
+Follower</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT3.W8.S16.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=X2qJ7eTirHI">Curtis, Can’t Get You
+Out of My Head (Ep 6)</a></li>
+<li>ACT3.W8.S16.B.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=cZO1B4fZlOw">Ezra Klein Show, How
+Attention Economy Devours</a> Gen Z</li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 8) — Thu, 02/26 @ 11:59
+PM.</strong></p>
+<hr />
+<h1 id="act-iv-computation-and-futurity-weeks-9-11">Act IV — Computation
+and Futurity (Weeks 9-11)</h1>
+<p><strong>Stakes:</strong> Your future. <strong>Core Idea:</strong> If
+code generates worlds, who writes the rules we’ll live by? <strong>Your
+Task:</strong> As an algorithm-age designer, build rules that make
+futures feel playable.</p>
+<h2 id="week-9-computation-and-futurity-cont.">Week 9: Computation and
+Futurity (cont.)</h2>
+<p><strong>Focus:</strong> Media as Play &amp; Persuasion: Cybernetics,
+Games, and the Brain.</p>
+<p><strong>Due: Reading Response (Wk 9) — Thu, 03/05 @ 11:59
+PM.</strong></p>
+<h3
+id="session-17-tue-0303-procedural-arguments-when-rules-persuade">Session
+17: Tue, 03/03 | Procedural Arguments: When Rules Persuade</h3>
+<p><strong>Core Idea:</strong> Games persuade by what they let us do,
+not what they show. <strong>Key Question:</strong> How do Youngblood’s
+“expanded cinema” and Bogost’s “procedural rhetoric” show that rules
+argue more powerfully than images? <strong>Prompt:</strong> Apply
+“procedural rhetoric” to <em>Everything</em>. Relate to earlier
+cybernetic/algorithmic moving-image lineage.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT4.W9.S17.A.1 (DL: [ ]) <a
+href="https://monoskop.org/images/4/40/Youngblood_Gene_Expanded_Cinema_no_OCR.pdf">Youngblood,
+Expanded Cinema (selections)</a></li>
+<li>ACT4.W9.S17.A.2 (DL: [ ]) <a
+href="https://bogost.com/books/persuasive_games/">Bogost, “Procedural
+Rhetoric” (chapter overview)</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT4.W9.S17.B.1 (DL: [ ]) <a
+href="https://everything-game.com/">OReilly, Everything (official
+site)</a></li>
+<li>ACT4.W9.S17.B.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=LY7x2Ihqjmc">Ars Technica,
+Sunspring (AI-written short)</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 9) — Tue, 03/03 @ 11:59
+PM.</strong></p>
+<h3
+id="session-18-thu-0305-eyes-that-organize-desire-cinema-and-the-gaze">Session
+18: Thu, 03/05 | Eyes That Organize Desire: Cinema and the Gaze</h3>
+<p><strong>Core Idea:</strong> Mainstream cinema is an algorithm for
+desire. <strong>Key Question:</strong> Where do “gaze,” attention
+design, and neuro-cinematic control intersect in film/games, and how are
+counter-gazes coded?</p>
+<p><strong>Prompt:</strong> Using Mulvey, analyze how one film/game
+organizes looking. Include a title-sequence/VFX that trains
+attention.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT4.W9.S18.A.1 (DL: [ ]) <a
+href="https://warwick.ac.uk/fac/arts/english/currentstudents/undergraduate/modules/fulllist/third/en336/bibliography/mulveyvisualpleasure.pdf">Mulvey,
+“Visual Pleasure and Narrative Cinema”</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT4.W9.S18.B.1 (DL: [ ]) <a
+href="https://www.artofthetitle.com/designer/saul-bass/">Art of the
+Title, Saul Bass designer page</a></li>
+<li>ACT4.W9.S18.B.2 (DL: [ ]) <a
+href="https://www.artofthetitle.com/title/westworld/">Art of the Title,
+Westworld titles</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 9) — Thu, 03/05 @ 11:59
+PM.</strong></p>
+<h2 id="week-10-computation-and-futurity-cont.">Week 10: Computation and
+Futurity (cont.)</h2>
+<p><strong>Focus:</strong> Human-Machine Co-Evolution: Technogenesis and
+Thinking Machines.</p>
+<p><strong>Due: Reading Response (Wk 10) — Thu, 03/12 @ 11:59
+PM.</strong></p>
+<h3
+id="session-19-tue-0310-reading-with-machines-cognition-in-the-digital-age">Session
+19: Tue, 03/10 | Reading with Machines: Cognition in the Digital
+Age</h3>
+<p><strong>Core Idea:</strong> We’re already hybrid readers
+(close/hyper/machine). <strong>Key Question:</strong> How does
+technogenesis (Hayles) reshape cognition/labor as AI scales? What do we
+gain/lose? <strong>Prompt:</strong> Use Hayles + one artifact
+(Grey/Cheng) to map a concrete cognitive or labor shift you’ve
+observed.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT4.W10.S19.A.1 (DL: [ ]) <a
+href="https://dms484.wordpress.com/wp-content/uploads/2017/01/hayles-how-we-think.pdf">Hayles,
+How We Think (Ch.1 “Digital Media &amp;</a> Contemporary
+Technogenesis”)</li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT4.W10.S19.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=7Pq-S557XQU">Grey, Humans Need Not
+Apply</a></li>
+<li>ACT4.W10.S19.B.2 (DL: [ ]) <a
+href="https://shuruqtramontini.com/Thousand-Lives">Cheng, Life After
+BOB: The Chalice Study</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 10) — Tue, 03/10 @ 11:59
+PM.</strong></p>
+<h3
+id="session-20-thu-0312-the-imitation-game-conversation-as-interface">Session
+20: Thu, 03/12 | The Imitation Game: Conversation as Interface</h3>
+<p><strong>Core Idea:</strong> Asking if machines “think” redesigns the
+medium of dialogue. <strong>Key Question:</strong> What does the Turing
+Test reveal about intelligence as a <em>media</em> problem (performance,
+interface, genre)?</p>
+<p><strong>Prompt:</strong> Read Turing + view 1968 film. Argue what
+kind of <em>conversation</em> should count as intelligence today.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT4.W10.S20.A.1 (DL: [ ]) <a
+href="https://academic.oup.com/mind/article/LIX/236/433/986238">Turing,
+“Computing Machinery and Intelligence”</a> ( Mind )</li>
+<li>ACT4.W10.S20.A.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=Ho5fy3BieSM">1968 film, “THE
+THINKING MACHINE” (NJ Bell /</a> MIT)</li>
+</ul></li>
+<li>Side B: (Short Paper 2: Spacing/Presence Analysis assigned
+today.)</li>
+</ul>
+<p><strong>Due: Reading Response (Wk 10) — Thu, 03/12 @ 11:59
+PM.</strong></p>
+<h2 id="week-11-computation-and-futurity-cont.">Week 11: Computation and
+Futurity (cont.)</h2>
+<p><strong>Focus:</strong> Speculative Design &amp; Future-Making:
+Critical &amp; Community Approaches.</p>
+<p><strong>Due: Reading Response (Wk 11) — Thu, 03/19 @ 11:59
+PM.</strong></p>
+<p><strong>Due: Short Paper 2 — Thu, 03/19 @ 11:59 PM.</strong></p>
+<h3
+id="session-21-tue-0317-diegetic-prototypes-futures-you-can-hold">Session
+21: Tue, 03/17 | Diegetic Prototypes: Futures You Can Hold</h3>
+<p><strong>Core Idea:</strong> Objects can argue a future without saying
+a word. <strong>Key Question:</strong> How do diegetic prototypes
+(design fiction) provoke ethics/policy more effectively than white
+papers? <strong>Prompt:</strong> Analyze one design-fiction artifact
+(Bleecker, Dunne/Raby, or <em>Selfish Ledger</em> ). What future does it
+<em>argue</em> into being—and for whom?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT4.W11.S21.A.1 (DL: [ ]) <a
+href="https://systemsorienteddesign.net/wp-content/uploads/2011/01/DesignFiction_WebEdition.pdf">Bleecker,
+“Design Fiction” (PDF)</a></li>
+<li>ACT4.W11.S21.A.2 (DL: [ ]) <a
+href="https://readings.design/PDF/speculative-everything.pdf">Dunne
+&amp; Raby, Speculative Everything (Ch.1 PDF)</a></li>
+<li>ACT4.W11.S21.A.3 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=LUSZfEBTwRc">Google X, The Selfish
+Ledger (video)</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT4.W11.S21.B.1 (DL: [ ]) <a
+href="https://mitpress.mit.edu/9780262528221/adversarial-design/">DiSalvo,
+Adversarial Design</a></li>
+<li>ACT4.W11.S21.B.2 (DL: [ ]) <a
+href="https://www.media.mit.edu/articles/can-artificial-intelligence-learn-to-scare-us-with-shelley-mit-researchers-aim-for-goosebumps/">MIT
+Media Lab, Shelley (AI horror)</a></li>
+<li>ACT4.W11.S21.B.3 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=AS_QN4IrWcU">Blade Runner 2049 ,
+“Memory Maker” clip</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 11) — Tue, 03/17 @ 11:59
+PM.</strong></p>
+<h3
+id="session-22-thu-0319-community-signal-local-futures-afrokosmic-media">Session
+22: Thu, 03/19 | Community Signal: Local Futures, Afrokosmic Media</h3>
+<p><strong>Core Idea:</strong> Futures scale when they start small and
+stay situated. <strong>Key Question:</strong> How do community-rooted
+practices (Afrofuturist/queer ecologies) build durable futures beyond
+extractive tech? <strong>Prompt:</strong> Draft a <em>local</em>
+diegetic prototype (policy, object, ritual) using Sankofa principles and
+“real-fictional entanglements.”</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT4.W11.S22.A.1 (DL: [ ]) <a
+href="https://www.artandpractice.org/exhibitions/exhibition/kaos-theory-the-afrokosmic-media-arts-of-ben-caldwell/">Exhibition,
+KAOS THEORY: Ben Caldwell</a></li>
+<li>ACT4.W11.S22.A.2 (DL: [ ]) <a
+href="https://vimeo.com/211625350">Baumann et al., Sankofa City
+(community AR</a> futures)</li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT4.W11.S22.B.1 (DL: [ ]) <a
+href="https://doi.org/10.1145/3706598.3714067">Biggs, “Fabulating Bog
+Girl…” (CHI ’24)</a></li>
+<li>ACT4.W11.S22.B.2 (DL: [ ]) <a
+href="https://doi.org/10.1145/3064663.3064682">Wong et al.,
+“Real-Fictional Entanglements…” (DIS</a> ’17)</li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 11) — Thu, 03/19 @ 11:59
+PM.</strong></p>
+<p><strong>Due: Short Paper 2 — Thu, 03/19 @ 11:59 PM.</strong></p>
+<hr />
+<hr />
+<h2 id="spring-break-march-23-27-2026">🌴 Spring Break — March 23-27,
+2026</h2>
+<p><strong>No classes this week.</strong> Enjoy the break and prepare
+for the final stretch!</p>
+<hr />
+<h1 id="act-v-haunted-presents-ethical-futures-weeks-12-14">Act V —
+Haunted Presents &amp; Ethical Futures (Weeks 12-14)</h1>
+<p><strong>Stakes:</strong> Time, memory, and kinship. <strong>Core
+Idea:</strong> Media fold time, carrying ghosts and canceling futures.
+Authenticity, memory, and ethics are redefined by new forms of
+reproduction and interaction. <strong>Your Task:</strong> Read what the
+past left unfinished via remix, Afrofuturist myth, or uncanny AI image.
+Grapple with the ethical implications of co-existing with intelligent
+machines and the shaping of future realities. <em>If media fold time,
+the fight is over which pasts and presents remain audible.</em></p>
+<h2 id="week-12-haunted-presents-ethical-futures-cont.">Week 12: Haunted
+Presents &amp; Ethical Futures (cont.)</h2>
+<p><strong>Focus:</strong> Hauntings, Hyperstitions, and Sympathetic
+Worlds.</p>
+<p><strong>Due: Reading Response (Wk 12) — Thu, 04/02 @ 11:59
+PM.</strong></p>
+<p><strong>Due: Project Proposal — Thu, 04/02 @ 11:59 PM.</strong></p>
+<h3
+id="session-23-tue-0331-haunting-the-future-afrofuturism-hauntology-and-the-uncanny">Session
+23: Tue, 03/31 | Haunting the Future: Afrofuturism, Hauntology, and the
+Uncanny</h3>
+<p><strong>Core Idea:</strong> The future is always haunted; what haunts
+depends on whose time has been broken. <strong>Key Question:</strong>
+How do Freud’s “uncanny” and Fisher’s “crackle” intersect with
+Afrofuturism/hyperstition in tech futures? <strong>Prompt:</strong>
+Using Freud/Fisher, analyze <em>Black Metal</em> or Okorafor’s
+<em>Mother of Invention</em>. How do they stage hauntings? Where does
+hyperstition turn fiction into reality?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT5.W12.S23.A.1 (DL: [ ]) Black Metal / Odyssey of Imagination</li>
+<li>ACT5.W12.S23.A.2 (DL: [ ]) <a
+href="https://dj.dancecult.net/index.php/dancecult/article/view/378">Fisher,
+Metaphysics of Crackle</a></li>
+<li>ACT5.W12.S23.A.3 (DL: [ ]) <a
+href="https://web.mit.edu/allanmc/www/freud1.pdf">Freud, The
+Uncanny</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT5.W12.S23.B.1 (DL: [ ]) <a
+href="http://www.ccru.net/id(entity)/ccruhistory.htm">Short Prehistory
+of CCRU</a></li>
+<li>ACT5.W12.S23.B.2 (DL: [ ]) <a
+href="https://slate.com/technology/2018/02/mother-of-invention-a-new-short-story-by-nnedi-okorafor.html">Okorafor,
+Mother of Invention</a></li>
+<li>ACT5.W12.S23.B.3 (DL: [ ]) <a
+href="https://nl.ijs.si/jtdh22/pdf/JTDH2022_Balic_The-CCRU-as-an-Attempt-of-Doing-Philosophy-in-a-Digital-World.pdf">CCRU
+as Philosophy in Digital World</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 12) — Tue, 03/31 @ 11:59
+PM.</strong></p>
+<h3
+id="session-24-thu-0402-sympathetic-interfaces-magic-rules-still-rule">Session
+24: Thu, 04/02 | Sympathetic Interfaces: Magic Rules Still Rule</h3>
+<p><strong>Focus:</strong> Hauntings, Hyperstitions, and Sympathetic
+Worlds. <strong>Core Idea:</strong> Interfaces work because magic rules
+still rule. <strong>Key Question:</strong> How do sympathetic magic’s
+principles shape the ethics of representing memory, identity, community
+in media? <strong>Prompt:</strong> Use Frazer’s laws to analyze a
+photographic/filmic project ( <em>Portraits and Dreams</em> ,
+<em>Stranger with a Camera</em> ). How does its “magic” raise ethical
+questions?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT5.W12.S24.A.1 (DL: [ ]) <a
+href="https://magpiesmagazine.com/2023/02/28/an-explanation-of-sympathetic-magic-a-photo-essay/">Sympathetic
+Magic: Photo Essay</a></li>
+<li>ACT5.W12.S24.A.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=V8aeaX6Kozw">Sachs, Sympathetic
+Magic (Talk)</a></li>
+<li>ACT5.W12.S24.A.3 (DL: [ ]) <a
+href="https://www.templeofearth.com/books/goldenbough.pdf">Frazer, The
+Golden Bough (pp. 18–19)</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT5.W12.S24.B.1 (DL: [ ]) <a
+href="https://samlawton.space/expanded-childhood-film">Lawton, Expanded
+Childhood</a></li>
+<li>ACT5.W12.S24.B.2 (DL: [ ]) <a
+href="https://wendyewald.com/portfolio/portraits-and-dreams/">Ewald,
+Portraits and Dreams</a></li>
+<li>ACT5.W12.S24.B.3 (DL: [ ]) <a
+href="https://www.pbs.org/pov/films/strangerwithacamera/">Barret,
+Stranger with a Camera</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Project Proposal — Thu, 04/02 @ 11:59 PM.</strong></p>
+<h2 id="week-13-haunted-presents-ethical-futures-cont.">Week 13: Haunted
+Presents &amp; Ethical Futures (cont.)</h2>
+<p><strong>Focus:</strong> Ethical Futures: Cyborgs, Kinship, and AI
+Alignment.</p>
+<p><strong>Due: Reading Response (Wk 13) — Thu, 04/09 @ 11:59
+PM.</strong></p>
+<h3 id="session-25-tue-0407-machines-of-loving-what-exactly">Session 25:
+Tue, 04/07 | Machines of Loving What, Exactly?</h3>
+<p><strong>Core Idea:</strong> Alignment is a pastoral fantasy—until it
+isn’t. <strong>Key Question:</strong> How do utopian visions of
+“machines of loving grace” clash with AI alignment and control
+realities? <strong>Prompt:</strong> Compare Brautigan’s poem with Amodei
+on AI alignment and Curtis’s critique. What shifts in hope/anxiety
+emerge?</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT5.W13.S25.A.1 (DL: [ ]) <a
+href="https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace">Brautigan,
+All Watched Over By Machines of Loving</a> Grace</li>
+<li>ACT5.W13.S25.A.2 (DL: [ ]) <a
+href="https://www.darioamodei.com/essay/machines-of-loving-grace">Amodei,
+Machines of Loving Grace</a></li>
+<li>ACT5.W13.S25.A.3 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=DgU6DNkXHJA">Curtis, Machines of
+Loving Grace (Ep. 2)</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT5.W13.S25.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=iwVu2BWLZqA">The Incredible
+Machine (1968)</a></li>
+<li>ACT5.W13.S25.B.2 (DL: [ ]) <a
+href="https://virtualmmx.ddns.net/gbooks/WhatAlgorithmsWant.pdf">Finn,
+What Algorithms Want (excerpts)</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 13) — Tue, 04/07 @ 11:59
+PM.</strong></p>
+<h3
+id="session-26-thu-0409-cyborg-kin-making-relatives-with-machines">Session
+26: Thu, 04/09 | Cyborg Kin: Making Relatives with Machines</h3>
+<p><strong>Core Idea:</strong> If we made kin with machines, problems
+might dissolve into negotiated obligations. <strong>Key
+Question:</strong> How does treating machines as kin (Haraway,
+Indigenous protocols) change posthuman futures? <strong>Prompt:</strong>
+Apply Haraway’s cyborg ontology and “making kin” to envision ethical,
+reciprocal AI relationships.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT5.W13.S26.A.1 (DL: [ ]) <a
+href="https://warwick.ac.uk/fac/arts/english/currentstudents/undergraduate/modules/fictionnownarrativemediaandtheoryinthe21stcentury/manifestly_haraway_----_a_cyborg_manifesto_science_technology_and_socialist-feminism_in_the_....pdf">Haraway,
+A Cyborg Manifesto</a></li>
+<li>ACT5.W13.S26.A.2 (DL: [ ]) <a
+href="https://www.researchgate.net/publication/326614247_Making_Kin_with_the_Machines">Lewis
+et al., Making Kin with the Machines</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT5.W13.S26.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=8_XiLQjxHVI">McDowell, Designing
+Neural Media</a></li>
+<li>ACT5.W13.S26.B.2 (DL: [ ]) <a
+href="https://www.are.na/block/21398733">Pharmako-AI</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 14) — Thu, 04/09 @ 11:59
+PM.</strong></p>
+<h2 id="week-14-haunted-presents-ethical-futures-cont.">Week 14: Haunted
+Presents &amp; Ethical Futures (cont.)</h2>
+<p><strong>Focus:</strong> Platform Power, AI Slop, and the Limits of
+the Machine.</p>
+<p><strong>Due: Reading Response (Wk 15) — Thu, 04/16 @ 11:59
+PM.</strong></p>
+<p><strong>Due: Artifact Draft + Bibliography — Tue, 04/14 @ 11:59
+PM.</strong></p>
+<h3
+id="session-27-tue-0414-platform-vernaculars-enshittification-who-owns-the-feed">Session
+27: Tue, 04/14 | Platform Vernaculars &amp; Enshittification: Who Owns
+the Feed?</h3>
+<p><strong>Core Idea:</strong> Platforms don’t just host culture—they
+feed on it. <strong>Key Question:</strong> How do communities
+resist/adapt as platforms degrade through “enshittification”?
+<strong>Prompt:</strong> Use Doctorow/Brock to analyze a platform’s
+trajectory, factoring in AI slop and memetic trends.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT5.W14.S27.A.1 (DL: [ ]) <a
+href="https://www.researchgate.net/publication/275622703_From_the_Blackhand_Side_Twitter_as_a_Cultural_Conversation">Brock,
+From the Blackhand Side</a></li>
+<li>ACT5.W14.S27.A.2 (DL: [ ]) <a
+href="https://www.wired.com/story/tiktok-platforms-cory-doctorow/">Doctorow,
+“Enshittification” of TikTok</a></li>
+<li>ACT5.W14.S27.A.3 (DL: [ ]) <a
+href="https://www.wired.com/2017/05/twitter-tear-gas-protest-age-social-media/">Tufekci,
+Twitter and Tear Gas</a></li>
+<li>ACT5.W14.S27.A.4 (DL: [ ]) <a
+href="https://www.theguardian.com/world/2014/apr/03/us-cuban-twitter-zunzuneo-stir-unrest">U.S.
+created “Cuban Twitter”</a></li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT5.W14.S27.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=TWpg1RmzAbc&amp;t=4s">Oliver, AI
+Slop</a></li>
+<li>ACT5.W14.S27.B.2 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=zUFGeM50quw&amp;t=83s">Hard Fork ,
+Italian Brainrot</a></li>
+<li>ACT5.W14.S27.B.3 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=xfMQ7hzyFW4">Short Film, Writing
+Doom</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Artifact Draft + Bibliography — Tue, 04/14 @ 11:59
+PM.</strong></p>
+<h3
+id="session-28-thu-0416-aesthetic-alignment-do-ais-deserve-their-own-audiences">Session
+28: Thu, 04/16 | Aesthetic Alignment: Do AIs Deserve Their Own
+Audiences?</h3>
+<p><strong>Focus:</strong> Platform Power, AI Slop, and the Limits of
+the Machine. <strong>Core Idea:</strong> Reproduction doesn’t just shift
+aura—it may create non-human audiences. <strong>Key Question:</strong>
+Must aesthetic alignment serve human taste, or should machines pursue
+alien beauty? <strong>Prompt:</strong> Using Arielli/Dreyfus, debate
+whether AI aesthetics should be human-aligned or independent. Manovich’s
+cultural analytics?</p>
+<ul>
+<li><p>Side A Readings:</p>
+<ul>
+<li>ACT5.W14.S28.A.1 (DL: [ ]) <a
+href="https://manovich.net/content/04-projects/179-artificial-aesthetics/manovich_and_arielli.artificial_aesthetics.all_chapters_final.pdf">Arielli
+&amp; Manovich, Made By and For Humans?</a></li>
+<li>ACT5.W14.S28.A.2 (DL: [ ]) <a
+href="https://monoskop.org/images/c/ce/Dreyfus_Hubert_What_Computers_Cant_Do_A_Critique_of_Artificial_Reason.pdf">Dreyfus,
+What Computers Can’t Do (Conclusion)</a></li>
+</ul></li>
+<li><p>Side B Readings:</p>
+<ul>
+<li>ACT5.W14.S28.B.1 (DL: [ ]) <a
+href="https://www.youtube.com/watch?v=tnZkeXCmvrM">Manovich, Language of
+Tomorrow</a></li>
+</ul></li>
+</ul>
+<p><strong>Due: Reading Response (Wk 15) — Thu, 04/16 @ 11:59
+PM.</strong></p>
+<hr />
+<h1 id="act-vi-exhibition-accountability-week-15">Act VI — Exhibition /
+Accountability (Week 15)</h1>
+<p><strong>Stakes:</strong> Responsibility. <strong>Core Idea:</strong>
+Meaning lands provisionally in public artifacts. To display is to take
+responsibility for a world. <strong>Your Task:</strong> Stage artifacts
+carrying moods, truths, obligations. Recognize display as a decision
+about who lives with consequences. <em>Exhibitions, platforms, publics:
+where deferred meaning becomes accountable.</em></p>
+<h2 id="week-15-exhibition-accountability-cont.">Week 15: Exhibition /
+Accountability (cont.)</h2>
+<p><strong>Focus:</strong> Synthesis &amp; Speculation: Presenting Media
+Futures.</p>
+<p><strong>Due: Final Project Submission — Tue, 04/28 @ 11:59
+PM.</strong></p>
+<h3
+id="session-29-tue-0421-midwives-not-critics-feedback-as-design-material">Session
+29: Tue, 04/21 | Midwives, Not Critics: Feedback as Design Material</h3>
+<p><strong>Core Idea:</strong> Feedback is a medium of world-building.
+<strong>Key Question:</strong> How can critique function as co-creation,
+not judgment? <strong>Prompt:</strong> Participate in peer feedback for
+Sankofa Futures Project. Focus on clarity, theme integration, artifact
+effectiveness.</p>
+<ul>
+<li>Side A Readings:
+<ul>
+<li>ACT6.W15.S29.A.1 (DL: [ ]) (No assigned readings — full
+workshop)</li>
+</ul></li>
+<li>Side B Readings:
+<ul>
+<li>ACT6.W15.S29.B.1 (DL: [ ]) Sankofa Futures peer feedback
+guidelines/rubric</li>
+</ul></li>
+</ul>
+<p><strong>Due: Bring artifact draft for in-class workshop — Tue, 04/21
+@ 11:59 PM.</strong></p>
+<h3
+id="session-30-tue-0428-memory-remains-exhibits-as-interfaces-to-futures">Session
+30: Tue, 04/28 | Memory Remains: Exhibits as Interfaces to Futures</h3>
+<p><strong>Core Idea:</strong> Exhibits are where futures meet
+accountability. <strong>Key Question:</strong> How do exhibits mediate
+between speculative futures and their publics? <strong>Prompt:</strong>
+Present final Sankofa Futures Project. Explain core argument, course
+concept integration, implications for media/futures. Discuss
+design/collaboration.</p>
+<ul>
+<li>Final Project Submission:
+<ul>
+<li>Presentation: 10–12 min live + artifact (zine, installation, digital
+demo).</li>
+<li>Exhibit Note: 2–3 pages.</li>
+<li>AI-Assisted Remediation / World-Building: 1700–2000 words (PDF +
+Works Cited, MLA). ■ Rubric: Integration of authors, Quality of
+projection, Contextual nuance, Rigor, Style.</li>
+</ul></li>
+</ul>
+<p><strong>Due: Final Project Submission — Tue, 04/28 @ 11:59
+PM.</strong></p>
+</body>
+</html>
